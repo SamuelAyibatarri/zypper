@@ -17,9 +17,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zypper\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-05 12:49+0100\n"
-"PO-Revision-Date: 2025-08-03 17:59+0000\n"
-"Last-Translator: Antonio Simón <antonio@trans-mission.com>\n"
+"POT-Creation-Date: 2026-11-26 10:03+0100\n"
+"PO-Revision-Date: 2026-11-27 19:13+0000\n"
+"Last-Translator: Victor hck <victorhck@opensuse.org>\n"
 "Language-Team: Spanish <https://l10n.opensuse.org/projects/zypper/master/es/"
 ">\n"
 "Language: es\n"
@@ -27,7 +27,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: src/Command.cc:93
 msgid "Invalid command"
@@ -185,6 +185,9 @@ msgid ""
 "For debugging output specify this option twice. 'zypper -vv ref' for example "
 "will show the mirrors used to download the metadata."
 msgstr ""
+"Para el resultado de depuración, especifique esta opción dos veces. Por "
+"ejemplo, \"zypper -vv ref\" mostrará los servidores de réplica usados para "
+"descargar los metadatos."
 
 #. translators: --color / --no-color
 #: src/Config.cc:320
@@ -251,41 +254,47 @@ msgstr ""
 "Utiliza un directorio alternativo para el archivo de definiciones del "
 "repositorio."
 
+#. translators: --servicesd-dir <DIR>
+#: src/Config.cc:401
+msgid "Use alternative services definition file directory."
+msgstr ""
+"Usar un directorio alternativo para los archivos de definición de servicios."
+
 #. translators: --cache-dir, -C <DIR>
-#: src/Config.cc:412
+#: src/Config.cc:416
 msgid "Use alternative directory for all caches."
 msgstr "Utiliza un directorio alternativo para todos los cachés."
 
 #. translators: --raw-cache-dir <DIR>
-#: src/Config.cc:425
+#: src/Config.cc:429
 msgid "Use alternative raw meta-data cache directory."
 msgstr ""
 "Utiliza un directorio alternativo para el caché de los metadatos en bruto."
 
 #. translators: --solv-cache-dir <DIR>
-#: src/Config.cc:439
+#: src/Config.cc:443
 msgid "Use alternative solv file cache directory."
 msgstr "Utiliza un directorio alternativo para el caché del archivo solv."
 
 #. translators: --pkg-cache-dir <DIR>
-#: src/Config.cc:453
+#: src/Config.cc:457
 msgid "Use alternative package cache directory."
 msgstr "Utiliza un directorio alternativo para el caché de paquetes."
 
-#: src/Config.cc:458
+#: src/Config.cc:462
 msgid "Repository Options"
 msgstr "Opciones de repositorio"
 
-#: src/Config.cc:462
+#: src/Config.cc:466
 msgid "Entering 'no-gpg-checks' mode."
 msgstr "Accediendo al modo no-gpg-checks."
 
 #. translators: --no-gpg-checks
-#: src/Config.cc:466
+#: src/Config.cc:470
 msgid "Ignore GPG check failures and continue."
 msgstr "Omitir errores de comprobación de GPG y continuar."
 
-#: src/Config.cc:471
+#: src/Config.cc:475
 #, c-format, boost-format
 msgid ""
 "Turning on '%s'. New repository signing keys will be automatically imported!"
@@ -294,19 +303,19 @@ msgstr ""
 "importarán automáticamente!"
 
 #. translators: --gpg-auto-import-keys
-#: src/Config.cc:477
+#: src/Config.cc:481
 msgid "Automatically trust and import new repository signing keys."
 msgstr ""
 "Confiar automáticamente e importar las nuevas claves de firma de "
 "repositorios."
 
 #. translators: --plus-repo, -p <URI>
-#: src/Config.cc:481
+#: src/Config.cc:485
 msgid "Use an additional repository."
 msgstr "Usar un repositorio adicional."
 
 #. translators: --plus-content <TAG>
-#: src/Config.cc:485
+#: src/Config.cc:489
 msgid ""
 "Additionally use disabled repositories providing a specific keyword. Try '--"
 "plus-content debug' to enable repos indicating to provide debug packages."
@@ -315,46 +324,46 @@ msgstr ""
 "concreta. Pruebe '--plus-content debug' para habilitar los repositorios "
 "indicando que se proporcionen paquetes de depuración."
 
-#: src/Config.cc:491
+#: src/Config.cc:495
 msgid "Repositories disabled, using the database of installed packages only."
 msgstr ""
 "Los repositorios están inhabilitados. Se va a utilizar solamente la base de "
 "datos de paquetes instalados."
 
 #. translators: --disable-repositories
-#: src/Config.cc:495
+#: src/Config.cc:499
 msgid "Do not read meta-data from repositories."
 msgstr "No leer metadatos de los repositorios."
 
-#: src/Config.cc:499
+#: src/Config.cc:503
 msgid "Autorefresh disabled."
 msgstr "Actualización automática inhabilitada."
 
 #. translators: --no-refresh
-#: src/Config.cc:503
+#: src/Config.cc:507
 msgid "Do not refresh the repositories."
 msgstr "No actualizar los repositorios."
 
-#: src/Config.cc:507
+#: src/Config.cc:511
 msgid "CD/DVD repositories disabled."
 msgstr "Repositorios de CD/DVD inhabilitados."
 
 #. translators: --no-cd
-#: src/Config.cc:511
+#: src/Config.cc:515
 msgid "Ignore CD/DVD repositories."
 msgstr "Omitir los repositorios de CD/DVD."
 
-#: src/Config.cc:515
+#: src/Config.cc:519
 msgid "Remote repositories disabled."
 msgstr "Repositorios remotos inhabilitados."
 
 #. translators: --no-remote
-#: src/Config.cc:519
+#: src/Config.cc:523
 msgid "Ignore remote repositories."
 msgstr "Omitir los repositorios remotos."
 
 #. translators: --releasever
-#: src/Config.cc:526
+#: src/Config.cc:530
 msgid ""
 "Set the value of $releasever in all .repo files (default: distribution "
 "version)"
@@ -362,44 +371,44 @@ msgstr ""
 "Definir el valor de $releasever en todos los archivos .repo (por defecto: "
 "versión de distribución)"
 
-#: src/Config.cc:530
+#: src/Config.cc:534
 msgid "Target Options"
 msgstr "Opciones de destino"
 
 #. translators: --root, -R <DIR>
-#: src/Config.cc:535
+#: src/Config.cc:539
 msgid "Operate on a different root directory."
 msgstr "Utilizar un directorio raíz diferente."
 
 #. translators: --installroot <DIR>
-#: src/Config.cc:541
+#: src/Config.cc:545
 msgid ""
 "Operate on a different root directory, but share repositories with the host."
 msgstr ""
 "Funciona en un directorio raíz distinto, pero comparte repositorios con el "
 "host."
 
-#: src/Config.cc:547
+#: src/Config.cc:551
 msgid "Ignoring installed resolvables."
 msgstr "Ignorando las resoluciones instaladas."
 
 #. translators: --disable-system-resolvables
-#: src/Config.cc:550
+#: src/Config.cc:554
 msgid "Do not read installed packages."
 msgstr "No leer paquetes instalados."
 
-#: src/Config.cc:717
+#: src/Config.cc:721
 msgid "No config file is in use. Can not save options."
 msgstr ""
 "No hay ningún archivo de configuración en uso. No es posible guardar las "
 "opciones."
 
-#: src/Config.cc:728
+#: src/Config.cc:732
 #, boost-format
 msgid "Option '%1%' saved in '%2%'."
 msgstr "Opción %1% guardada en %2%."
 
-#: src/Config.cc:735
+#: src/Config.cc:739
 msgid "Failed to save option."
 msgstr "Error al guardar la opción."
 
@@ -686,7 +695,7 @@ msgstr "Conflicto al añadir: '%s'."
 msgid "Did you mean %1%?"
 msgstr "¿Quizás quiso decir %1%?"
 
-#: src/SolverRequester.cc:487
+#: src/SolverRequester.cc:489
 #, c-format, boost-format
 msgid "Ignoring option %s when updating the update stack first."
 msgstr ""
@@ -1153,9 +1162,9 @@ msgid "The following package has no support information from its vendor:"
 msgid_plural ""
 "The following %d packages have no support information from their vendor:"
 msgstr[0] ""
-"El paquete siguiente no tiene información de asistencia de su proveedor:"
+"El siguiente paquete no tiene información de asistencia de su proveedor:"
 msgstr[1] ""
-"Los %d paquetes siguientes no tienen información de asistencia de su "
+"Los siguientes %d paquetes no tienen información de asistencia de su "
 "proveedor:"
 
 #: src/Summary.cc:1382
@@ -1270,8 +1279,8 @@ msgstr[1] "Los %d parches siguientes requieren que se reinicie el sistema:"
 #, c-format, boost-format
 msgid "The following package requires a system reboot:"
 msgid_plural "The following %d packages require a system reboot:"
-msgstr[0] "El paquete siguiente requiere que se reinicie el sistema:"
-msgstr[1] "Los %d paquetes siguientes requieren que se reinicie el sistema:"
+msgstr[0] "El siguiente paquete requiere que se reinicie el sistema:"
+msgstr[1] "Los siguientes %d paquetes requieren que se reinicie el sistema:"
 
 #: src/Summary.cc:1563
 msgid "Skipped needed patches which do not apply without conflict:"
@@ -1284,7 +1293,7 @@ msgstr "Se han omitido parches necesarios que no se aplican sin conflicto:"
 #. 99.2 MiB  |  -    6.4 MiB  already in cache
 #: src/Summary.cc:1588
 msgid "Package download size:"
-msgstr "Tamaño de la descarga del paquete:"
+msgstr "Tamaño de la descarga de los paquetes:"
 
 #. translator: rendered as "105.7 MiB  overall download size"
 #: src/Summary.cc:1596
@@ -1437,7 +1446,8 @@ msgstr ""
 #, boost-format
 msgid "%1% is set, otherwise a system reboot would be required."
 msgstr ""
-"%1% está configurado, de lo contrario sería necesario reiniciar el sistema."
+"se ha pasado la opción %1%; en caso contrario, sería necesario reiniciar el "
+"sistema."
 
 #: src/Summary.cc:1826
 msgid "System reboot required."
@@ -1455,7 +1465,7 @@ msgstr "Es necesario reiniciar el sistema."
 msgid "Consider to cancel:"
 msgstr "Puede cancelar:"
 
-#: src/Zypper.cc:87
+#: src/Zypper.cc:88
 msgid ""
 "PackageKit is blocking zypper. This happens if you have an updater applet or "
 "other software management application using PackageKit running."
@@ -1464,7 +1474,7 @@ msgstr ""
 "applet de actualización u otro administrador de software que utilice "
 "PackageKit."
 
-#: src/Zypper.cc:93
+#: src/Zypper.cc:94
 msgid ""
 "We can ask PackageKit to interrupt the current action as soon as possible, "
 "but it depends on PackageKit how fast it will respond to this request."
@@ -1473,39 +1483,39 @@ msgstr ""
 "como sea posible, pero depende de PackageKit cómo de rápido responde a la "
 "petición."
 
-#: src/Zypper.cc:96
+#: src/Zypper.cc:97
 msgid "Ask PackageKit to quit?"
 msgstr "¿Desea solicitar a PackageKit que se cierre?"
 
-#: src/Zypper.cc:105
+#: src/Zypper.cc:106
 msgid "PackageKit is still running (probably busy)."
 msgstr "PackageKit aún se encuentra en ejecución (probablemente ocupado)."
 
-#: src/Zypper.cc:106
+#: src/Zypper.cc:107
 msgid "Try again?"
 msgstr "¿Desea volver a intentarlo?"
 
-#: src/Zypper.cc:244 src/Zypper.cc:730 src/commands/basecommand.cc:293
+#: src/Zypper.cc:245 src/Zypper.cc:738
 msgid "Unexpected exception."
 msgstr "Excepción inesperada."
 
 #. translators: %s is "help" or "zypper help" depending on whether
 #. zypper shell is running or not
-#: src/Zypper.cc:291
+#: src/Zypper.cc:292
 #, c-format, boost-format
 msgid "Type '%s' to get command-specific help."
 msgstr "Escriba '%s' para obtener ayuda de un comando concreto."
 
-#: src/Zypper.cc:311
+#: src/Zypper.cc:312
 #, c-format, boost-format
 msgid "Verbosity: %d"
 msgstr "Nivel de detalle: %d"
 
-#: src/Zypper.cc:320
+#: src/Zypper.cc:321
 msgid "Enforced setting"
 msgstr "Ajuste forzado"
 
-#: src/Zypper.cc:343
+#: src/Zypper.cc:344
 msgid ""
 "The /etc/products.d/baseproduct symlink is dangling or missing!\n"
 "The link must point to your core products .prod file in /etc/products.d.\n"
@@ -1516,12 +1526,12 @@ msgstr ""
 
 #. TranslatorExplanation The %s is "--plus-repo"
 #. TranslatorExplanation The %s is "--option-name"
-#: src/Zypper.cc:545 src/Zypper.cc:597
+#: src/Zypper.cc:548 src/Zypper.cc:600
 #, c-format, boost-format
 msgid "The %s option has no effect here, ignoring."
 msgstr "La opción %s carece de efecto aquí. Se va a ignorar."
 
-#: src/Zypper.cc:639
+#: src/Zypper.cc:642
 msgid "Non-option program arguments: "
 msgstr "Argumentos de programa que no son opciones: "
 
@@ -2098,7 +2108,7 @@ msgstr "archivos ausentes"
 
 #: src/callbacks/repo.h:60
 msgid "Retrieving delta"
-msgstr "Obteniendo delta"
+msgstr "Recuperando delta"
 
 #. translators: this text is a progress display label e.g. "Applying delta foo [42%]"
 #: src/callbacks/repo.h:85
@@ -2303,20 +2313,41 @@ msgstr ""
 "Tenga en cuenta solo los parches que afectan a la gestión del paquete en sí "
 "misma."
 
-#: src/commands/conditions.cc:19
+#: src/commands/conditions.cc:16
 msgid "Root privileges are required to run this command."
 msgstr ""
 "Se requieren privilegios de administrador (root) para ejecutar este comando."
 
-#: src/commands/conditions.cc:47
-msgid ""
-"This is a transactional-server, please use transactional-update to update or "
-"modify the system."
-msgstr ""
-"Este es un servidor transaccional, use la actualización transaccional para "
-"actualizar o modificar el sistema."
+#: src/commands/conditions.cc:30
+msgid "Transactional system detected:"
+msgstr "Sistema transaccional detectado:"
 
-#: src/commands/conditions.cc:49
+#: src/commands/conditions.cc:31
+msgid "A transactional-wrapper command is not installed."
+msgstr "No hay instalado ningún comando transactional-wrapper."
+
+#: src/commands/conditions.cc:32
+msgid "The transactional-wrapper command cannot be used in 'zypper shell'."
+msgstr "El comando transactional-wrapper no se puede usar en \"zypper shell\"."
+
+#: src/commands/conditions.cc:33
+msgid ""
+"Using transactional-wrapper is disabled by "
+"'ZYPPER_USE_TRANSACTIONAL_WRAPPER=0'."
+msgstr ""
+"El uso de transactional-wrapper está inhabilitado por "
+"\"ZYPPER_USE_TRANSACTIONAL_WRAPPER=0\"."
+
+#: src/commands/conditions.cc:34
+msgid "Please use transactional-update to modify or update the system."
+msgstr ""
+"Use el comando transactional-update para modificar o actualizar el sistema."
+
+#: src/commands/conditions.cc:44
+msgid "Delegating the command to transactional-wrapper."
+msgstr "Delegando el comando a transactional-wrapper."
+
+#: src/commands/conditions.cc:57
 msgid ""
 "The target filesystem is mounted as read-only. Please make sure the target "
 "filesystem is writeable."
@@ -2369,9 +2400,10 @@ msgid ""
 "Make sure these repositories are compatible before you continue. See '%s' "
 "for more information about this command."
 msgstr ""
-"Va a realizar una actualización de distribución con todos los repositorios "
-"habilitados. Asegúrese de que estos repositorios sean compatibles antes de "
-"continuar. Consulte '%s' para obtener más información acerca de este comando."
+"Está a punto de realizar una actualización de distribución con todos los "
+"repositorios habilitados. Asegúrese de que estos repositorios sean "
+"compatibles antes de continuar. Consulte \"%s\" para obtener más información "
+"sobre este comando."
 
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/help.cc:22
@@ -2654,6 +2686,27 @@ msgstr ""
 "Muestra todos los paquetes para los que haya nuevas versiones disponibles, "
 "ya se puedan instalar o no."
 
+#: src/commands/listupdates.cc:48 src/commands/solveroptionset.cc:24
+#, boost-format
+msgid "Valid values: %1%"
+msgstr "Valores válidos: %1%"
+
+#: src/commands/listupdates.cc:50
+msgid "LEVEL"
+msgstr "NIVEL"
+
+#. translators: --filter-version-change
+#: src/commands/listupdates.cc:53
+msgid ""
+"Filter updates by version change significance. LEVEL: 'none' (default, show "
+"all), 'rebuild' (hide rebuild-only changes), 'package' (hide packaging-only "
+"changes, i.e. same upstream version)."
+msgstr ""
+"Filtra las actualizaciones por importancia del cambio de versión. NIVEL: "
+"\"none\" (opción predeterminada, lo muestra todo), \"rebuild\" (oculta los "
+"cambios solo de recompilación), \"package\" (oculta los cambios solo de "
+"paquete, es decir, de la misma versión superior)."
+
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/locale/addlocalecmd.cc:20
 msgid "addlocale (aloc) [OPTIONS] <LOCALE> ..."
@@ -2860,7 +2913,7 @@ msgstr[1] "Eliminados %lu bloqueos."
 #: src/commands/repos/list.cc:236 src/commands/services/list.cc:91
 #: src/commands/services/list.cc:161 src/info.cc:92 src/info.cc:718
 #: src/info.cc:937 src/locales.cc:201 src/search.cc:48 src/search.cc:199
-#: src/search.cc:304 src/search.cc:458 src/search.cc:508 src/update.cc:789
+#: src/search.cc:304 src/search.cc:458 src/search.cc:508 src/update.cc:819
 #: src/utils/misc.cc:324
 msgid "Name"
 msgstr "Nombre"
@@ -2880,7 +2933,7 @@ msgstr "Tipo"
 #. translators: property name; short; used like "Name: value"
 #. translators: package's repository (header)
 #: src/commands/locks/list.cc:136 src/info.cc:90 src/search.cc:56
-#: src/search.cc:306 src/search.cc:457 src/search.cc:504 src/update.cc:786
+#: src/search.cc:306 src/search.cc:457 src/search.cc:504 src/update.cc:816
 #: src/utils/misc.cc:323
 msgid "Repository"
 msgstr "Repositorio"
@@ -3013,7 +3066,7 @@ msgstr ""
 msgid ""
 "Reboot is suggested to ensure that your system benefits from these updates."
 msgstr ""
-"Es necesario reiniciar para garantizar que su sistema se beneficia de estas "
+"Es necesario reiniciar para garantizar que su sistema se beneficie de estas "
 "actualizaciones."
 
 #: src/commands/needs-rebooting.cc:44
@@ -3312,12 +3365,12 @@ msgstr ""
 msgid "Write debug output to file <path>."
 msgstr "Escribir la salida de depuración al archivo <path>."
 
-#: src/commands/ps.cc:72 src/solve-commit.cc:634
+#: src/commands/ps.cc:72 src/solve-commit.cc:635
 msgid "Check failed:"
 msgstr "Error en comprobación:"
 
 #. Here: Table output
-#: src/commands/ps.cc:127 src/solve-commit.cc:623
+#: src/commands/ps.cc:127 src/solve-commit.cc:624
 msgid "Checking for running processes using deleted libraries..."
 msgstr ""
 "Buscando procesos en ejecución que utilicen las bibliotecas suprimidas..."
@@ -3417,9 +3470,10 @@ msgid ""
 "package is shown. Note that both the version and release numbers must always "
 "match exactly."
 msgstr ""
-"Si ninguna versión restringida está especificada, se muestra la información "
-"acerca del mejor paquete disponible. Note que tanto la versión como los "
-"números de la publicación siempre deben coincidir exactamente."
+"Si no se especifica ninguna restricción de versión, se muestra la "
+"información sobre el mejor paquete disponible. Tenga en cuenta que tanto la "
+"versión como los números de la publicación siempre deben coincidir "
+"exactamente."
 
 #. translators: -s, --match-substrings
 #: src/commands/query/info.cc:65
@@ -3478,47 +3532,47 @@ msgid "Usage"
 msgstr "Modo de empleo"
 
 #. translators: command summary: patch-info
-#: src/commands/query/info.cc:145
+#: src/commands/query/info.cc:149
 msgid "Show full information for specified patches."
 msgstr "Muestra información completa de los parches especificados."
 
 #. translators: command summary: pattern-info
-#: src/commands/query/info.cc:148
+#: src/commands/query/info.cc:152
 msgid "Show full information for specified patterns."
 msgstr "Muestra información completa de los patrones especificados."
 
 #. translators: command summary: product-info
-#: src/commands/query/info.cc:151
+#: src/commands/query/info.cc:155
 msgid "Show full information for specified products."
 msgstr "Muestra información completa de los productos especificados."
 
 #. translators: command synopsis; do not translate lowercase words
-#: src/commands/query/info.cc:164
+#: src/commands/query/info.cc:168
 msgid "patch-info <PATCHNAME> ..."
 msgstr "patch-info <nombre_de_parche>…"
 
 #. translators: command synopsis; do not translate lowercase words
-#: src/commands/query/info.cc:167
+#: src/commands/query/info.cc:171
 msgid "pattern-info <PATTERN_NAME> ..."
 msgstr "pattern-info <nombre_de_patrón>…"
 
 #. translators: command synopsis; do not translate lowercase words
-#: src/commands/query/info.cc:170
+#: src/commands/query/info.cc:174
 msgid "product-info <PRODUCT_NAME> ..."
 msgstr "product-info <nombre_de_producto>…"
 
 #. translators: command description
-#: src/commands/query/info.cc:182
+#: src/commands/query/info.cc:186
 msgid "Show detailed information for patches."
 msgstr "Muestra información detallada de los parches."
 
 #. translators: command description
-#: src/commands/query/info.cc:185
+#: src/commands/query/info.cc:189
 msgid "Show detailed information for patterns."
 msgstr "Muestra información detallada de los patrones."
 
 #. translators: command description
-#: src/commands/query/info.cc:188
+#: src/commands/query/info.cc:192
 msgid "Show detailed information for products."
 msgstr "Muestra información detallada de los productos."
 
@@ -3752,7 +3806,7 @@ msgstr "Alias"
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/commands/repos/list.cc:51 src/commands/repos/list.cc:54
 #: src/commands/repos/list.cc:292 src/commands/services/add.cc:96
-#: src/commands/services/list.cc:172 src/repos.cc:1242
+#: src/commands/services/list.cc:172 src/repos.cc:1254
 #: src/utils/flags/zyppflags.h:49
 msgid "URI"
 msgstr "URI"
@@ -3761,27 +3815,27 @@ msgstr "URI"
 #. translators: property name; short; used like "Name: value"
 #: src/commands/repos/list.cc:58 src/commands/repos/list.cc:244
 #: src/commands/services/add.cc:98 src/commands/services/list.cc:92
-#: src/commands/services/list.cc:162 src/repos.cc:1244
+#: src/commands/services/list.cc:162 src/repos.cc:1256
 msgid "Enabled"
 msgstr "Habilitado"
 
 #. GPG Check
 #. translators: property name; short; used like "Name: value"
 #: src/commands/repos/list.cc:59 src/commands/repos/list.cc:248
-#: src/commands/services/list.cc:163 src/repos.cc:1246
+#: src/commands/services/list.cc:163 src/repos.cc:1258
 msgid "GPG Check"
 msgstr "Comprobación GPG"
 
 #. translators: repository priority (in zypper repos -p or -d)
 #. translators: property name; short; used like "Name: value"
 #: src/commands/repos/list.cc:60 src/commands/repos/list.cc:276
-#: src/commands/services/list.cc:169 src/repos.cc:1250
+#: src/commands/services/list.cc:169 src/repos.cc:1262
 msgid "Priority"
 msgstr "Prioridad"
 
 #. translators: property name; short; used like "Name: value"
 #: src/commands/repos/list.cc:61 src/commands/services/add.cc:100
-#: src/commands/services/list.cc:93 src/repos.cc:1248
+#: src/commands/services/list.cc:93 src/repos.cc:1260
 msgid "Autorefresh"
 msgstr "Actualización automática"
 
@@ -3836,7 +3890,7 @@ msgstr "Enumera todos los repositorios definidos."
 msgid "Export all defined repositories as a single local .repo file."
 msgstr "Exporta todos los repositorios a un único archivo .repo local."
 
-#: src/commands/repos/list.cc:129 src/repos.cc:999
+#: src/commands/repos/list.cc:129 src/repos.cc:1011
 msgid "Error reading repositories:"
 msgstr "Error al leer los repositorios:"
 
@@ -3928,6 +3982,8 @@ msgstr ""
 msgid ""
 "HINT: 'zypper -vv ref' will show the mirrors used to download the metadata."
 msgstr ""
+"NOTA: \"zypper -vv ref\" solo mostrará los servidores de réplica usados para "
+"descargar los metadatos."
 
 #. translators: -f, --force
 #: src/commands/repos/refresh.cc:82 src/commands/services/refresh.cc:46
@@ -3983,7 +4039,7 @@ msgstr "La opción global '%s' no tiene efecto aquí."
 msgid "Arguments are not allowed if '%s' is used."
 msgstr "No se permiten argumentos cuando se utiliza '%s'."
 
-#: src/commands/repos/refresh.cc:241 src/repos.cc:1011
+#: src/commands/repos/refresh.cc:241 src/repos.cc:1023
 msgid "Specified repositories: "
 msgstr "Repositorios especificados: "
 
@@ -3992,7 +4048,7 @@ msgstr "Repositorios especificados: "
 msgid "Refreshing repository '%s'."
 msgstr "Se está actualizando el repositorio '%s'."
 
-#: src/commands/repos/refresh.cc:282 src/repos.cc:836
+#: src/commands/repos/refresh.cc:282 src/repos.cc:848
 #, c-format, boost-format
 msgid "Scanning content of disabled repository '%s'."
 msgstr "Se está explorando el contenido del repositorio inhabilitado '%s'."
@@ -4002,7 +4058,7 @@ msgstr "Se está explorando el contenido del repositorio inhabilitado '%s'."
 msgid "Skipping disabled repository '%s'"
 msgstr "Se va a omitir el repositorio inhabilitado '%s'"
 
-#: src/commands/repos/refresh.cc:308 src/repos.cc:854 src/repos.cc:901
+#: src/commands/repos/refresh.cc:308 src/repos.cc:866 src/repos.cc:913
 #, c-format, boost-format
 msgid "Skipping repository '%s' because of the above error."
 msgstr "Se va a omitir el repositorio '%s' debido al error anterior."
@@ -4030,7 +4086,7 @@ msgstr "Utilice los comandos '%s' o '%s' para añadir o habilitar repositorios."
 msgid "Could not refresh the repositories because of errors."
 msgstr "No es posible actualizar los repositorios debido a errores."
 
-#: src/commands/repos/refresh.cc:344 src/repos.cc:930
+#: src/commands/repos/refresh.cc:344 src/repos.cc:942
 msgid "Some of the repositories have not been refreshed because of an error."
 msgstr "Algunos de los repositorios no se han actualizado debido a un error."
 
@@ -4085,12 +4141,12 @@ msgstr ""
 msgid "Repository '%s' renamed to '%s'."
 msgstr "Se ha renombrado el repositorio '%s' a '%s'."
 
-#: src/commands/repos/rename.cc:47 src/repos.cc:1190
+#: src/commands/repos/rename.cc:47 src/repos.cc:1202
 #, c-format, boost-format
 msgid "Repository named '%s' already exists. Please use another alias."
 msgstr "Ya existe un repositorio con el nombre '%s'. Utilice otro alias."
 
-#: src/commands/repos/rename.cc:52 src/repos.cc:1668
+#: src/commands/repos/rename.cc:52 src/repos.cc:1680
 msgid "Error while modifying the repository:"
 msgstr "Error al modificar el repositorio:"
 
@@ -4559,7 +4615,7 @@ msgstr ""
 "Como --details, con información adicional sobre los resultados de la "
 "búsqueda (útil para buscar en dependencias)."
 
-#: src/commands/search/search.cc:298 src/repos.cc:773
+#: src/commands/search/search.cc:298 src/repos.cc:785
 #, c-format, boost-format
 msgid "Specified repository '%s' is disabled."
 msgstr "El repositorio especificado (%s) está inhabilitado."
@@ -4577,7 +4633,7 @@ msgstr "Problema sucedido al inicializar o ejecutar la solicitud de búsqueda"
 msgid "See the above message for a hint."
 msgstr "Consulte el mensaje anterior para una sugerencia."
 
-#: src/commands/search/search.cc:505 src/repos.cc:978
+#: src/commands/search/search.cc:505 src/repos.cc:990
 msgid "Running 'zypper refresh' as root might resolve the problem."
 msgstr ""
 "Ejecutar 'zypper refresh' como usuario root puede solucionar el problema."
@@ -4614,6 +4670,11 @@ msgstr ""
 #: src/commands/selectpatchoptionset.cc:50
 msgid "Select issues matching the specified string."
 msgstr "Seleccione los problemas correspondientes a la cadena especificada."
+
+#: src/commands/selectpatchoptionset.cc:65
+#, boost-format
+msgid "Category filter '%1%' implies --with-optional."
+msgstr "El filtro de categoría '%1%' implica el uso de --with-optional."
 
 #: src/commands/services/add.cc:53
 #, boost-format
@@ -4679,42 +4740,56 @@ msgstr "Utilice '%s' para obtener la lista de los servicios definidos."
 msgid "Refreshing service '%s'."
 msgstr "Actualizando el servicio '%s'."
 
-#: src/commands/services/common.cc:193 src/commands/services/common.cc:203
+#: src/commands/services/common.cc:193 src/commands/services/common.cc:217
 #, c-format, boost-format
 msgid "Problem retrieving the repository index file for service '%s':"
 msgstr "Problema al obtener el índice del repositorio para el servicio '%s':"
 
 #: src/commands/services/common.cc:195 src/commands/services/refresh.cc:159
-#: src/repos.cc:1720
+#: src/repos.cc:1730
 #, c-format, boost-format
 msgid "Skipping service '%s' because of the above error."
 msgstr "Se va a omitir el servicio '%s' debido al error anterior."
 
-#: src/commands/services/common.cc:205
+#: src/commands/services/common.cc:207
+#, c-format, boost-format
+msgid ""
+"The existing repository is defined in '%s'. Rename or remove it if the "
+"service should manage this repository."
+msgstr ""
+
+#: src/commands/services/common.cc:209
+#, c-format, boost-format
+msgid ""
+"Service '%s' can not add repository '%s' because a repository with the same "
+"alias already exists."
+msgstr ""
+
+#: src/commands/services/common.cc:219
 msgid "Check if the URI is valid and accessible."
 msgstr "Compruebe que el URI es válido y que se puede acceder a él."
 
-#: src/commands/services/common.cc:216
+#: src/commands/services/common.cc:230
 #, c-format, boost-format
 msgid "Removing service '%s':"
 msgstr "Eliminando el servicio '%s':"
 
-#: src/commands/services/common.cc:219
+#: src/commands/services/common.cc:233
 #, c-format, boost-format
 msgid "Service '%s' has been removed."
 msgstr "Se ha eliminado el servicio '%s'."
 
 #: src/commands/services/list.cc:94
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 #: src/commands/services/list.cc:95
 msgid "Config"
-msgstr ""
+msgstr "Configuración"
 
 #: src/commands/services/list.cc:137
 msgid "services (ls) [OPTIONS] [SERVICE] ..."
-msgstr ""
+msgstr "services (ls) [OPCIONES] [SERVICIO] ..."
 
 #: src/commands/services/list.cc:138
 msgid "List all defined services."
@@ -4995,11 +5070,6 @@ msgstr "Sale de la shell en uso de zypper."
 msgid "This command only makes sense in the zypper shell."
 msgstr "Este comando solo tiene sentido en la shell de zypper."
 
-#: src/commands/solveroptionset.cc:24
-#, boost-format
-msgid "Valid values: %1%"
-msgstr "Valores válidos: %1%"
-
 #: src/commands/solveroptionset.cc:36 src/commands/solveroptionset.cc:59
 msgid "Solver options"
 msgstr "Opciones del sistema de resolución"
@@ -5117,69 +5187,16 @@ msgid "Uninstalling source packages is not supported."
 msgstr "No se admite la desinstalación de paquetes de origen."
 
 #. translators: %1% is the name of the command which has no man page available.
-#: src/commands/subcommand.cc:88
+#: src/commands/subcommand.cc:87
 #, boost-format
 msgid "No manual entry for %1%"
 msgstr "No hay entrada en el manual para %1%"
 
-#: src/commands/subcommand.cc:103
+#: src/commands/subcommand.cc:102
 msgid "none"
 msgstr "ninguno"
 
-#: src/commands/subcommand.cc:332
-#, boost-format
-msgid "cannot exec %1% (%2%)"
-msgstr "no es posible ejecutar %1% (%2%)"
-
-#. translators: %1% - command name or path
-#. translators: %2% - system error message
-#: src/commands/subcommand.cc:341
-#, boost-format
-msgid "fork for %1% failed (%2%)"
-msgstr "fork de %1% incorrecto (%2%)"
-
-#. translators: %1% - command name or path
-#. translators: %2% - system error message
-#: src/commands/subcommand.cc:360
-#, boost-format
-msgid "waitpid for %1% failed (%2%)"
-msgstr "waitpid de %1% incorrecto (%2%)"
-
-#. translators: %1% - command name or path
-#. translators: %2% - returned PID (number)
-#. translators: %3% - expected PID (number)
-#: src/commands/subcommand.cc:370
-#, boost-format
-msgid "waitpid for %1% returns unexpected pid %2% while waiting for %3%"
-msgstr "waitpid de %1% devuelve pid %2% inesperado a la espera de %3%"
-
-#. translators: %1% - command name or path
-#. translators: %2% - signal number
-#. translators: %3% - signal name
-#: src/commands/subcommand.cc:381
-#, boost-format
-msgid "%1% was killed by signal %2% (%3%)"
-msgstr "%1% interrumpido por la señal %2% (%3%)"
-
-#: src/commands/subcommand.cc:385
-msgid "core dumped"
-msgstr "núcleo volcado"
-
-#. translators: %1% - command name or path
-#. translators: %2% - exit code (number)
-#: src/commands/subcommand.cc:395
-#, boost-format
-msgid "%1% exited with status %2%"
-msgstr "%1% cerrado con el estado %2%"
-
-#. translators: %1% - command name or path
-#. translators: %2% - status (number)
-#: src/commands/subcommand.cc:410
-#, boost-format
-msgid "waitpid for %1% returns unexpected exit status %2%"
-msgstr "waitpid para %1% devuelve el estado de salida inesperado %2%"
-
-#: src/commands/subcommand.cc:443
+#: src/commands/subcommand.cc:240
 #, boost-format
 msgid ""
 "Zypper subcommands are standalone executables that live in the\n"
@@ -5206,7 +5223,7 @@ msgstr ""
 "escribir extensiones locales de zypper que no residan en el espacio del "
 "sistema.\n"
 
-#: src/commands/subcommand.cc:458
+#: src/commands/subcommand.cc:255
 #, boost-format
 msgid ""
 "Using zypper global-options together with subcommands, as well as\n"
@@ -5217,17 +5234,17 @@ msgstr ""
 "ni ejecutar subcomandos en '%1%'.\n"
 
 #. translators: headline of an enumeration; %1% is a directory name
-#: src/commands/subcommand.cc:469
+#: src/commands/subcommand.cc:266
 #, boost-format
 msgid "Available zypper subcommands in '%1%'"
 msgstr "Subcomandos de zypper disponibles en '%1%'"
 
 #. translators: headline of an enumeration
-#: src/commands/subcommand.cc:475
+#: src/commands/subcommand.cc:272
 msgid "Zypper subcommands available from elsewhere on your $PATH"
 msgstr "Subcomandos de zypper disponibles en otras ubicaciones de su $PATH"
 
-#: src/commands/subcommand.cc:480
+#: src/commands/subcommand.cc:277
 msgid ""
 "Using zypper subcommands available from elsewhere on your $PATH is disabled "
 "in zypper.conf."
@@ -5236,7 +5253,7 @@ msgstr ""
 "$PATH está inhabilitado en zypper.conf."
 
 #. translators: helptext; %1% is a zypper command
-#: src/commands/subcommand.cc:485
+#: src/commands/subcommand.cc:282
 #, boost-format
 msgid "Type '%1%' to get subcommand-specific help if available."
 msgstr ""
@@ -5244,16 +5261,16 @@ msgstr ""
 "de que esté disponible."
 
 #. translators: %1% - command name
-#: src/commands/subcommand.cc:508
+#: src/commands/subcommand.cc:305
 #, boost-format
 msgid "Manual entry for %1% can't be shown"
 msgstr "No es posible mostrar la entrada manual de %1%"
 
-#: src/commands/subcommand.cc:522
+#: src/commands/subcommand.cc:319
 msgid "Lists available subcommands."
 msgstr "Enumera los subcomandos disponibles."
 
-#: src/commands/subcommand.cc:523
+#: src/commands/subcommand.cc:320
 msgid ""
 "Lists available subcommands. Using zypper subcommands found on your $PATH is "
 "disabled in zypper.conf."
@@ -5262,12 +5279,12 @@ msgstr ""
 "en su $PATH está deshabilitado en zypper.conf."
 
 #. Currently no concept how to handle global options and ZYPPlock
-#: src/commands/subcommand.cc:626
+#: src/commands/subcommand.cc:429
 msgid "Zypper shell does not support execution of subcommands."
 msgstr "El intérprete Zypper no admite la ejecución de subcomandos."
 
 #. translators: %1%  - is the name of a subcommand
-#: src/commands/subcommand.cc:640
+#: src/commands/subcommand.cc:443
 #, boost-format
 msgid "Subcommand %1% does not support zypper global options."
 msgstr ""
@@ -5374,7 +5391,7 @@ msgstr ""
 msgid "Argument resolves to no package"
 msgstr "El argumento se resuelve sin paquete"
 
-#: src/commands/utils/download.cc:254 src/solve-commit.cc:1121
+#: src/commands/utils/download.cc:254 src/solve-commit.cc:1122
 msgid "Nothing to do."
 msgstr "No hay nada que hacer."
 
@@ -5700,7 +5717,7 @@ msgstr "Versión"
 #. translators: property name; short; used like "Name: value"
 #. translators: package architecture (header)
 #: src/info.cc:96 src/search.cc:54 src/search.cc:460 src/search.cc:510
-#: src/update.cc:795
+#: src/update.cc:825
 msgid "Arch"
 msgstr "Arquitectura"
 
@@ -5797,7 +5814,7 @@ msgstr "URL ascendente"
 #. translators: property name; short; used like "Name: value"
 #. translator: Table column header.
 #. Name
-#: src/info.cc:501 src/update.cc:406 src/utils/misc.cc:325
+#: src/info.cc:501 src/update.cc:429 src/utils/misc.cc:325
 #: src/utils/misc.cc:367
 msgid "Category"
 msgstr "Categoría"
@@ -5837,7 +5854,7 @@ msgstr "Sugerido"
 #. translators: A pattern has a 1:1 relation to a .rpm package defining it's properties AKA the pattern's Buddy.
 #: src/info.cc:697
 msgid "Buddy Package"
-msgstr ""
+msgstr "Paquete amigo"
 
 #. translators: property name; short; used like "Name: value"
 #: src/info.cc:701
@@ -5862,7 +5879,7 @@ msgstr "(vacío)"
 #. TranslatorExplanation S stands for Status
 #: src/info.cc:717 src/info.cc:936 src/locales.cc:199 src/search.cc:46
 #: src/search.cc:198 src/search.cc:303 src/search.cc:456 src/search.cc:503
-#: src/update.cc:784
+#: src/update.cc:814
 msgid "S"
 msgstr "E"
 
@@ -6196,8 +6213,8 @@ msgstr "Error al inhabilitar el repositorio '%s'."
 msgid "Problem retrieving files from '%s'."
 msgstr "Error al obtener los archivos de '%s'."
 
-#: src/repos.cc:341 src/repos.cc:1859 src/solve-commit.cc:990
-#: src/solve-commit.cc:1022 src/solve-commit.cc:1046
+#: src/repos.cc:341 src/repos.cc:1869 src/solve-commit.cc:991
+#: src/solve-commit.cc:1023 src/solve-commit.cc:1047
 msgid "Please see the above error message for a hint."
 msgstr "Consulte el mensaje de error anterior para obtener sugerencias."
 
@@ -6270,34 +6287,34 @@ msgstr ""
 msgid "Error building the cache:"
 msgstr "Error al generar el caché:"
 
-#: src/repos.cc:673
+#: src/repos.cc:685
 #, c-format, boost-format
 msgid "Repository '%s' not found by its alias, number, or URI."
 msgstr "No se ha encontrado el repositorio '%s' por su alias, número o URI."
 
-#: src/repos.cc:675
+#: src/repos.cc:687
 #, c-format, boost-format
 msgid "Use '%s' to get the list of defined repositories."
 msgstr "Utilice '%s' para obtener la lista de los repositorios definidos."
 
-#: src/repos.cc:695
+#: src/repos.cc:707
 #, c-format, boost-format
 msgid "Ignoring disabled repository '%s'"
 msgstr "Se va a ignorar el repositorio inhabilitado '%s'"
 
-#: src/repos.cc:779
+#: src/repos.cc:791
 #, c-format, boost-format
 msgid "Global option '%s' can be used to temporarily enable repositories."
 msgstr ""
 "La opción global '%s' se puede usar para habilitar temporalmente los "
 "repositorios."
 
-#: src/repos.cc:795 src/repos.cc:801
+#: src/repos.cc:807 src/repos.cc:813
 #, c-format, boost-format
 msgid "Ignoring repository '%s' because of '%s' option."
 msgstr "Se va a ignorar el repositorio '%s' debido a la opción '%s'."
 
-#: src/repos.cc:822 src/repos.cc:915
+#: src/repos.cc:834 src/repos.cc:927
 #, c-format, boost-format
 msgid "Temporarily enabling repository '%s'."
 msgstr "Se está habilitando temporalmente el repositorio '%s'."
@@ -6305,7 +6322,7 @@ msgstr "Se está habilitando temporalmente el repositorio '%s'."
 #. bsc#1235636: Asks to suppress reporting the Exception (usually: No permission to
 #. write repository cache), because it scares. This was was indeed the legacy behavior:
 #. SUPPRESS: zypper.out().error( ex, "Problem" );
-#: src/repos.cc:879
+#: src/repos.cc:891
 #, c-format, boost-format
 msgid ""
 "Repository '%s' is out-of-date. You can run 'zypper refresh' as root to "
@@ -6314,7 +6331,7 @@ msgstr ""
 "El repositorio '%s' no está actualizado. Puede ejecutar 'zypper refresh' "
 "como usuario root para actualizarlo."
 
-#: src/repos.cc:896
+#: src/repos.cc:908
 #, c-format, boost-format
 msgid ""
 "The metadata cache needs to be built for the '%s' repository. You can run "
@@ -6323,82 +6340,82 @@ msgstr ""
 "Es necesario construir el caché de metadatos para el repositorio '%s'. Puede "
 "ejecutar 'zypper refresh' como usuario root para hacerlo."
 
-#: src/repos.cc:922
+#: src/repos.cc:934
 #, c-format, boost-format
 msgid "Repository '%s' stays disabled."
 msgstr "El repositorio '%s' permanece inhabilitado."
 
-#: src/repos.cc:969
+#: src/repos.cc:981
 msgid "Initializing Target"
 msgstr "Inicializando destino"
 
-#: src/repos.cc:977
+#: src/repos.cc:989
 msgid "Target initialization failed:"
 msgstr "Error al inicializar el destino:"
 
-#: src/repos.cc:1059
+#: src/repos.cc:1071
 #, c-format, boost-format
 msgid "Cleaning metadata cache for '%s'."
 msgstr "Borrando el caché de metadatos para '%s'."
 
-#: src/repos.cc:1067
+#: src/repos.cc:1079
 #, c-format, boost-format
 msgid "Cleaning raw metadata cache for '%s'."
 msgstr "Borrando el caché de metadatos en bruto para '%s'."
 
-#: src/repos.cc:1073
+#: src/repos.cc:1085
 #, c-format, boost-format
 msgid "Keeping raw metadata cache for %s '%s'."
 msgstr "Conservando el caché de metadatos en bruto para %s '%s'."
 
 #. translators: meaning the cached rpm files
-#: src/repos.cc:1080
+#: src/repos.cc:1092
 #, c-format, boost-format
 msgid "Cleaning packages for '%s'."
 msgstr "Borrando paquetes de '%s'."
 
-#: src/repos.cc:1088
+#: src/repos.cc:1100
 #, c-format, boost-format
 msgid "Cannot clean repository '%s' because of an error."
 msgstr "No es posible borrar el repositorio '%s' debido a un error."
 
-#: src/repos.cc:1099
+#: src/repos.cc:1111
 msgid "Cleaning installed packages cache."
 msgstr "Borrando el caché de paquetes instalados."
 
-#: src/repos.cc:1108
+#: src/repos.cc:1120
 msgid "Cannot clean installed packages cache because of an error."
 msgstr ""
 "No es posible borrar el caché de paquetes instalados debido a un error."
 
-#: src/repos.cc:1126
+#: src/repos.cc:1138
 msgid "Could not clean the repositories because of errors."
 msgstr "No es posible borrar los repositorios debido a errores."
 
-#: src/repos.cc:1132
+#: src/repos.cc:1144
 msgid "Some of the repositories have not been cleaned up because of an error."
 msgstr "Algunos de los repositorios no se han borrado debido a un error."
 
-#: src/repos.cc:1137
+#: src/repos.cc:1149
 msgid "Specified repositories have been cleaned up."
 msgstr "Los repositorios especificados se han borrado."
 
-#: src/repos.cc:1139
+#: src/repos.cc:1151
 msgid "All repositories have been cleaned up."
 msgstr "Todos los repositorios se han borrado."
 
-#: src/repos.cc:1161
+#: src/repos.cc:1173
 msgid "This is a changeable read-only media (CD/DVD), disabling autorefresh."
 msgstr ""
 "Soporte modificable de sólo lectura (CD/DVD), que desactiva la función de "
 "actualización automática."
 
-#: src/repos.cc:1182
+#: src/repos.cc:1194
 #, c-format, boost-format
 msgid "Invalid repository alias: '%s'"
 msgstr "Alias de repositorio no válido: '%s'"
 
-#: src/repos.cc:1199
+#: src/repos.cc:1211
 msgid ""
 "Could not determine the type of the repository. Please check if the defined "
 "URIs (see below) point to a valid repository:"
@@ -6406,26 +6423,26 @@ msgstr ""
 "No es posible determinar el tipo de repositorio. Compruebe si los URI "
 "definidos (ver más abajo) apuntan a un repositorio válido:"
 
-#: src/repos.cc:1205
+#: src/repos.cc:1217
 msgid "Can't find a valid repository at given location:"
 msgstr "No se encuentra un repositorio válido en la ubicación proporcionada:"
 
-#: src/repos.cc:1213
+#: src/repos.cc:1225
 msgid "Problem transferring repository data from specified URI:"
 msgstr ""
 "Problema al transferir datos del repositorio desde el URI especificado:"
 
-#: src/repos.cc:1214
+#: src/repos.cc:1226
 msgid "Please check whether the specified URI is accessible."
 msgstr "Compruebe si es posible acceder al URI especificado."
 
-#: src/repos.cc:1221
+#: src/repos.cc:1233
 msgid "Unknown problem when adding repository:"
 msgstr "Se ha producido un error desconocido al añadir el repositorio:"
 
 #. translators: BOOST STYLE POSITIONAL DIRECTIVES ( %N% )
 #. translators: %1% - a repository name
-#: src/repos.cc:1231
+#: src/repos.cc:1243
 #, boost-format
 msgid ""
 "GPG checking is disabled in configuration of repository '%1%'. Integrity and "
@@ -6434,143 +6451,143 @@ msgstr ""
 "La comprobación GPG está inhabilitada en la configuración del repositorio "
 "'%1%'. No es posible verificar la integridad ni el origen de los paquetes."
 
-#: src/repos.cc:1236
+#: src/repos.cc:1248
 #, c-format, boost-format
 msgid "Repository '%s' successfully added"
 msgstr "El repositorio '%s' se ha añadido correctamente"
 
-#: src/repos.cc:1262
+#: src/repos.cc:1274
 #, c-format, boost-format
 msgid "Reading data from '%s' media is delayed until next refresh."
 msgstr ""
 "Se ha retrasado la lectura de datos de '%s' hasta la próxima actualización."
 
-#: src/repos.cc:1267
+#: src/repos.cc:1279
 #, c-format, boost-format
 msgid "Reading data from '%s' media"
 msgstr "Leyendo datos desde el medio '%s'"
 
-#: src/repos.cc:1273
+#: src/repos.cc:1285
 #, c-format, boost-format
 msgid "Problem reading data from '%s' media"
 msgstr "Problema al leer los datos desde el medio '%s'"
 
-#: src/repos.cc:1274
+#: src/repos.cc:1286
 msgid "Please check if your installation media is valid and readable."
 msgstr "Compruebe si el medio de instalación es válido y se puede leer."
 
-#: src/repos.cc:1345
+#: src/repos.cc:1357
 msgid "Problem accessing the file at the specified URI"
 msgstr "Problema al acceder al archivo en el URI especificado"
 
-#: src/repos.cc:1346
+#: src/repos.cc:1358
 msgid "Please check if the URI is valid and accessible."
 msgstr "Compruebe si el URI es válido y se puede acceder a él."
 
-#: src/repos.cc:1353
+#: src/repos.cc:1365
 msgid "Problem parsing the file at the specified URI"
 msgstr "Problema al analizar el archivo en el URI especificado"
 
 #. TranslatorExplanation Don't translate the '.repo' string.
-#: src/repos.cc:1355
+#: src/repos.cc:1367
 msgid "Is it a .repo file?"
 msgstr "¿Se trata de un archivo .repo?"
 
-#: src/repos.cc:1362
+#: src/repos.cc:1374
 msgid "Problem encountered while trying to read the file at the specified URI"
 msgstr "Problema al intentar leer el archivo en el URI especificado"
 
-#: src/repos.cc:1375
+#: src/repos.cc:1387
 msgid "Repository with no alias defined found in the file, skipping."
 msgstr ""
 "Se ha encontrado en el archivo un repositorio sin alias definido. Se va a "
 "omitir."
 
-#: src/repos.cc:1381
+#: src/repos.cc:1393
 #, c-format, boost-format
 msgid "Repository '%s' has no URI defined, skipping."
 msgstr "El repositorio '%s' no tiene ningún URI definido. Se va a omitir."
 
-#: src/repos.cc:1429
+#: src/repos.cc:1441
 #, c-format, boost-format
 msgid "Repository '%s' has been removed."
 msgstr "Se ha eliminado el repositorio '%s'."
 
-#: src/repos.cc:1577
+#: src/repos.cc:1589
 #, c-format, boost-format
 msgid "Repository '%s' priority has been left unchanged (%d)"
 msgstr "La prioridad del repositorio '%s' se ha dejado sin cambios (%d)"
 
-#: src/repos.cc:1610
+#: src/repos.cc:1622
 #, c-format, boost-format
 msgid "Repository '%s' has been successfully enabled."
 msgstr "Se ha habilitado correctamente el repositorio '%s'."
 
-#: src/repos.cc:1612
+#: src/repos.cc:1624
 #, c-format, boost-format
 msgid "Repository '%s' has been successfully disabled."
 msgstr "Se ha inhabilitado correctamente el repositorio '%s'."
 
-#: src/repos.cc:1619
+#: src/repos.cc:1631
 #, c-format, boost-format
 msgid "Autorefresh has been enabled for repository '%s'."
 msgstr "La actualización automática se ha habilitado para el repositorio '%s'."
 
-#: src/repos.cc:1621
+#: src/repos.cc:1633
 #, c-format, boost-format
 msgid "Autorefresh has been disabled for repository '%s'."
 msgstr ""
 "La actualización automática se ha inhabilitado para el repositorio '%s'."
 
-#: src/repos.cc:1628
+#: src/repos.cc:1640
 #, c-format, boost-format
 msgid "RPM files caching has been enabled for repository '%s'."
 msgstr ""
 "Se ha habilitado el almacenamiento en caché de los archivos RPM para el "
 "repositorio '%s'."
 
-#: src/repos.cc:1630
+#: src/repos.cc:1642
 #, c-format, boost-format
 msgid "RPM files caching has been disabled for repository '%s'."
 msgstr ""
 "Se ha inhabilitado el almacenamiento en caché de los archivos RPM para el "
 "repositorio '%s'."
 
-#: src/repos.cc:1637
+#: src/repos.cc:1649
 #, c-format, boost-format
 msgid "GPG check has been enabled for repository '%s'."
 msgstr "Se ha habilitado la comprobación GPG para el repositorio '%s'."
 
-#: src/repos.cc:1639
+#: src/repos.cc:1651
 #, c-format, boost-format
 msgid "GPG check has been disabled for repository '%s'."
 msgstr "Se ha inhabilitado la comprobación GPG para el repositorio '%s'."
 
-#: src/repos.cc:1645
+#: src/repos.cc:1657
 #, c-format, boost-format
 msgid "Repository '%s' priority has been set to %d."
 msgstr "La prioridad del repositorio '%s' se ha definido como %d."
 
-#: src/repos.cc:1651
+#: src/repos.cc:1663
 #, c-format, boost-format
 msgid "Name of repository '%s' has been set to '%s'."
 msgstr "El nombre del repositorio '%s' se ha definido como '%s'."
 
-#: src/repos.cc:1662
+#: src/repos.cc:1674
 #, c-format, boost-format
 msgid "Nothing to change for repository '%s'."
 msgstr "No hay cambios que realizar en el repositorio '%s'."
 
-#: src/repos.cc:1669
+#: src/repos.cc:1681
 #, c-format, boost-format
 msgid "Leaving repository %s unchanged."
 msgstr "El repositorio %s se va a mantener sin cambios."
 
-#: src/repos.cc:1756
+#: src/repos.cc:1766
 msgid "Loading repository data..."
 msgstr "Cargando datos del repositorio..."
 
-#: src/repos.cc:1758
+#: src/repos.cc:1768
 msgid ""
 "No repositories defined. Operating only with the installed resolvables. "
 "Nothing can be installed."
@@ -6578,45 +6595,45 @@ msgstr ""
 "No hay repositorios definidos. Se trabajará solo con las resoluciones "
 "instaladas. No se puede instalar nada."
 
-#: src/repos.cc:1781
+#: src/repos.cc:1791
 #, c-format, boost-format
 msgid "Retrieving repository '%s' data..."
 msgstr "Obteniendo los datos del repositorio '%s'..."
 
-#: src/repos.cc:1789
+#: src/repos.cc:1799
 #, c-format, boost-format
 msgid "Repository '%s' not cached. Caching..."
 msgstr "Repositorio '%s' sin almacenar en caché. Almacenando en caché..."
 
-#: src/repos.cc:1795 src/repos.cc:1829
+#: src/repos.cc:1805 src/repos.cc:1839
 #, c-format, boost-format
 msgid "Problem loading data from '%s'"
 msgstr "Problema al cargar los datos desde '%s'"
 
-#: src/repos.cc:1799
+#: src/repos.cc:1809
 #, c-format, boost-format
 msgid "Repository '%s' could not be refreshed. Using old cache."
 msgstr ""
 "No es posible actualizar el repositorio '%s'. Se utilizará el caché "
 "existente."
 
-#: src/repos.cc:1803 src/repos.cc:1832
+#: src/repos.cc:1813 src/repos.cc:1842
 #, c-format, boost-format
 msgid "Resolvables from '%s' not loaded because of error."
 msgstr "No se han cargado las resoluciones de '%s' debido a un error."
 
-#: src/repos.cc:1819
+#: src/repos.cc:1829
 #, boost-format
 msgid "Repository '%1%' metadata expired since %2%."
 msgstr "Los metadatos del repositorio %1% caducaron el %2%."
 
 #. translators: the first %s is 'zypper refresh' and the second 'zypper clean -m'
-#: src/repos.cc:1831
+#: src/repos.cc:1841
 #, c-format, boost-format
 msgid "Try '%s', or even '%s' before doing so."
 msgstr "Pruebe con '%s', o incluso con '%s', antes de hacerlo."
 
-#: src/repos.cc:1836
+#: src/repos.cc:1846
 msgid ""
 "Repository metadata expired: Check if 'autorefresh' is turned on (zypper "
 "lr), otherwise manually refresh the repository (zypper ref). If this does "
@@ -6628,32 +6645,32 @@ msgstr ""
 "(zypper ref). Si esto no resuelve el problema, podría deberse a que usa una "
 "réplica rota o a que el servidor haya dejado de mantener el repositorio."
 
-#: src/repos.cc:1849
+#: src/repos.cc:1859
 msgid "Reading installed packages..."
 msgstr "Leyendo los paquetes instalados..."
 
-#: src/repos.cc:1858
+#: src/repos.cc:1868
 msgid "Problem occurred while reading the installed packages:"
 msgstr "Se ha producido un problema al leer los paquetes instalados:"
 
-#: src/repos.cc:1875
+#: src/repos.cc:1885
 #, c-format, boost-format
 msgid "'%s' looks like an RPM file. Will try to use it."
-msgstr ""
+msgstr "\"%s\" parece un archivo RPM. Se intentará usar."
 
-#: src/repos.cc:1884
+#: src/repos.cc:1894
 #, c-format, boost-format
 msgid "Problem with the RPM file specified as '%s', skipping."
 msgstr "Problema con el archivo RPM especificado como '%s'. Se va a omitir."
 
-#: src/repos.cc:1906
+#: src/repos.cc:1916
 #, c-format, boost-format
 msgid "Problem reading the RPM header of %s. Is it an RPM file?"
 msgstr ""
 "Problema al leer la cabecera RPM de %s. Compruebe que se trata de un archivo "
 "RPM."
 
-#: src/repos.cc:1926
+#: src/repos.cc:1936
 msgid "Plain RPM files cache"
 msgstr "Caché de archivos RPM sencillo"
 
@@ -6761,19 +6778,19 @@ msgstr "No seleccionar ninguna solución y cancelar."
 msgid "Toggle show detailed conflict information."
 msgstr "Mostrar u ocultar información detallada del conflicto."
 
-#: src/solve-commit.cc:230
+#: src/solve-commit.cc:231
 #, c-format, boost-format
 msgid "Applying solution %s"
 msgstr "Se está aplicando la solución %s"
 
-#: src/solve-commit.cc:247
+#: src/solve-commit.cc:248
 msgid "Resolver failed but reported no problems."
 msgstr ""
 "El solucionador de problemas ha fallado, pero no ha informado de ningún "
 "problema."
 
 #. display the number of problems
-#: src/solve-commit.cc:259
+#: src/solve-commit.cc:260
 #, c-format, boost-format
 msgid "%d Problem:"
 msgid_plural "%d Problems:"
@@ -6781,45 +6798,45 @@ msgstr[0] "%d problema:"
 msgstr[1] "%d problemas:"
 
 #. translator: The tag says that the preceding dependency problem is auto-resolved by applying the following solution
-#: src/solve-commit.cc:292
+#: src/solve-commit.cc:293
 msgid "Autoresolve:"
 msgstr "Resolver automáticamente:"
 
-#: src/solve-commit.cc:321
+#: src/solve-commit.cc:322
 msgid "Resolving dependencies..."
 msgstr "Resolviendo dependencias..."
 
-#: src/solve-commit.cc:382
+#: src/solve-commit.cc:383
 msgid "Force resolution:"
 msgstr "Forzar resolución:"
 
-#: src/solve-commit.cc:481
+#: src/solve-commit.cc:482
 msgid "Verifying dependencies..."
 msgstr "Verificando dependencias..."
 
 #. Here: compute the full upgrade
-#: src/solve-commit.cc:531
+#: src/solve-commit.cc:532
 msgid "Computing upgrade..."
 msgstr "Calculando actualización..."
 
-#: src/solve-commit.cc:545
+#: src/solve-commit.cc:546
 msgid "Generating solver test case..."
 msgstr "Generando un caso de prueba del sistema de resolución..."
 
-#: src/solve-commit.cc:547
+#: src/solve-commit.cc:548
 #, c-format, boost-format
 msgid "Solver test case generated successfully at %s."
 msgstr ""
 "El caso de prueba del sistema de resolución se ha generado correctamente en "
 "%s."
 
-#: src/solve-commit.cc:550
+#: src/solve-commit.cc:551
 msgid "Error creating the solver test case."
 msgstr ""
 "Se ha producido un error al crear el caso de prueba del sistema de "
 "resolución."
 
-#: src/solve-commit.cc:602
+#: src/solve-commit.cc:603
 msgid ""
 "Explicitly selecting DownloadAsNeeded also selects the classic_rpmtrans "
 "backend."
@@ -6827,7 +6844,7 @@ msgstr ""
 "Si se selecciona explícitamente DownloadAsNeeded, también se selecciona el "
 "sistema secundario classic_rpmtrans."
 
-#: src/solve-commit.cc:620
+#: src/solve-commit.cc:621
 #, c-format, boost-format
 msgid ""
 "Check for running processes using deleted libraries is disabled in "
@@ -6837,11 +6854,11 @@ msgstr ""
 "está inhabilitada en zypper.conf. Ejecute '%s' para realizar la comprobación "
 "manualmente."
 
-#: src/solve-commit.cc:636
+#: src/solve-commit.cc:637
 msgid "Skip check:"
 msgstr "Omitir comprobación:"
 
-#: src/solve-commit.cc:643
+#: src/solve-commit.cc:644
 #, boost-format
 msgid ""
 "There are running programs which still use files and libraries deleted or "
@@ -6853,33 +6870,33 @@ msgstr ""
 "les apliquen las últimas actualizaciones. Ejecute %1% para mostrar estos "
 "programas."
 
-#: src/solve-commit.cc:657
+#: src/solve-commit.cc:658
 msgid "Update notifications were received from the following packages:"
 msgstr ""
 "Actualizar notificaciones cuando se reciban desde los siguientes paquetes:"
 
-#: src/solve-commit.cc:666
+#: src/solve-commit.cc:667
 #, c-format, boost-format
 msgid "Message from package %s:"
 msgstr "Mensaje desde el paquete %s:"
 
-#: src/solve-commit.cc:674
+#: src/solve-commit.cc:675
 msgid "y/n"
 msgstr "s/n"
 
-#: src/solve-commit.cc:675
+#: src/solve-commit.cc:676
 msgid "View the notifications now?"
 msgstr "¿Desea ver las notificaciones ahora?"
 
-#: src/solve-commit.cc:721
+#: src/solve-commit.cc:722
 msgid "Computing distribution upgrade..."
 msgstr "Calculando actualización de distribución..."
 
-#: src/solve-commit.cc:726
+#: src/solve-commit.cc:727
 msgid "Resolving package dependencies..."
 msgstr "Resolviendo dependencias de paquete..."
 
-#: src/solve-commit.cc:788
+#: src/solve-commit.cc:789
 msgid ""
 "Some of the dependencies of installed packages are broken. In order to fix "
 "these dependencies, the following actions need to be taken:"
@@ -6887,7 +6904,7 @@ msgstr ""
 "Algunas de las dependencias de los paquetes instalados son incorrectas. Para "
 "corregir las dependencias, se deben realizar las siguientes acciones:"
 
-#: src/solve-commit.cc:795
+#: src/solve-commit.cc:796
 msgid "Root privileges are required to fix broken package dependencies."
 msgstr ""
 "Se requieren privilegios de usuario root para corregir las dependencias de "
@@ -6903,12 +6920,12 @@ msgstr ""
 #. The answers should be lower case letters, but in general, any UTF-8
 #. string will do.
 #. ! \todo add c for changelog and x for explain (show the dep tree)
-#: src/solve-commit.cc:817
+#: src/solve-commit.cc:818
 msgid "y/n/p/v/a/r/m/d/g"
 msgstr "s/n/p/v/a/r/p/d/b"
 
 #. translators: help text for 'y' option in the 'Continue?' prompt
-#: src/solve-commit.cc:822
+#: src/solve-commit.cc:823
 msgid ""
 "Yes, accept the summary and proceed with installation/removal of packages."
 msgstr ""
@@ -6916,12 +6933,12 @@ msgstr ""
 "paquetes."
 
 #. translators: help text for 'n' option in the 'Continue?' prompt
-#: src/solve-commit.cc:824
+#: src/solve-commit.cc:825
 msgid "No, cancel the operation."
 msgstr "No, cancelar la operación."
 
 #. translators: help text for 'p' option in the 'Continue?' prompt
-#: src/solve-commit.cc:826
+#: src/solve-commit.cc:827
 msgid ""
 "Restart solver in no-force-resolution mode in order to show dependency "
 "problems."
@@ -6930,60 +6947,60 @@ msgstr ""
 "mostrar los problemas de dependencias."
 
 #. translators: help text for 'v' option in the 'Continue?' prompt
-#: src/solve-commit.cc:828
+#: src/solve-commit.cc:829
 msgid "Toggle display of package versions."
 msgstr "Muestra u oculta la versión de los paquetes."
 
 #. translators: help text for 'a' option in the 'Continue?' prompt
-#: src/solve-commit.cc:830
+#: src/solve-commit.cc:831
 msgid "Toggle display of package architectures."
 msgstr "Muestra u oculta la arquitectura de los paquetes."
 
 #. translators: help text for 'r' option in the 'Continue?' prompt
-#: src/solve-commit.cc:832
+#: src/solve-commit.cc:833
 msgid ""
 "Toggle display of repositories from which the packages will be installed."
 msgstr ""
 "Muestra u oculta los repositorios desde donde se instalarán los paquetes."
 
 #. translators: help text for 'm' option in the 'Continue?' prompt
-#: src/solve-commit.cc:834
+#: src/solve-commit.cc:835
 msgid "Toggle display of package vendor names."
 msgstr "Muestra u oculta los nombres de los proveedores de paquetes."
 
 #. translators: help text for 'd' option in the 'Continue?' prompt
-#: src/solve-commit.cc:836
+#: src/solve-commit.cc:837
 msgid "Toggle between showing all details and as few details as possible."
 msgstr "Muestra todos los detalles o los menos posibles."
 
 #. translators: help text for 'g' option in the 'Continue?' prompt
-#: src/solve-commit.cc:838
+#: src/solve-commit.cc:839
 msgid "View the summary in pager."
 msgstr "Muestra el resumen en el paginador."
 
-#: src/solve-commit.cc:845
+#: src/solve-commit.cc:846
 msgid "Backend"
 msgstr "Backend"
 
-#: src/solve-commit.cc:959
+#: src/solve-commit.cc:960
 msgid "committing"
 msgstr "asignando"
 
-#: src/solve-commit.cc:961
+#: src/solve-commit.cc:962
 msgid "(dry run)"
 msgstr "(ejecución de prueba)"
 
-#: src/solve-commit.cc:989 src/solve-commit.cc:1023
+#: src/solve-commit.cc:990 src/solve-commit.cc:1024
 msgid "Problem retrieving the package file from the repository:"
 msgstr "Problema al obtener el paquete del repositorio:"
 
 #. translators: the first %s is 'zypper refresh' and the second is repo alias
-#: src/solve-commit.cc:1020
+#: src/solve-commit.cc:1021
 #, c-format, boost-format
 msgid "Repository '%s' is out of date. Running '%s' might help."
 msgstr "El repositorio '%s' no está actualizado. Puede ser útil ejecutar '%s'."
 
-#: src/solve-commit.cc:1031
+#: src/solve-commit.cc:1032
 msgid ""
 "The package integrity check failed. This may be a problem with the "
 "repository or media. Try one of the following:\n"
@@ -7001,11 +7018,11 @@ msgstr ""
 "- utilice otro medio de instalación (si, por ejemplo, está dañado),\n"
 "- utilice otro repositorio."
 
-#: src/solve-commit.cc:1045
+#: src/solve-commit.cc:1046
 msgid "Problem occurred during or after installation or removal of packages:"
 msgstr "Problema durante la instalación o la eliminación de paquetes:"
 
-#: src/solve-commit.cc:1084
+#: src/solve-commit.cc:1085
 msgid ""
 "One of the installed patches requires a reboot of your machine. Reboot as "
 "soon as possible."
@@ -7013,7 +7030,7 @@ msgstr ""
 "Uno de los parches instalados requiere que se reinicie el equipo. Hágalo lo "
 "antes posible."
 
-#: src/solve-commit.cc:1097
+#: src/solve-commit.cc:1098
 msgid ""
 "One of the installed patches affects the package manager itself. Run this "
 "command once more to install any other needed patches."
@@ -7021,12 +7038,12 @@ msgstr ""
 "Uno de los parches instalados afecta al gestor de paquetes en sí. Ejecute "
 "otra vez este comando para cualquier otro parche necesario."
 
-#: src/solve-commit.cc:1119
+#: src/solve-commit.cc:1120
 msgid "Dependencies of all installed packages are satisfied."
 msgstr "Las dependencias de todos los paquetes instalados están satisfechas."
 
 #. translator: stats table header (plural number is %2%)
-#: src/update.cc:336
+#: src/update.cc:359
 #, boost-format
 msgid "Considering %1% out of %2% applicable patches:"
 msgid_plural "Considering %1% out of %2% applicable patches:"
@@ -7034,7 +7051,7 @@ msgstr[0] "Se considera %1% de los %2% parches aplicables:"
 msgstr[1] "Se consideran %1% de los %2% parches aplicables:"
 
 #. translator: stats table header
-#: src/update.cc:340
+#: src/update.cc:363
 #, boost-format
 msgid "Found %1% applicable patch:"
 msgid_plural "Found %1% applicable patches:"
@@ -7042,7 +7059,7 @@ msgstr[0] "Se ha encontrado %1% parche aplicable:"
 msgstr[1] "Se han encontrado %1% parches aplicables:"
 
 #. translator: stats summary
-#: src/update.cc:350
+#: src/update.cc:373
 #, c-format, boost-format
 msgid "%d patch locked"
 msgid_plural "%d patches locked"
@@ -7050,7 +7067,7 @@ msgstr[0] "%d parche bloqueado"
 msgstr[1] "%d parches bloqueados"
 
 #. translator: stats summary
-#: src/update.cc:358
+#: src/update.cc:381
 #, c-format, boost-format
 msgid "%d patch optional"
 msgid_plural "%d patches optional"
@@ -7059,13 +7076,13 @@ msgstr[1] "%d parches opcionales"
 
 #. translator: Hint displayed right adjusted; %1% is a CLI option
 #. "42 patches optional                  (use --with-optional to include optional patches)"
-#: src/update.cc:362
+#: src/update.cc:385
 #, boost-format
 msgid "use '%1%' to include optional patches"
 msgstr "utilice '%1%' para incluir parches opcionales"
 
 #. translator: stats summary
-#: src/update.cc:371
+#: src/update.cc:394
 #, c-format, boost-format
 msgid "%d patch needed"
 msgid_plural "%d patches needed"
@@ -7074,7 +7091,7 @@ msgstr[1] "%d parches necesarios"
 
 # menuentries/menuentry_security.ycp:37
 #. translator: stats summary
-#: src/update.cc:374
+#: src/update.cc:397
 #, c-format, boost-format
 msgid "%d security patch"
 msgid_plural "%d security patches"
@@ -7082,17 +7099,17 @@ msgstr[0] "%d parche de seguridad"
 msgstr[1] "%d parches de seguridad"
 
 #. translator: Table column header.
-#: src/update.cc:408
+#: src/update.cc:431
 msgid "Updatestack"
 msgstr "Pila de actualización"
 
 #. translator: Table column header.
-#: src/update.cc:410 src/update.cc:702
+#: src/update.cc:433 src/update.cc:732
 msgid "Patches"
 msgstr "Parches"
 
 #. translator: Table column header.
-#: src/update.cc:412
+#: src/update.cc:435
 msgid "Locked"
 msgstr "Bloqueadas"
 
@@ -7101,68 +7118,74 @@ msgstr "Bloqueadas"
 #. Category    | Updatestack | Patches | Locked | Included categories
 #. ------------+-------------+---------+--------+---------------------
 #. optional   | ...                      ..... | enhancement, feature
-#: src/update.cc:418
+#: src/update.cc:441
 msgid "Included categories"
 msgstr "Categorías incluidas"
 
 #. translator: Table headline; 'Needed' refers to patches with status 'needed'
-#: src/update.cc:592
+#: src/update.cc:622
 msgid "Needed software management updates will be installed first:"
 msgstr ""
 "Primero se instalarán las actualizaciones de gestión de software necesarias:"
 
-#: src/update.cc:600 src/update.cc:842
+#: src/update.cc:630 src/update.cc:877
 msgid "No updates found."
 msgstr "No se ha encontrado ninguna actualización."
 
 #. translator: Table headline
-#: src/update.cc:607
+#: src/update.cc:637
 msgid "The following updates are also available:"
 msgstr "Las siguientes actualizaciones también están disponibles:"
 
-#: src/update.cc:700
+#: src/update.cc:730
 msgid "Package updates"
 msgstr "Actualizaciones de paquetes"
 
 # menuentries/menuentry_security.ycp:37
-#: src/update.cc:704
+#: src/update.cc:734
 msgid "Pattern updates"
 msgstr "Actualizaciones de patrones"
 
-#: src/update.cc:706
+#: src/update.cc:736
 msgid "Product updates"
 msgstr "Actualizaciones del producto"
 
-#: src/update.cc:794
+#: src/update.cc:824
 msgid "Current Version"
 msgstr "Versión actual"
 
-#: src/update.cc:795
+#: src/update.cc:825
 msgid "Available Version"
 msgstr "Versión disponible"
 
-#: src/update.cc:972
+#: src/update.cc:1019
 msgid "No matching issues found."
 msgstr "No se encuentran problemas que coincidan."
 
-#: src/update.cc:978
+#: src/update.cc:1025
 msgid "The following matches in issue numbers have been found:"
 msgstr "Se han encontrado las siguientes coincidencias por número de problema:"
 
-#: src/update.cc:988
+#: src/update.cc:1035
 msgid "Matches in patch descriptions of the following patches have been found:"
 msgstr ""
 "Se han encontrado coincidencias en las descripciones de los siguientes "
 "parches:"
 
-#: src/update.cc:1050
+#: src/update.cc:1045
+msgid "No matches found for the following issue numbers:"
+msgstr ""
+"No se han encontrado coincidencias para los siguientes números de "
+"incidencias:"
+
+#: src/update.cc:1106
 #, c-format, boost-format
 msgid "Fix for bugzilla issue number %s was not found or is not needed."
 msgstr ""
 "No se ha encontrado una solución para el problema de bugzilla número %s o "
 "puede que no sea necesaria."
 
-#: src/update.cc:1052
+#: src/update.cc:1108
 #, c-format, boost-format
 msgid "Fix for CVE issue number %s was not found or is not needed."
 msgstr ""
@@ -7170,7 +7193,7 @@ msgstr ""
 "que no sea necesaria."
 
 #. translators: keep '%s issue' together, it's something like 'CVE issue' or 'Bugzilla issue'
-#: src/update.cc:1055
+#: src/update.cc:1111
 #, c-format, boost-format
 msgid "Fix for %s issue number %s was not found or is not needed."
 msgstr ""
@@ -7214,6 +7237,59 @@ msgstr ""
 #: src/utils/Augeas.cc:656
 msgid "No config file is in use."
 msgstr "No hay ningún archivo de configuración en uso."
+
+#: src/utils/RunCommand.h:130
+#, boost-format
+msgid "cannot exec %1% (%2%)"
+msgstr "no es posible ejecutar %1% (%2%)"
+
+#. translators: %1% - command name or path
+#. translators: %2% - system error message
+#: src/utils/RunCommand.h:139
+#, boost-format
+msgid "fork for %1% failed (%2%)"
+msgstr "fork de %1% incorrecto (%2%)"
+
+#. translators: %1% - command name or path
+#. translators: %2% - system error message
+#: src/utils/RunCommand.h:158
+#, boost-format
+msgid "waitpid for %1% failed (%2%)"
+msgstr "waitpid de %1% incorrecto (%2%)"
+
+#. translators: %1% - command name or path
+#. translators: %2% - returned PID (number)
+#. translators: %3% - expected PID (number)
+#: src/utils/RunCommand.h:168
+#, boost-format
+msgid "waitpid for %1% returns unexpected pid %2% while waiting for %3%"
+msgstr "waitpid de %1% devuelve pid %2% inesperado a la espera de %3%"
+
+#. translators: %1% - command name or path
+#. translators: %2% - signal number
+#. translators: %3% - signal name
+#: src/utils/RunCommand.h:179
+#, boost-format
+msgid "%1% was killed by signal %2% (%3%)"
+msgstr "%1% interrumpido por la señal %2% (%3%)"
+
+#: src/utils/RunCommand.h:183
+msgid "core dumped"
+msgstr "núcleo volcado"
+
+#. translators: %1% - command name or path
+#. translators: %2% - exit code (number)
+#: src/utils/RunCommand.h:193
+#, boost-format
+msgid "%1% exited with status %2%"
+msgstr "%1% cerrado con el estado %2%"
+
+#. translators: %1% - command name or path
+#. translators: %2% - status (number)
+#: src/utils/RunCommand.h:208
+#, boost-format
+msgid "waitpid for %1% returns unexpected exit status %2%"
+msgstr "waitpid para %1% devuelve el estado de salida inesperado %2%"
 
 #: src/utils/flags/exceptions.cc:22
 #, boost-format
@@ -7598,18 +7674,18 @@ msgstr "Problema al obtener el archivo RPM especificado"
 msgid "Please check whether the file is accessible."
 msgstr "Compruebe si es posible acceder al archivo."
 
-#: src/utils/pager.cc:32
+#: src/utils/pager.cc:34
 #, c-format, boost-format
 msgid "Press '%c' to exit the pager."
 msgstr "Pulse '%c' para salir del paginador."
 
-#: src/utils/pager.cc:42
+#: src/utils/pager.cc:44
 msgid "Use arrows or pgUp/pgDown keys to scroll the text by lines or pages."
 msgstr ""
 "Utilice las teclas de dirección o Av Pág/Re Pág para desplazarse por el "
 "texto línea a línea o página a página."
 
-#: src/utils/pager.cc:44
+#: src/utils/pager.cc:46
 msgid "Use the Enter or Space key to scroll the text by lines or pages."
 msgstr ""
 "Utilice la tecla Intro o la barra espaciadora para recorrer el texto por "
@@ -7713,6 +7789,13 @@ msgstr "Objeto no válido"
 #: src/utils/prompt.h:102
 msgid "Error"
 msgstr "Error"
+
+#~ msgid ""
+#~ "This is a transactional-server, please use transactional-update to update "
+#~ "or modify the system."
+#~ msgstr ""
+#~ "Este es un servidor transaccional, use la actualización transaccional "
+#~ "para actualizar o modificar el sistema."
 
 #, c-format, boost-format
 #~ msgid "'%s' looks like an RPM file. Will try to download it."

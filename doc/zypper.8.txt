@@ -27,6 +27,13 @@ DESCRIPTION
 -----------
 zypper is a command-line interface to ZYpp system management library (libzypp). It can be used to install, update, remove software, manage repositories, perform various queries, and more.
 
+Transactional systems
+~~~~~~~~~~~~~~~~~~~~~
+On a transactional system where the root filesystem is mounted read-only, *zypper* commands that modify the system cannot be executed directly.
+
+If the system provides a *transactional-wrapper* utility, *zypper* will automatically attempt to invoke it. The wrapper transparently executes the *zypper* command within a new, writable snapshot and manages the lifecycle of that snapshot based on the command's exit status.
+
+On transactional systems lacking a *transactional-wrapper*, users must manually invoke specialized tools - such as *transactional-update* - to install, update, or remove software.
 
 CONCEPTS
 --------
@@ -108,7 +115,7 @@ Zypper works with several types of resource objects, called _resolvables_. A res
 +
 Selecting the patch, the conflict is resolved by updating all installed and affected/vulnerable packages to a version providing the fix. When updating the packages zypper always aims for the latest available version. Resolved patches are classified as either *applied* or *not needed*, depending on whether they refer to actually installed packages.
 +
-So installation, update or removal of packages may change the classification of patches referring to these packages. Since libyzpp-17.23.0 the /var/log/zypp/history remembers if a committed transaction changes a patchs classification. If history data are available, patch tables show a column telling _since_ when the patch is in it's current state.
+So installation, update or removal of packages may change the classification of patches referring to these packages. Since libyzpp-17.23.0 the /var/log/zypp/history remembers if a committed transaction changes a patch's classification. If history data are available, patch tables show a column telling _since_ when the patch is in its current state.
 +
 Depending on the kind of defect, patches are classified by _category_ and _severity_. Commonly used values for _category_ are *security*, (*recommended*, *bugfix*), (*optional*, *feature*, *enhancement*) *document* or *yast*. Commonly used values for _severity_ are *critical*, *important*, *moderate*, *low* or *unspecified*. Names listed in parentheses are used synonymously.
 +
@@ -503,9 +510,9 @@ include::{incdir}/option_Solver_Flags_Common.txt[]
 *removeptf* (*rmptf*) [_options_] <PTF|CAPABILITY> ...::
 	Remove (not only) PTFs.
 +
-A remove command which prefers replacing dependant packages to removing them as well. In fact this is a full featured install command with the remove modifier (-) applied to its plain arguments. So 'removeptf foo' is the same as 'install -- -foo'. This is why the command accepts the same options as the install command. It is the recommended way to remove a PTF (Program Temporary Fix).
+A remove command which prefers replacing dependent packages to removing them as well. In fact this is a full featured install command with the remove modifier (-) applied to its plain arguments. So 'removeptf foo' is the same as 'install -- -foo'. This is why the command accepts the same options as the install command. It is the recommended way to remove a PTF (Program Temporary Fix).
 +
-A PTF is typically removed as soon as the fix it provides is applied to the latest official update of the dependant packages. But you don't want the dependant packages to be removed together with the PTF, which is what the remove command would do. The removeptf command however will aim to replace the dependant packages by their official update versions.
+A PTF is typically removed as soon as the fix it provides is applied to the latest official update of the dependent packages. But you don't want the dependent packages to be removed together with the PTF, which is what the remove command would do. The removeptf command however will aim to replace the dependent packages by their official update versions.
 +
 --
 	*supports every option the install command supports*::
@@ -547,6 +554,15 @@ If *patch* is specified, zypper acts as if the *list-patches* command was execut
 
 	*--best-effort*::
 		See the *update* command for description.
+
+	*--filter-version-change* _LEVEL_::
+		Filter updates by version change significance to reduce noise. _LEVEL_ is one of:
++
+*none*;; Show all available updates. This is the default.
+*rebuild*;; Hide updates where only the rebuild counter changed (last dot-segment of the release string). The packaging checkin and upstream version are identical.
+*package*;; Hide updates where only the release changed (checkin and/or rebuild). The upstream version is identical. This is more aggressive than *rebuild*.
++
+Epoch changes are never filtered. This option does not apply to patches (use *list-patches* filtering instead).
 
 	Expert Options: :: Don't use them unless you know you need them.
 
@@ -1779,7 +1795,7 @@ Parsable XML-output produced by *zypper --xmlout* will include a *<download-resu
 +
 The reboot-needed flag is set if a package that provides *installhint(reboot-needed)* is updated or installed. Additionally there is a predefined list (/etc/zypp/needreboot) of well-known packages which cause the reboot-needed flag being set unconditionally. The exit code *ZYPPER_EXIT_INF_REBOOT_NEEDED* indicates that a reboot is suggested, otherwise the exit code is set to *ZYPPER_EXIT_OK*.
 +
-It is recommended for scripts to use this command to test whether a system reboot is suggested. Use *--quiet* to suppress the normal output.
+It is recommended for scripts to use this command to test whether a system reboot is suggested. Use the *--quiet* global option (before the command name) to suppress the normal output.
 
 Subcommands
 ~~~~~~~~~~~
@@ -1846,6 +1862,9 @@ For *search* and *info* commands the option makes zypper return *ZYPPER_EXIT_OK*
 
 *-D*, *--reposd-dir* _dir_::
 	Use the specified directory to look for the repository definition (*.repo*) files. The default value is */etc/zypp/repos.d*.
+
+*--servicesd-dir* _dir_::
+	Use the specified directory to look for the service definition (*.service*) files. The default value is */etc/zypp/services.d*.
 
 *-C*, *--cache-dir* _dir_::
 	Use an alternative root directory for all caches. The default value is */var/cache/zypp*.
@@ -1974,6 +1993,8 @@ This directory is used by all ZYpp-based applications.
 
 */etc/zypp/services.d*::
 	Directory containing service definition (_\*.service_) files. You can use the Service Management Commands to manipulate these files, or you can edit them yourself. Running *zypper refs* is recommended after modifications have been done.
++
+You can use the *--servicesd-dir* global option to use an alternative directory for this purpose or the *--root* option to make this directory relative to the specified root directory.
 +
 This directory is used by all ZYpp-based applications.
 

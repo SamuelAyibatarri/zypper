@@ -15,16 +15,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zypper.el\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-05 12:49+0100\n"
-"PO-Revision-Date: 2026-02-24 02:04+0000\n"
-"Last-Translator: Efstathios Iosifidis <eiosifidis@yandex.com>\n"
+"POT-Creation-Date: 2026-11-26 10:03+0100\n"
+"PO-Revision-Date: 2026-10-26 00:12+0000\n"
+"Last-Translator: Efstathios Iosifidis <eiosifidis@gmail.com>\n"
 "Language-Team: Greek <https://l10n.opensuse.org/projects/zypper/master/el/>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: src/Command.cc:93
 msgid "Invalid command"
@@ -184,6 +184,9 @@ msgid ""
 "For debugging output specify this option twice. 'zypper -vv ref' for example "
 "will show the mirrors used to download the metadata."
 msgstr ""
+"Για έξοδο αποσφαλμάτωσης καθορίστε αυτήν την επιλογή δύο φορές. Το 'zypper "
+"-vv ref' για παράδειγμα θα εμφανίσει τα είδωλα (mirrors) που "
+"χρησιμοποιήθηκαν για τη λήψη των μεταδεδομένων."
 
 #. translators: --color / --no-color
 #: src/Config.cc:320
@@ -253,42 +256,47 @@ msgstr ""
 msgid "Use alternative repository definition file directory."
 msgstr "Χρήση εναλλακτικού καταλόγου ορισμού αρχείων αποθετηρίου."
 
+#. translators: --servicesd-dir <DIR>
+#: src/Config.cc:401
+msgid "Use alternative services definition file directory."
+msgstr "Χρήση εναλλακτικού καταλόγου αρχείων ορισμού υπηρεσιών."
+
 #. translators: --cache-dir, -C <DIR>
-#: src/Config.cc:412
+#: src/Config.cc:416
 msgid "Use alternative directory for all caches."
 msgstr "Χρήση εναλλακτικού καταλόγου για όλες τις λανθάνουσες μνήμες."
 
 #. translators: --raw-cache-dir <DIR>
-#: src/Config.cc:425
+#: src/Config.cc:429
 msgid "Use alternative raw meta-data cache directory."
 msgstr ""
 "Χρήση εναλλακτικού καταλόγου λανθάνουσας μνήμης για τα ακατέργαστα "
 "μεταδεδομένα."
 
 #. translators: --solv-cache-dir <DIR>
-#: src/Config.cc:439
+#: src/Config.cc:443
 msgid "Use alternative solv file cache directory."
 msgstr "Χρήση εναλλακτικού καταλόγου λανθάνουσας μνήμης για το αρχείο solv."
 
 #. translators: --pkg-cache-dir <DIR>
-#: src/Config.cc:453
+#: src/Config.cc:457
 msgid "Use alternative package cache directory."
 msgstr "Χρήση εναλλακτικού καταλόγου λανθάνουσας μνήμης για τα πακέτα."
 
-#: src/Config.cc:458
+#: src/Config.cc:462
 msgid "Repository Options"
 msgstr "Επιλογές Αποθετηρίου"
 
-#: src/Config.cc:462
+#: src/Config.cc:466
 msgid "Entering 'no-gpg-checks' mode."
 msgstr "Εισαγωγή σε κατάσταση 'no-gpg-checks'."
 
 #. translators: --no-gpg-checks
-#: src/Config.cc:466
+#: src/Config.cc:470
 msgid "Ignore GPG check failures and continue."
 msgstr "Αγνόηση αποτυχιών ελέγχου GPG και συνέχεια."
 
-#: src/Config.cc:471
+#: src/Config.cc:475
 #, c-format, boost-format
 msgid ""
 "Turning on '%s'. New repository signing keys will be automatically imported!"
@@ -297,17 +305,17 @@ msgstr ""
 "αυτόματα!"
 
 #. translators: --gpg-auto-import-keys
-#: src/Config.cc:477
+#: src/Config.cc:481
 msgid "Automatically trust and import new repository signing keys."
 msgstr "Αυτόματη εμπιστοσύνη και εισαγωγή νέων κλειδιών υπογραφής αποθετηρίου."
 
 #. translators: --plus-repo, -p <URI>
-#: src/Config.cc:481
+#: src/Config.cc:485
 msgid "Use an additional repository."
 msgstr "Χρήση ενός επιπλέον αποθετηρίου."
 
 #. translators: --plus-content <TAG>
-#: src/Config.cc:485
+#: src/Config.cc:489
 msgid ""
 "Additionally use disabled repositories providing a specific keyword. Try '--"
 "plus-content debug' to enable repos indicating to provide debug packages."
@@ -316,46 +324,46 @@ msgstr ""
 "λέξη-κλειδί. Δοκιμάστε '--plus-content debug' για να ενεργοποιήσετε "
 "αποθετήρια που παρέχουν πακέτα αποσφαλμάτωσης."
 
-#: src/Config.cc:491
+#: src/Config.cc:495
 msgid "Repositories disabled, using the database of installed packages only."
 msgstr ""
 "Τα αποθετήρια έχουν απενεργοποιηθεί, χρήση μόνο της βάσης δεδομένων των "
 "εγκατεστημένων πακέτων."
 
 #. translators: --disable-repositories
-#: src/Config.cc:495
+#: src/Config.cc:499
 msgid "Do not read meta-data from repositories."
 msgstr "Να μην αναγνωσθούν μεταδεδομένα από τα αποθετήρια."
 
-#: src/Config.cc:499
+#: src/Config.cc:503
 msgid "Autorefresh disabled."
 msgstr "Η αυτόματη ανανέωση είναι απενεργοποιημένη."
 
 #. translators: --no-refresh
-#: src/Config.cc:503
+#: src/Config.cc:507
 msgid "Do not refresh the repositories."
 msgstr "Να μην ανανεωθούν τα αποθετήρια."
 
-#: src/Config.cc:507
+#: src/Config.cc:511
 msgid "CD/DVD repositories disabled."
 msgstr "Τα αποθετήρια CD/DVD έχουν απενεργοποιηθεί."
 
 #. translators: --no-cd
-#: src/Config.cc:511
+#: src/Config.cc:515
 msgid "Ignore CD/DVD repositories."
 msgstr "Αγνόηση αποθετηρίων CD/DVD."
 
-#: src/Config.cc:515
+#: src/Config.cc:519
 msgid "Remote repositories disabled."
 msgstr "Τα απομακρυσμένα αποθετήρια έχουν απενεργοποιηθεί."
 
 #. translators: --no-remote
-#: src/Config.cc:519
+#: src/Config.cc:523
 msgid "Ignore remote repositories."
 msgstr "Αγνόηση απομακρυσμένων αποθετηρίων."
 
 #. translators: --releasever
-#: src/Config.cc:526
+#: src/Config.cc:530
 msgid ""
 "Set the value of $releasever in all .repo files (default: distribution "
 "version)"
@@ -363,42 +371,42 @@ msgstr ""
 "Ορισμός της τιμής του $releasever σε όλα τα αρχεία .repo (προεπιλογή: έκδοση "
 "διανομής)"
 
-#: src/Config.cc:530
+#: src/Config.cc:534
 msgid "Target Options"
 msgstr "Επιλογές Στόχου"
 
 #. translators: --root, -R <DIR>
-#: src/Config.cc:535
+#: src/Config.cc:539
 msgid "Operate on a different root directory."
 msgstr "Λειτουργία σε διαφορετικό κατάλογο root."
 
 #. translators: --installroot <DIR>
-#: src/Config.cc:541
+#: src/Config.cc:545
 msgid ""
 "Operate on a different root directory, but share repositories with the host."
 msgstr ""
 "Λειτουργία σε διαφορετικό ριζικό κατάλογο, αλλά με κοινή χρήση των "
 "αποθετηρίων του κεντρικού συστήματος."
 
-#: src/Config.cc:547
+#: src/Config.cc:551
 msgid "Ignoring installed resolvables."
 msgstr "Αγνόηση των εγκατεστημένων επιλύσιμων."
 
 #. translators: --disable-system-resolvables
-#: src/Config.cc:550
+#: src/Config.cc:554
 msgid "Do not read installed packages."
 msgstr "Να μην αναγνωσθούν τα εγκατεστημένα πακέτα."
 
-#: src/Config.cc:717
+#: src/Config.cc:721
 msgid "No config file is in use. Can not save options."
 msgstr "Δεν χρησιμοποιείται αρχείο ρυθμίσεων. Αδυναμία αποθήκευσης επιλογών."
 
-#: src/Config.cc:728
+#: src/Config.cc:732
 #, boost-format
 msgid "Option '%1%' saved in '%2%'."
 msgstr "Η επιλογή '%1%' αποθηκεύτηκε στο '%2%'."
 
-#: src/Config.cc:735
+#: src/Config.cc:739
 msgid "Failed to save option."
 msgstr "Αποτυχία αποθήκευσης επιλογής."
 
@@ -682,7 +690,7 @@ msgstr "Προσθήκη σύγκρουσης: '%s'."
 msgid "Did you mean %1%?"
 msgstr "Μήπως εννοούσατε %1%;"
 
-#: src/SolverRequester.cc:487
+#: src/SolverRequester.cc:489
 #, c-format, boost-format
 msgid "Ignoring option %s when updating the update stack first."
 msgstr ""
@@ -1434,7 +1442,7 @@ msgstr "Απαιτείται επανεκκίνηση του συστήματο�
 msgid "Consider to cancel:"
 msgstr "Εξετάστε το ενδεχόμενο ακύρωσης:"
 
-#: src/Zypper.cc:87
+#: src/Zypper.cc:88
 msgid ""
 "PackageKit is blocking zypper. This happens if you have an updater applet or "
 "other software management application using PackageKit running."
@@ -1443,7 +1451,7 @@ msgstr ""
 "μικροεφαρμογή ενημέρωσης ή κάποια εφαρμογή διαχείρισης λογισμικού που "
 "χρησιμοποιούν το PackageKit."
 
-#: src/Zypper.cc:93
+#: src/Zypper.cc:94
 msgid ""
 "We can ask PackageKit to interrupt the current action as soon as possible, "
 "but it depends on PackageKit how fast it will respond to this request."
@@ -1452,40 +1460,40 @@ msgstr ""
 "συντομότερο δυνατό, αλλά εξαρτάται από το PackageKit το πόσο γρήγορα θα "
 "ανταποκριθεί σε αυτό το αίτημα."
 
-#: src/Zypper.cc:96
+#: src/Zypper.cc:97
 msgid "Ask PackageKit to quit?"
 msgstr "Θέλετε το PackageKit να τερματίσει;"
 
-#: src/Zypper.cc:105
+#: src/Zypper.cc:106
 msgid "PackageKit is still running (probably busy)."
 msgstr "Το PackageKit εκτελείται ακόμα (πιθανόν είναι απασχολημένο)."
 
-#: src/Zypper.cc:106
+#: src/Zypper.cc:107
 msgid "Try again?"
 msgstr "Δοκιμή ξανά;"
 
-#: src/Zypper.cc:244 src/Zypper.cc:730 src/commands/basecommand.cc:293
+#: src/Zypper.cc:245 src/Zypper.cc:738
 msgid "Unexpected exception."
 msgstr "Μη αναμενόμενη εξαίρεση."
 
 #. translators: %s is "help" or "zypper help" depending on whether
 #. zypper shell is running or not
-#: src/Zypper.cc:291
+#: src/Zypper.cc:292
 #, c-format, boost-format
 msgid "Type '%s' to get command-specific help."
 msgstr ""
 "Πληκτρολογίστε '%s' για να πάρετε βοήθεια σχετικά με τη συγκεκριμένη εντολή."
 
-#: src/Zypper.cc:311
+#: src/Zypper.cc:312
 #, c-format, boost-format
 msgid "Verbosity: %d"
 msgstr "Ανάλυτικά: %d"
 
-#: src/Zypper.cc:320
+#: src/Zypper.cc:321
 msgid "Enforced setting"
 msgstr "Ενισχυμένη ρύθμιση"
 
-#: src/Zypper.cc:343
+#: src/Zypper.cc:344
 msgid ""
 "The /etc/products.d/baseproduct symlink is dangling or missing!\n"
 "The link must point to your core products .prod file in /etc/products.d.\n"
@@ -1496,12 +1504,12 @@ msgstr ""
 
 #. TranslatorExplanation The %s is "--plus-repo"
 #. TranslatorExplanation The %s is "--option-name"
-#: src/Zypper.cc:545 src/Zypper.cc:597
+#: src/Zypper.cc:548 src/Zypper.cc:600
 #, c-format, boost-format
 msgid "The %s option has no effect here, ignoring."
 msgstr "Η επιλογή %s δεν έχει κάποιο αποτέλεσμα εδώ, αγνόηση."
 
-#: src/Zypper.cc:639
+#: src/Zypper.cc:642
 msgid "Non-option program arguments: "
 msgstr "Παράμετροι προγράμματος που δεν είναι επιλογές: "
 
@@ -2293,19 +2301,43 @@ msgstr ""
 "Εξέταση μόνο διορθώσεων (patches) που επηρεάζουν την ίδια τη διαχείριση "
 "πακέτων."
 
-#: src/commands/conditions.cc:19
+#: src/commands/conditions.cc:16
 msgid "Root privileges are required to run this command."
 msgstr "Απαιτούνται προνόμια root για την εκτέλεση αυτής της εντολής."
 
-#: src/commands/conditions.cc:47
-msgid ""
-"This is a transactional-server, please use transactional-update to update or "
-"modify the system."
-msgstr ""
-"Αυτός είναι ένας transactional-server. Παρακαλώ χρησιμοποιήστε το "
-"transactional-update για να ενημερώσετε ή να τροποποιήσετε το σύστημα."
+#: src/commands/conditions.cc:30
+msgid "Transactional system detected:"
+msgstr "Ανιχνεύθηκε συναλλακτικό σύστημα:"
 
-#: src/commands/conditions.cc:49
+#: src/commands/conditions.cc:31
+msgid "A transactional-wrapper command is not installed."
+msgstr "Η εντολή transactional-wrapper δεν είναι εγκατεστημένη."
+
+#: src/commands/conditions.cc:32
+msgid "The transactional-wrapper command cannot be used in 'zypper shell'."
+msgstr ""
+"Η εντολή transactional-wrapper δεν μπορεί να χρησιμοποιηθεί στο 'zypper "
+"shell'."
+
+#: src/commands/conditions.cc:33
+msgid ""
+"Using transactional-wrapper is disabled by "
+"'ZYPPER_USE_TRANSACTIONAL_WRAPPER=0'."
+msgstr ""
+"Η χρήση του transactional-wrapper είναι απενεργοποιημένη από το "
+"'ZYPPER_USE_TRANSACTIONAL_WRAPPER=0'."
+
+#: src/commands/conditions.cc:34
+msgid "Please use transactional-update to modify or update the system."
+msgstr ""
+"Παρακαλούμε χρησιμοποιήστε το transactional-update για να τροποποιήσετε ή να "
+"ενημερώσετε το σύστημα."
+
+#: src/commands/conditions.cc:44
+msgid "Delegating the command to transactional-wrapper."
+msgstr "Εκχώρηση της εντολής στο transactional-wrapper."
+
+#: src/commands/conditions.cc:57
 msgid ""
 "The target filesystem is mounted as read-only. Please make sure the target "
 "filesystem is writeable."
@@ -2640,6 +2672,27 @@ msgstr ""
 "Λίστα με όλα τα πακέτα για τα υπάρχουν διαθέσιμες νέες εκδόσεις, ανεξαρτήτως "
 "αν είναι εγκαταστάσιμες ή όχι."
 
+#: src/commands/listupdates.cc:48 src/commands/solveroptionset.cc:24
+#, boost-format
+msgid "Valid values: %1%"
+msgstr "Έγκυρες τιμές: %1%"
+
+#: src/commands/listupdates.cc:50
+msgid "LEVEL"
+msgstr "ΕΠΙΠΕΔΟ"
+
+#. translators: --filter-version-change
+#: src/commands/listupdates.cc:53
+msgid ""
+"Filter updates by version change significance. LEVEL: 'none' (default, show "
+"all), 'rebuild' (hide rebuild-only changes), 'package' (hide packaging-only "
+"changes, i.e. same upstream version)."
+msgstr ""
+"Φιλτράρισμα ενημερώσεων βάσει της σημαντικότητας της αλλαγής έκδοσης. "
+"ΕΠΙΠΕΔΟ: 'none' (προεπιλογή, εμφάνιση όλων), 'rebuild' (απόκρυψη αλλαγών που "
+"αφορούν μόνο επαναδημιουργία), 'package' (απόκρυψη αλλαγών που αφορούν μόνο "
+"πακετοποίηση, δηλ. ίδια έκδοση upstream)."
+
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/locale/addlocalecmd.cc:20
 msgid "addlocale (aloc) [OPTIONS] <LOCALE> ..."
@@ -2829,7 +2882,7 @@ msgstr[1] "Αφαίρεση κλειδωμάτων %lu."
 #: src/commands/repos/list.cc:236 src/commands/services/list.cc:91
 #: src/commands/services/list.cc:161 src/info.cc:92 src/info.cc:718
 #: src/info.cc:937 src/locales.cc:201 src/search.cc:48 src/search.cc:199
-#: src/search.cc:304 src/search.cc:458 src/search.cc:508 src/update.cc:789
+#: src/search.cc:304 src/search.cc:458 src/search.cc:508 src/update.cc:819
 #: src/utils/misc.cc:324
 msgid "Name"
 msgstr "Όνομα"
@@ -2849,7 +2902,7 @@ msgstr "Τύπος"
 #. translators: property name; short; used like "Name: value"
 #. translators: package's repository (header)
 #: src/commands/locks/list.cc:136 src/info.cc:90 src/search.cc:56
-#: src/search.cc:306 src/search.cc:457 src/search.cc:504 src/update.cc:786
+#: src/search.cc:306 src/search.cc:457 src/search.cc:504 src/update.cc:816
 #: src/utils/misc.cc:323
 msgid "Repository"
 msgstr "Αποθετήριο"
@@ -3338,12 +3391,12 @@ msgstr ""
 msgid "Write debug output to file <path>."
 msgstr "Εγγραφή εξόδου αποσφαλμάτωσης στο αρχείο <path>."
 
-#: src/commands/ps.cc:72 src/solve-commit.cc:634
+#: src/commands/ps.cc:72 src/solve-commit.cc:635
 msgid "Check failed:"
 msgstr "Ο έλεγχος απέτυχε:"
 
 #. Here: Table output
-#: src/commands/ps.cc:127 src/solve-commit.cc:623
+#: src/commands/ps.cc:127 src/solve-commit.cc:624
 msgid "Checking for running processes using deleted libraries..."
 msgstr ""
 "Έλεγχος για διαδικασίες που εκτελούνται και χρησιμοποιούν διαγραμμένες "
@@ -3503,47 +3556,47 @@ msgid "Usage"
 msgstr "Χρήση"
 
 #. translators: command summary: patch-info
-#: src/commands/query/info.cc:145
+#: src/commands/query/info.cc:149
 msgid "Show full information for specified patches."
 msgstr "Εμφάνιση όλων των πληροφοριών για τις ορισμένες διορθώσεις."
 
 #. translators: command summary: pattern-info
-#: src/commands/query/info.cc:148
+#: src/commands/query/info.cc:152
 msgid "Show full information for specified patterns."
 msgstr "Εμφάνιση όλων των πληροφοριών για τα ορισμένα patterns."
 
 #. translators: command summary: product-info
-#: src/commands/query/info.cc:151
+#: src/commands/query/info.cc:155
 msgid "Show full information for specified products."
 msgstr "Εμφάνιση όλων των πληροφοριών για τα ορισμένα προϊόντα."
 
 #. translators: command synopsis; do not translate lowercase words
-#: src/commands/query/info.cc:164
+#: src/commands/query/info.cc:168
 msgid "patch-info <PATCHNAME> ..."
 msgstr "patch-info <ΟΝΟΜΑ_ΔΙΟΡΘΩΣΗΣ> ..."
 
 #. translators: command synopsis; do not translate lowercase words
-#: src/commands/query/info.cc:167
+#: src/commands/query/info.cc:171
 msgid "pattern-info <PATTERN_NAME> ..."
 msgstr "pattern-info <ΟΝΟΜΑ_ΜΟΤΙΒΟΥ> ..."
 
 #. translators: command synopsis; do not translate lowercase words
-#: src/commands/query/info.cc:170
+#: src/commands/query/info.cc:174
 msgid "product-info <PRODUCT_NAME> ..."
 msgstr "product-info <ΟΝΟΜΑ_ΠΡΟΪΟΝΤΟΣ> ..."
 
 #. translators: command description
-#: src/commands/query/info.cc:182
+#: src/commands/query/info.cc:186
 msgid "Show detailed information for patches."
 msgstr "Εμφάνιση λεπτομερών πληροφοριών για διορθώσεις."
 
 #. translators: command description
-#: src/commands/query/info.cc:185
+#: src/commands/query/info.cc:189
 msgid "Show detailed information for patterns."
 msgstr "Εμφάνιση λεπτομερών πληροφοριών για τα patterns."
 
 #. translators: command description
-#: src/commands/query/info.cc:188
+#: src/commands/query/info.cc:192
 msgid "Show detailed information for products."
 msgstr "Εμφάνιση λεπτομερών πληροφοριών για τα προϊόντα."
 
@@ -3772,7 +3825,7 @@ msgstr "Ψευδώνυμο"
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/commands/repos/list.cc:51 src/commands/repos/list.cc:54
 #: src/commands/repos/list.cc:292 src/commands/services/add.cc:96
-#: src/commands/services/list.cc:172 src/repos.cc:1242
+#: src/commands/services/list.cc:172 src/repos.cc:1254
 #: src/utils/flags/zyppflags.h:49
 msgid "URI"
 msgstr "URI"
@@ -3781,27 +3834,27 @@ msgstr "URI"
 #. translators: property name; short; used like "Name: value"
 #: src/commands/repos/list.cc:58 src/commands/repos/list.cc:244
 #: src/commands/services/add.cc:98 src/commands/services/list.cc:92
-#: src/commands/services/list.cc:162 src/repos.cc:1244
+#: src/commands/services/list.cc:162 src/repos.cc:1256
 msgid "Enabled"
 msgstr "Ενεργοποιημένο"
 
 #. GPG Check
 #. translators: property name; short; used like "Name: value"
 #: src/commands/repos/list.cc:59 src/commands/repos/list.cc:248
-#: src/commands/services/list.cc:163 src/repos.cc:1246
+#: src/commands/services/list.cc:163 src/repos.cc:1258
 msgid "GPG Check"
 msgstr "Έλεγχος GPG"
 
 #. translators: repository priority (in zypper repos -p or -d)
 #. translators: property name; short; used like "Name: value"
 #: src/commands/repos/list.cc:60 src/commands/repos/list.cc:276
-#: src/commands/services/list.cc:169 src/repos.cc:1250
+#: src/commands/services/list.cc:169 src/repos.cc:1262
 msgid "Priority"
 msgstr "Προτεραιότητα"
 
 #. translators: property name; short; used like "Name: value"
 #: src/commands/repos/list.cc:61 src/commands/services/add.cc:100
-#: src/commands/services/list.cc:93 src/repos.cc:1248
+#: src/commands/services/list.cc:93 src/repos.cc:1260
 msgid "Autorefresh"
 msgstr "Αυτόματη ανανέωση"
 
@@ -3856,7 +3909,7 @@ msgstr "Λίστα όλων των καθορισμένων αποθετηρίω
 msgid "Export all defined repositories as a single local .repo file."
 msgstr "Εξαγωγή όλων των καθορισμένων αποθετηρίων σε απλό τοπικό αρχείο .repo."
 
-#: src/commands/repos/list.cc:129 src/repos.cc:999
+#: src/commands/repos/list.cc:129 src/repos.cc:1011
 msgid "Error reading repositories:"
 msgstr "Σφάλμα κατά την ανάγνωση των αποθετηρίων:"
 
@@ -3949,6 +4002,8 @@ msgstr ""
 msgid ""
 "HINT: 'zypper -vv ref' will show the mirrors used to download the metadata."
 msgstr ""
+"ΥΠΟΔΕΙΞΗ: Το 'zypper -vv ref' θα εμφανίσει τα είδωλα (mirrors) που "
+"χρησιμοποιήθηκαν για τη λήψη των μεταδεδομένων."
 
 #. translators: -f, --force
 #: src/commands/repos/refresh.cc:82 src/commands/services/refresh.cc:46
@@ -4007,7 +4062,7 @@ msgstr "Η καθολική επιλογή '%s' δεν έχει αποτέλεσ
 msgid "Arguments are not allowed if '%s' is used."
 msgstr "Οι παράμετροι δεν επιτρέπονται εάν χρησιμοποιηθεί το '%s'."
 
-#: src/commands/repos/refresh.cc:241 src/repos.cc:1011
+#: src/commands/repos/refresh.cc:241 src/repos.cc:1023
 msgid "Specified repositories: "
 msgstr "Ορισμένα αποθετήρια: "
 
@@ -4016,7 +4071,7 @@ msgstr "Ορισμένα αποθετήρια: "
 msgid "Refreshing repository '%s'."
 msgstr "Ανανέωση αποθετηρίου '%s'."
 
-#: src/commands/repos/refresh.cc:282 src/repos.cc:836
+#: src/commands/repos/refresh.cc:282 src/repos.cc:848
 #, c-format, boost-format
 msgid "Scanning content of disabled repository '%s'."
 msgstr "Σάρωση περιεχομένου του απενεργοποιημένου αποθετηρίου '%s'."
@@ -4026,7 +4081,7 @@ msgstr "Σάρωση περιεχομένου του απενεργοποιημ�
 msgid "Skipping disabled repository '%s'"
 msgstr "Παράβλεψη απενεργοποιημένου αποθετηρίου '%s'"
 
-#: src/commands/repos/refresh.cc:308 src/repos.cc:854 src/repos.cc:901
+#: src/commands/repos/refresh.cc:308 src/repos.cc:866 src/repos.cc:913
 #, c-format, boost-format
 msgid "Skipping repository '%s' because of the above error."
 msgstr "Παράβλεψη του αποθετηρίου '%s' λόγω του παραπάνω σφάλματος."
@@ -4055,7 +4110,7 @@ msgstr ""
 msgid "Could not refresh the repositories because of errors."
 msgstr "Αδυναμία ανανέωσης αποθετηρίων λόγω σφαλμάτων."
 
-#: src/commands/repos/refresh.cc:344 src/repos.cc:930
+#: src/commands/repos/refresh.cc:344 src/repos.cc:942
 msgid "Some of the repositories have not been refreshed because of an error."
 msgstr "Κάποια από τα αποθετήρια δεν ανανεώθηκαν λόγω ενός σφάλματος."
 
@@ -4111,14 +4166,14 @@ msgstr ""
 msgid "Repository '%s' renamed to '%s'."
 msgstr "Το αποθετήριο '%s' μετονομάστηκε σε '%s'."
 
-#: src/commands/repos/rename.cc:47 src/repos.cc:1190
+#: src/commands/repos/rename.cc:47 src/repos.cc:1202
 #, c-format, boost-format
 msgid "Repository named '%s' already exists. Please use another alias."
 msgstr ""
 "Το αποθετήριο με την ονομασία '%s' υπάρχει ήδη. Παρακαλώ χρησιμοποιήστε ένα "
 "άλλο ψευδώνυμο."
 
-#: src/commands/repos/rename.cc:52 src/repos.cc:1668
+#: src/commands/repos/rename.cc:52 src/repos.cc:1680
 msgid "Error while modifying the repository:"
 msgstr "Σφάλμα κατά την τροποποίηση του αποθετηρίου:"
 
@@ -4589,7 +4644,7 @@ msgstr ""
 "Όπως το --details, με πρόσθετες πληροφορίες για το πού βρέθηκε η "
 "αντιστοίχιση (χρήσιμο για αναζήτηση σε εξαρτήσεις)."
 
-#: src/commands/search/search.cc:298 src/repos.cc:773
+#: src/commands/search/search.cc:298 src/repos.cc:785
 #, c-format, boost-format
 msgid "Specified repository '%s' is disabled."
 msgstr "Το καθορισμένο αποθετήριο '%s' είναι απενεργοποιημένο."
@@ -4609,7 +4664,7 @@ msgstr ""
 msgid "See the above message for a hint."
 msgstr "Κοιτάξτε το παραπάνω μήνυμα για κάποια συμβουλή."
 
-#: src/commands/search/search.cc:505 src/repos.cc:978
+#: src/commands/search/search.cc:505 src/repos.cc:990
 msgid "Running 'zypper refresh' as root might resolve the problem."
 msgstr ""
 "Η εκτέλεση του 'zypper refresh' ως root μπορεί να επιλύσει το πρόβλημα."
@@ -4646,6 +4701,11 @@ msgstr "Επιλογή εφαρμόσιμων διορθώσεων για τα �
 #: src/commands/selectpatchoptionset.cc:50
 msgid "Select issues matching the specified string."
 msgstr "Επιλογή θεμάτων που ταιριάζουν με τη συγκεκριμένη συμβολοσειρά."
+
+#: src/commands/selectpatchoptionset.cc:65
+#, boost-format
+msgid "Category filter '%1%' implies --with-optional."
+msgstr "Το φίλτρο κατηγορίας '%1%' συνεπάγεται το --with-optional."
 
 #: src/commands/services/add.cc:53
 #, boost-format
@@ -4712,7 +4772,7 @@ msgstr ""
 msgid "Refreshing service '%s'."
 msgstr "Ανανέωση της υπηρεσίας '%s'."
 
-#: src/commands/services/common.cc:193 src/commands/services/common.cc:203
+#: src/commands/services/common.cc:193 src/commands/services/common.cc:217
 #, c-format, boost-format
 msgid "Problem retrieving the repository index file for service '%s':"
 msgstr ""
@@ -4720,21 +4780,35 @@ msgstr ""
 "υπηρεσία '%s':"
 
 #: src/commands/services/common.cc:195 src/commands/services/refresh.cc:159
-#: src/repos.cc:1720
+#: src/repos.cc:1730
 #, c-format, boost-format
 msgid "Skipping service '%s' because of the above error."
 msgstr "Παράβλεψη της υπηρεσίας '%s' λόγω του παραπάνω σφάλματος."
 
-#: src/commands/services/common.cc:205
+#: src/commands/services/common.cc:207
+#, c-format, boost-format
+msgid ""
+"The existing repository is defined in '%s'. Rename or remove it if the "
+"service should manage this repository."
+msgstr ""
+
+#: src/commands/services/common.cc:209
+#, c-format, boost-format
+msgid ""
+"Service '%s' can not add repository '%s' because a repository with the same "
+"alias already exists."
+msgstr ""
+
+#: src/commands/services/common.cc:219
 msgid "Check if the URI is valid and accessible."
 msgstr "Ελέγξτε αν το URI είναι έγκυρο και προσβάσιμο."
 
-#: src/commands/services/common.cc:216
+#: src/commands/services/common.cc:230
 #, c-format, boost-format
 msgid "Removing service '%s':"
 msgstr "Αφαίρεση της υπηρεσίας '%s':"
 
-#: src/commands/services/common.cc:219
+#: src/commands/services/common.cc:233
 #, c-format, boost-format
 msgid "Service '%s' has been removed."
 msgstr "Η υπηρεσία '%s' έχει αφαιρεθεί."
@@ -4923,7 +4997,7 @@ msgstr "Η υπηρεσία %s μένει αμετάβλητη."
 
 #: src/commands/services/refresh.cc:28
 msgid "refresh-services (refs) [OPTIONS]"
-msgstr ""
+msgstr "refresh-services (refs) [ΕΠΙΛΟΓΕΣ]"
 
 #: src/commands/services/refresh.cc:29
 msgid "Refresh all services."
@@ -4931,15 +5005,17 @@ msgstr "Ανανέωση όλων των υπηρεσιών."
 
 #: src/commands/services/refresh.cc:30
 msgid "Refresh defined repository index services."
-msgstr ""
+msgstr "Ανανέωση ορισμένων υπηρεσιών ευρετηρίου αποθετηρίων."
 
 #: src/commands/services/refresh.cc:47
 msgid "Refresh also the service repositories."
-msgstr ""
+msgstr "Ανανέωση και των αποθετηρίων της υπηρεσίας."
 
 #: src/commands/services/refresh.cc:48
 msgid "Also restore service repositories enabled/disabled state."
 msgstr ""
+"Επαναφορά επίσης της κατάστασης ενεργοποίησης/απενεργοποίησης των "
+"αποθετηρίων της υπηρεσίας."
 
 #: src/commands/services/refresh.cc:112
 #, c-format, boost-format
@@ -4979,7 +5055,7 @@ msgstr "Όλες οι υπηρεσίες έχουν ανανεωθεί."
 
 #: src/commands/services/remove.cc:20
 msgid "removeservice (rs) [OPTIONS] <ALIAS|#|URI>"
-msgstr ""
+msgstr "removeservice (rs) [ΕΠΙΛΟΓΕΣ] <ΨΕΥΔΩΝΥΜΟ|#|URI>"
 
 #: src/commands/services/remove.cc:21
 msgid "Remove specified service."
@@ -5019,7 +5095,7 @@ msgstr "Ήδη εκτελείτε το κέλυφος zypper."
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/shell.cc:52
 msgid "quit (exit, ^D)"
-msgstr ""
+msgstr "quit (exit, ^D)"
 
 #. translators: command description
 #: src/commands/shell.cc:54 src/commands/shell.cc:56
@@ -5030,22 +5106,17 @@ msgstr "Εγκαταλείψτε το κέλυφος zypper."
 msgid "This command only makes sense in the zypper shell."
 msgstr "Αυτή η εντολή έχει νόημα στο κέλυφος zypper."
 
-#: src/commands/solveroptionset.cc:24
-#, boost-format
-msgid "Valid values: %1%"
-msgstr ""
-
 #: src/commands/solveroptionset.cc:36 src/commands/solveroptionset.cc:59
 msgid "Solver options"
-msgstr ""
+msgstr "Επιλογές επιλυτή (solver)"
 
 #: src/commands/solveroptionset.cc:38
 msgid "Install also recommended packages in addition to the required ones."
-msgstr ""
+msgstr "Εγκατάσταση επίσης των συνιστώμενων πακέτων πέρα από τα απαιτούμενα."
 
 #: src/commands/solveroptionset.cc:39
 msgid "Do not install recommended packages, only required ones."
-msgstr ""
+msgstr "Να μην εγκαθίστανται τα συνιστώμενα πακέτα, μόνο τα απαιτούμενα."
 
 #: src/commands/solveroptionset.cc:61
 msgid "Create a solver test case for debugging."
@@ -5056,34 +5127,45 @@ msgid ""
 "Force the solver to find a solution (even an aggressive one) rather than "
 "asking."
 msgstr ""
+"Εξαναγκασμός του επιλυτή να βρει μια λύση (ακόμη και επιθετική) αντί να "
+"ρωτάει."
 
 #: src/commands/solveroptionset.cc:63
 msgid "Do not force the solver to find a solution, let it ask."
-msgstr ""
+msgstr "Να μην εξαναγκάζεται ο επιλυτής να βρει μια λύση, να ρωτάει."
 
 #: src/commands/solveroptionset.cc:64
 msgid "Set the solvers general attitude when resolving a job."
 msgstr ""
+"Ορισμός της γενικής συμπεριφοράς του επιλυτή κατά την επίλυση μιας εργασίας."
 
 #: src/commands/solveroptionset.cc:84
 msgid "Expert options"
-msgstr ""
+msgstr "Επιλογές για προχωρημένους"
 
 #: src/commands/solveroptionset.cc:87
 msgid "Whether to allow downgrading installed resolvables."
 msgstr ""
+"Κατά πόσον θα επιτρέπεται η υποβάθμιση εγκατεστημένων επιλύσιμων στοιχείων "
+"(resolvables)."
 
 #: src/commands/solveroptionset.cc:89
 msgid "Whether to allow changing the names of installed resolvables."
 msgstr ""
+"Κατά πόσον θα επιτρέπεται η αλλαγή ονομάτων των εγκατεστημένων επιλύσιμων "
+"στοιχείων (resolvables)."
 
 #: src/commands/solveroptionset.cc:91
 msgid "Whether to allow changing the architecture of installed resolvables."
 msgstr ""
+"Κατά πόσον θα επιτρέπεται η αλλαγή αρχιτεκτονικής των εγκατεστημένων "
+"επιλύσιμων στοιχείων (resolvables)."
 
 #: src/commands/solveroptionset.cc:93
 msgid "Whether to allow changing the vendor of installed resolvables."
 msgstr ""
+"Κατά πόσον θα επιτρέπεται η αλλαγή προμηθευτή των εγκατεστημένων επιλύσιμων "
+"στοιχείων (resolvables)."
 
 #. translators: -u, --clean-deps
 #: src/commands/solveroptionset.cc:117
@@ -5098,7 +5180,7 @@ msgstr "Μη αυτόματη αφαίρεση αχρείαστων εξαρτή
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/sourceinstall.cc:21
 msgid "source-install (si) [OPTIONS] <NAME> ..."
-msgstr ""
+msgstr "source-install (si) [ΕΠΙΛΟΓΕΣ] <ΟΝΟΜΑ> ..."
 
 #. translators: command summary: source-install, si
 #: src/commands/sourceinstall.cc:23
@@ -5118,6 +5200,9 @@ msgid ""
 "value can be changed in your local rpm configuration. In case of doubt try "
 "executing '%2%'."
 msgstr ""
+"Η προεπιλεγμένη τοποθεσία στην οποία το rpm εγκαθιστά πηγαία πακέτα είναι το "
+"'%1%', αλλά η τιμή μπορεί να αλλάξει στις τοπικές ρυθμίσεις του rpm. Σε "
+"περίπτωση αμφιβολίας δοκιμάστε να εκτελέσετε το '%2%'."
 
 #. translators: -d, --build-deps-only
 #: src/commands/sourceinstall.cc:48
@@ -5135,72 +5220,19 @@ msgstr "Το όνομα πηγαίου πακέτου είναι απαιτού�
 
 #: src/commands/sourceinstall.cc:86
 msgid "Uninstalling source packages is not supported."
-msgstr ""
+msgstr "Η απεγκατάσταση πηγαίων πακέτων δεν υποστηρίζεται."
 
 #. translators: %1% is the name of the command which has no man page available.
-#: src/commands/subcommand.cc:88
+#: src/commands/subcommand.cc:87
 #, boost-format
 msgid "No manual entry for %1%"
-msgstr ""
+msgstr "Δεν υπάρχει εγγραφή εγχειριδίου για το %1%"
 
-#: src/commands/subcommand.cc:103
+#: src/commands/subcommand.cc:102
 msgid "none"
-msgstr ""
+msgstr "κανένα"
 
-#: src/commands/subcommand.cc:332
-#, boost-format
-msgid "cannot exec %1% (%2%)"
-msgstr ""
-
-#. translators: %1% - command name or path
-#. translators: %2% - system error message
-#: src/commands/subcommand.cc:341
-#, boost-format
-msgid "fork for %1% failed (%2%)"
-msgstr ""
-
-#. translators: %1% - command name or path
-#. translators: %2% - system error message
-#: src/commands/subcommand.cc:360
-#, boost-format
-msgid "waitpid for %1% failed (%2%)"
-msgstr ""
-
-#. translators: %1% - command name or path
-#. translators: %2% - returned PID (number)
-#. translators: %3% - expected PID (number)
-#: src/commands/subcommand.cc:370
-#, boost-format
-msgid "waitpid for %1% returns unexpected pid %2% while waiting for %3%"
-msgstr ""
-
-#. translators: %1% - command name or path
-#. translators: %2% - signal number
-#. translators: %3% - signal name
-#: src/commands/subcommand.cc:381
-#, boost-format
-msgid "%1% was killed by signal %2% (%3%)"
-msgstr ""
-
-#: src/commands/subcommand.cc:385
-msgid "core dumped"
-msgstr ""
-
-#. translators: %1% - command name or path
-#. translators: %2% - exit code (number)
-#: src/commands/subcommand.cc:395
-#, boost-format
-msgid "%1% exited with status %2%"
-msgstr ""
-
-#. translators: %1% - command name or path
-#. translators: %2% - status (number)
-#: src/commands/subcommand.cc:410
-#, boost-format
-msgid "waitpid for %1% returns unexpected exit status %2%"
-msgstr ""
-
-#: src/commands/subcommand.cc:443
+#: src/commands/subcommand.cc:240
 #, boost-format
 msgid ""
 "Zypper subcommands are standalone executables that live in the\n"
@@ -5214,68 +5246,89 @@ msgid ""
 "will look in the rest of your $PATH for it. Thus, it's possible\n"
 "to write local zypper extensions that don't live in system space.\n"
 msgstr ""
+"Οι υποεντολές του Zypper είναι αυτόνομα εκτελέσιμα αρχεία που βρίσκονται "
+"στο\n"
+"zypper_execdir ('%1%').\n"
+"\n"
+"Για τις υποεντολές το zypper παρέχει έναν wrapper που γνωρίζει πού\n"
+"βρίσκονται οι υποεντολές και τις εκτελεί μεταβιβάζοντας ορίσματα γραμμής\n"
+"εντολών σε αυτές.\n"
+"\n"
+"Εάν μια υποεντολή δεν βρεθεί στο zypper_execdir, ο wrapper θα την "
+"αναζητήσει\n"
+"στο υπόλοιπο του $PATH σας. Έτσι, είναι δυνατό να γράψετε τοπικές "
+"επεκτάσεις\n"
+"του zypper που δεν βρίσκονται στον χώρο του συστήματος.\n"
 
-#: src/commands/subcommand.cc:458
+#: src/commands/subcommand.cc:255
 #, boost-format
 msgid ""
 "Using zypper global-options together with subcommands, as well as\n"
 "executing subcommands in '%1%' is currently not supported.\n"
 msgstr ""
+"Η χρήση καθολικών επιλογών του zypper μαζί με υποεντολές, καθώς και\n"
+"η εκτέλεση υποεντολών στο '%1%' δεν υποστηρίζεται προς το παρόν.\n"
 
 #. translators: headline of an enumeration; %1% is a directory name
-#: src/commands/subcommand.cc:469
+#: src/commands/subcommand.cc:266
 #, boost-format
 msgid "Available zypper subcommands in '%1%'"
-msgstr ""
+msgstr "Διαθέσιμες υποεντολές zypper στο '%1%'"
 
 #. translators: headline of an enumeration
-#: src/commands/subcommand.cc:475
+#: src/commands/subcommand.cc:272
 msgid "Zypper subcommands available from elsewhere on your $PATH"
-msgstr ""
+msgstr "Υποεντολές Zypper διαθέσιμες από αλλού στο $PATH σας"
 
-#: src/commands/subcommand.cc:480
+#: src/commands/subcommand.cc:277
 msgid ""
 "Using zypper subcommands available from elsewhere on your $PATH is disabled "
 "in zypper.conf."
 msgstr ""
+"Η χρήση υποεντολών zypper διαθέσιμων από αλλού στο $PATH σας είναι "
+"απενεργοποιημένη στο zypper.conf."
 
 #. translators: helptext; %1% is a zypper command
-#: src/commands/subcommand.cc:485
+#: src/commands/subcommand.cc:282
 #, boost-format
 msgid "Type '%1%' to get subcommand-specific help if available."
 msgstr ""
+"Πληκτρολογήστε '%1%' για βοήθεια ειδικά για την υποεντολή, εάν είναι "
+"διαθέσιμη."
 
 #. translators: %1% - command name
-#: src/commands/subcommand.cc:508
+#: src/commands/subcommand.cc:305
 #, boost-format
 msgid "Manual entry for %1% can't be shown"
-msgstr ""
+msgstr "Η εγγραφή εγχειριδίου για το %1% δεν μπορεί να εμφανιστεί"
 
-#: src/commands/subcommand.cc:522
+#: src/commands/subcommand.cc:319
 msgid "Lists available subcommands."
-msgstr ""
+msgstr "Παράθεση διαθέσιμων υποεντολών."
 
-#: src/commands/subcommand.cc:523
+#: src/commands/subcommand.cc:320
 msgid ""
 "Lists available subcommands. Using zypper subcommands found on your $PATH is "
 "disabled in zypper.conf."
 msgstr ""
+"Παράθεση διαθέσιμων υποεντολών. Η χρήση υποεντολών zypper που βρίσκονται στο "
+"$PATH σας είναι απενεργοποιημένη στο zypper.conf."
 
 #. Currently no concept how to handle global options and ZYPPlock
-#: src/commands/subcommand.cc:626
+#: src/commands/subcommand.cc:429
 msgid "Zypper shell does not support execution of subcommands."
-msgstr ""
+msgstr "Το κέλυφος του Zypper δεν υποστηρίζει την εκτέλεση υποεντολών."
 
 #. translators: %1%  - is the name of a subcommand
-#: src/commands/subcommand.cc:640
+#: src/commands/subcommand.cc:443
 #, boost-format
 msgid "Subcommand %1% does not support zypper global options."
-msgstr ""
+msgstr "Η υποεντολή %1% δεν υποστηρίζει τις καθολικές επιλογές του zypper."
 
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/update.cc:22
 msgid "update (up) [OPTIONS] [PACKAGENAME] ..."
-msgstr ""
+msgstr "update (up) [ΕΠΙΛΟΓΕΣ] [ΟΝΟΜΑ_ΠΑΚΕΤΟΥ] ..."
 
 #. translators: command summary: update, up
 #: src/commands/update.cc:24
@@ -5287,6 +5340,8 @@ msgstr "Ενημέρωση εγκατεστημένων πακέτων στις 
 msgid ""
 "Update all or specified installed packages with newer versions, if possible."
 msgstr ""
+"Ενημέρωση όλων ή των καθορισμένων εγκατεστημένων πακέτων σε νεότερες "
+"εκδόσεις, εάν είναι δυνατόν."
 
 #: src/commands/update.cc:69 src/commands/update.cc:76
 #: src/commands/update.cc:123
@@ -5323,7 +5378,7 @@ msgstr "Ανεπαρκή δικαιώματα χρήσης του καταλόγ
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/utils/download.cc:142
 msgid "download [OPTIONS] <PACKAGES>..."
-msgstr ""
+msgstr "download [ΕΠΙΛΟΓΕΣ] <ΠΑΚΕΤΑ>..."
 
 #. translators: command summary: download
 #: src/commands/utils/download.cc:144
@@ -5339,6 +5394,11 @@ msgid ""
 "packages; for non-root users $XDG_CACHE_HOME/zypp/packages), but this can be "
 "changed by using the global --pkg-cache-dir option."
 msgstr ""
+"Λήψη των rpms που καθορίζονται στη γραμμή εντολών σε έναν τοπικό κατάλογο. "
+"Από προεπιλογή τα πακέτα λαμβάνονται στη λανθάνουσα μνήμη πακέτων του "
+"libzypp (/var/cache/zypp/packages· για χρήστες μη-root στο $XDG_CACHE_HOME/"
+"zypp/packages), αλλά αυτό μπορεί να αλλάξει χρησιμοποιώντας την καθολική "
+"επιλογή --pkg-cache-dir."
 
 #. translators: command description
 #: src/commands/utils/download.cc:151
@@ -5347,6 +5407,9 @@ msgid ""
 "tried to download. Upon success the local path is is found in 'download-"
 "result/localpath@path'."
 msgstr ""
+"Στην έξοδο XML εγγράφεται ένας κόμβος <download-result> για κάθε πακέτο που "
+"προσπάθησε να λάβει το zypper. Σε περίπτωση επιτυχίας η τοπική διαδρομή "
+"βρίσκεται στο 'download-result/localpath@path'."
 
 #. translators: --all-matches
 #: src/commands/utils/download.cc:166
@@ -5354,13 +5417,15 @@ msgid ""
 "Download all versions matching the commandline arguments. Otherwise only the "
 "best version of each matching package is downloaded."
 msgstr ""
+"Λήψη όλων των εκδόσεων που ταιριάζουν με τα ορίσματα της γραμμής εντολών. "
+"Διαφορετικά λαμβάνεται μόνο η καλύτερη έκδοση κάθε αντίστοιχου πακέτου."
 
 #. translators: Label text; is followed by ': cmdline argument'
 #: src/commands/utils/download.cc:236
 msgid "Argument resolves to no package"
 msgstr "Το όρισμα δεν επιλύεται σε κάποιο πακέτο"
 
-#: src/commands/utils/download.cc:254 src/solve-commit.cc:1121
+#: src/commands/utils/download.cc:254 src/solve-commit.cc:1122
 msgid "Nothing to do."
 msgstr "Δεν υπάρχει τίποτα να γίνει."
 
@@ -5389,7 +5454,7 @@ msgstr "Δεν μεταφορτώνεται το πακέτο '%s'."
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/utils/licenses.cc:19
 msgid "licenses"
-msgstr ""
+msgstr "licenses"
 
 #. translators: command summary: licenses
 #: src/commands/utils/licenses.cc:21
@@ -5405,12 +5470,12 @@ msgstr "Αναφορά αδειών και EULAs των εγκατεστημέν
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/utils/purge-kernels.cc:26
 msgid "purge-kernels [OPTIONS]"
-msgstr ""
+msgstr "purge-kernels [ΕΠΙΛΟΓΕΣ]"
 
 #. translators: command summary: targetos, tos
 #: src/commands/utils/purge-kernels.cc:28
 msgid "Remove old kernels."
-msgstr ""
+msgstr "Αφαίρεση παλιών πυρήνων."
 
 #. translators: command description
 #: src/commands/utils/purge-kernels.cc:30
@@ -5419,25 +5484,28 @@ msgid ""
 "zypp/zypp.conf:multiversion.kernels which can be given as <version>, latest(-"
 "N), running, oldest(+N)."
 msgstr ""
+"Αφαιρεί αυτόματα εγκατεστημένους πυρήνες σύμφωνα με τη λίστα πυρήνων προς "
+"διατήρηση από το /etc/zypp/zypp.conf:multiversion.kernels, η οποία μπορεί να "
+"δοθεί ως <έκδοση>, latest(-N), running, oldest(+N)."
 
 #: src/commands/utils/purge-kernels.cc:51
 msgid "Preparing to purge obsolete kernels..."
-msgstr ""
+msgstr "Προετοιμασία εκκαθάρισης παρωχημένων πυρήνων..."
 
 #: src/commands/utils/purge-kernels.cc:52
 #, boost-format
 msgid "Configuration: %1%"
-msgstr ""
+msgstr "Ρυθμίσεις: %1%"
 
 #: src/commands/utils/purge-kernels.cc:53
 #, boost-format
 msgid "Running kernel release: %1%"
-msgstr ""
+msgstr "Τρέχουσα έκδοση πυρήνα: %1%"
 
 #: src/commands/utils/purge-kernels.cc:54
 #, boost-format
 msgid "Running kernel arch: %1%"
-msgstr ""
+msgstr "Τρέχουσα αρχιτεκτονική πυρήνα: %1%"
 
 #: src/commands/utils/source-download.cc:203
 #, c-format, boost-format
@@ -5545,7 +5613,7 @@ msgstr "Λήψη όλων των πηγαίων rpms σε αυτό τον κατ
 #. translators: --delete/--no-delete
 #: src/commands/utils/source-download.cc:501
 msgid "Whether to delete extraneous source rpms in the local directory."
-msgstr ""
+msgstr "Κατά πόσον θα διαγράφονται εξωγενή πηγαία rpms στον τοπικό κατάλογο."
 
 #. translators: --status
 #: src/commands/utils/source-download.cc:505
@@ -5559,12 +5627,12 @@ msgstr ""
 #. translators: command summary: targetos, tos
 #: src/commands/utils/system-architecture.cc:20
 msgid "Print the detected system architecture."
-msgstr ""
+msgstr "Εμφάνιση της αρχιτεκτονικής συστήματος που ανιχνεύθηκε."
 
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/utils/targetos.cc:20
 msgid "targetos (tos) [OPTIONS]"
-msgstr ""
+msgstr "targetos (tos) [ΕΠΙΛΟΓΕΣ]"
 
 #. translators: command summary: targetos, tos
 #: src/commands/utils/targetos.cc:22
@@ -5578,26 +5646,34 @@ msgid ""
 "Shows the ID string of the target operating system. The string is defined by "
 "the XPath:/product/register/target entry in /etc/products.d/baseproduct."
 msgstr ""
+"Εμφανίζει το αλφαριθμητικό ID του λειτουργικού συστήματος προορισμού. Το "
+"αλφαριθμητικό ορίζεται από την εγγραφή XPath:/product/register/target στο /"
+"etc/products.d/baseproduct."
 
 #: src/commands/utils/targetos.cc:25
 msgid ""
 "If the baseproduct does not provide this entry, or if no baseproduct is "
 "installed at all, the value is empty if the --terse global option is used."
 msgstr ""
+"Εάν το βασικό προϊόν (baseproduct) δεν παρέχει αυτήν την εγγραφή, ή εάν δεν "
+"είναι εγκατεστημένο κανένα βασικό προϊόν, η τιμή είναι κενή εάν "
+"χρησιμοποιηθεί η καθολική επιλογή --terse."
 
 #: src/commands/utils/targetos.cc:26
 msgid ""
 "In not-terse mode the distribution label is shown instead of an empty value, "
 "if a baseproduct is installed."
 msgstr ""
+"Σε μη συνοπτική λειτουργία (not-terse) εμφανίζεται η ετικέτα της διανομής "
+"αντί για κενή τιμή, εφόσον είναι εγκατεστημένο ένα βασικό προϊόν."
 
 #: src/commands/utils/targetos.cc:36
 msgid "Show the baseproducts distribution and short label instead."
-msgstr ""
+msgstr "Εμφάνιση της διανομής του βασικού προϊόντος και της σύντομης ετικέτας."
 
 #: src/commands/utils/targetos.cc:49
 msgid "XML output not implemented for this command."
-msgstr ""
+msgstr "Η έξοδος XML δεν έχει υλοποιηθεί για αυτήν την εντολή."
 
 #: src/commands/utils/targetos.cc:62 src/commands/utils/targetos.cc:77
 #, c-format, boost-format
@@ -5613,12 +5689,12 @@ msgstr "Μικρή ετικέτα: %s"
 #: src/commands/utils/targetos.cc:71
 #, c-format, boost-format
 msgid "%s does not define %s."
-msgstr ""
+msgstr "Το %s δεν ορίζει το %s."
 
 #. translators: command synopsis; do not translate lowercase words
 #: src/commands/utils/versioncmp.cc:19
 msgid "versioncmp (vcmp) <VERSION1> <VERSION2>"
-msgstr ""
+msgstr "versioncmp (vcmp) <ΕΚΔΟΣΗ1> <ΕΚΔΟΣΗ2>"
 
 #. translators: command summary
 #: src/commands/utils/versioncmp.cc:21
@@ -5634,6 +5710,8 @@ msgid ""
 "The exit code is 0 if the versions are equal, 11 if VERSION1 is newer, and "
 "12 if VERSION2 is newer."
 msgstr ""
+"Ο κωδικός εξόδου είναι 0 εάν οι εκδόσεις είναι ίσες, 11 εάν η ΕΚΔΟΣΗ1 είναι "
+"νεότερη, και 12 εάν η ΕΚΔΟΣΗ2 είναι νεότερη."
 
 #. translators: -m, --match
 #: src/commands/utils/versioncmp.cc:38
@@ -5666,7 +5744,7 @@ msgstr "Έκδοση"
 #. translators: property name; short; used like "Name: value"
 #. translators: package architecture (header)
 #: src/info.cc:96 src/search.cc:54 src/search.cc:460 src/search.cc:510
-#: src/update.cc:795
+#: src/update.cc:825
 msgid "Arch"
 msgstr "Αρχιτεκτονική"
 
@@ -5690,14 +5768,14 @@ msgstr "Περιγραφή"
 
 #: src/info.cc:134
 msgid "automatically"
-msgstr ""
+msgstr "αυτόματα"
 
 #: src/info.cc:223
 #, boost-format
 msgid "There would be %1% match for '%2%'."
 msgid_plural "There would be %1% matches for '%2%'."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Θα υπήρχε %1% αποτέλεσμα για το '%2%'."
+msgstr[1] "Θα υπήρχαν %1% αποτελέσματα για το '%2%'."
 
 #. TranslatorExplanation E.g. "package 'zypper' not found."
 #: src/info.cc:306
@@ -5717,17 +5795,19 @@ msgstr "Επίπεδο υποστήριξης"
 
 #: src/info.cc:426
 msgid "The successor package is already installed."
-msgstr ""
+msgstr "Το διάδοχο πακέτο είναι ήδη εγκατεστημένο."
 
 #: src/info.cc:428
 msgid ""
 "The successor package should be installed as soon as possible to receive "
 "continued support."
 msgstr ""
+"Το διάδοχο πακέτο θα πρέπει να εγκατασταθεί το συντομότερο δυνατό για να "
+"συνεχιστεί η υποστήριξη."
 
 #: src/info.cc:435
 msgid "Unfortunately the successor package is not provided by any repository."
-msgstr ""
+msgstr "Δυστυχώς το διάδοχο πακέτο δεν παρέχεται από κανένα αποθετήριο."
 
 #. translators: property name; short; used like "Name: value"
 #: src/info.cc:445
@@ -5755,12 +5835,12 @@ msgstr "μη εγκατεστημένο"
 
 #: src/info.cc:462
 msgid "Upstream URL"
-msgstr ""
+msgstr "URL Upstream"
 
 #. translators: property name; short; used like "Name: value"
 #. translator: Table column header.
 #. Name
-#: src/info.cc:501 src/update.cc:406 src/utils/misc.cc:325
+#: src/info.cc:501 src/update.cc:429 src/utils/misc.cc:325
 #: src/utils/misc.cc:367
 msgid "Category"
 msgstr "Κατηγορία"
@@ -5796,7 +5876,7 @@ msgstr "Προτεινόμενα"
 #. translators: A pattern has a 1:1 relation to a .rpm package defining it's properties AKA the pattern's Buddy.
 #: src/info.cc:697
 msgid "Buddy Package"
-msgstr ""
+msgstr "Συνοδευτικό πακέτο (Buddy Package)"
 
 #. translators: property name; short; used like "Name: value"
 #: src/info.cc:701
@@ -5821,7 +5901,7 @@ msgstr "(άδειο)"
 #. TranslatorExplanation S stands for Status
 #: src/info.cc:717 src/info.cc:936 src/locales.cc:199 src/search.cc:46
 #: src/search.cc:198 src/search.cc:303 src/search.cc:456 src/search.cc:503
-#: src/update.cc:784
+#: src/update.cc:814
 msgid "S"
 msgstr "Κ"
 
@@ -5893,16 +5973,16 @@ msgstr "Σύντομη Ονομασία"
 #. translators: property name; short; used like "Name: value"; is followed by a list of binary packages built from this source package
 #: src/info.cc:946
 msgid "Builds binary package"
-msgstr ""
+msgstr "Κατασκευάζει το εκτελέσιμο πακέτο"
 
 #. translators: header of table column - is the language requested? (Yes/No)
 #: src/locales.cc:68 src/locales.cc:178
 msgid "Requested"
-msgstr ""
+msgstr "Ζητήθηκε"
 
 #: src/locales.cc:70
 msgid "Fallback"
-msgstr ""
+msgstr "Εναλλακτική (Fallback)"
 
 #: src/locales.cc:72 src/repos.cc:133 src/repos.cc:161
 msgid "No"
@@ -5911,49 +5991,49 @@ msgstr "Όχι"
 #. translators: header of table column - the language code, e.g. en_US
 #: src/locales.cc:174
 msgid "Code"
-msgstr ""
+msgstr "Κωδικός"
 
 #. translators: header of table column - the language, e.g. English (United States)
 #: src/locales.cc:176
 msgid "Language"
-msgstr ""
+msgstr "Γλώσσα"
 
 #: src/locales.cc:235
 #, c-format, boost-format
 msgid "Packages for %s (locale '%s', requested: %s):"
-msgstr ""
+msgstr "Πακέτα για %s (τοπικές ρυθμίσεις '%s', ζητήθηκε: %s):"
 
 #: src/locales.cc:248
 #, c-format, boost-format
 msgid "Added locale: %s"
-msgstr ""
+msgstr "Προστέθηκαν τοπικές ρυθμίσεις: %s"
 
 #: src/locales.cc:253
 #, c-format, boost-format
 msgid " %s is already requested."
-msgstr ""
+msgstr " Το %s έχει ήδη ζητηθεί."
 
 #: src/locales.cc:276
 #, c-format, boost-format
 msgid "Removed locale: %s"
-msgstr ""
+msgstr "Αφαιρέθηκαν τοπικές ρυθμίσεις: %s"
 
 #: src/locales.cc:281
 #, c-format, boost-format
 msgid "%s was not requested."
-msgstr ""
+msgstr "Το %s δεν είχε ζητηθεί."
 
 #. set up our strings we want to output in case SIGINT was triggered
 #. we can not allocate memory there, so we do it in advance and remember the translated strings
 #. translators: this will show up if you press ctrl+c once
 #: src/main.cc:150
 msgid "Trying to exit gracefully..."
-msgstr ""
+msgstr "Προσπάθεια ομαλής εξόδου..."
 
 #. translators: this will show up if you press ctrl+c twice
 #: src/main.cc:154
 msgid "Zypper is currently cleaning up, exiting as soon as possible."
-msgstr ""
+msgstr "Το Zypper κάνει εκκαθάριση, έξοδος το συντομότερο δυνατό."
 
 #. translators: the first %s is name of the resolvable,
 #. the second is its kind (e.g. 'zypper package')
@@ -6077,15 +6157,15 @@ msgstr ""
 
 #: src/repos.cc:75
 msgid "default priority"
-msgstr ""
+msgstr "προεπιλεγμένη προτεραιότητα"
 
 #: src/repos.cc:76
 msgid "raised priority"
-msgstr "Προτεραιότητα"
+msgstr "αυξημένη προτεραιότητα"
 
 #: src/repos.cc:76
 msgid "lowered priority"
-msgstr ""
+msgstr "μειωμένη προτεραιότητα"
 
 #: src/repos.cc:127 src/repos.cc:155
 msgid "Yes"
@@ -6096,22 +6176,24 @@ msgid ""
 "Repository priorities are without effect. All enabled repositories share the "
 "same priority."
 msgstr ""
+"Οι προτεραιότητες των αποθετηρίων δεν έχουν επίδραση. Όλα τα ενεργοποιημένα "
+"αποθετήρια έχουν την ίδια προτεραιότητα."
 
 #: src/repos.cc:184
 msgid "Repository priorities in effect:"
-msgstr "Η προτεραιότητα του αποθετηρίου '%s' έχει οριστεί στο %d."
+msgstr "Προτεραιότητες αποθετηρίων σε ισχύ:"
 
 #: src/repos.cc:185
 #, boost-format
 msgid "See '%1%' for details"
-msgstr "Επιλογή του '%s' για αφαίρεση."
+msgstr "Δείτε το '%1%' για λεπτομέρειες"
 
 #: src/repos.cc:194
 #, boost-format
 msgid "%1% repository"
 msgid_plural "%1% repositories"
-msgstr[0] "Αποθετήριο"
-msgstr[1] "Αποθετήριο"
+msgstr[0] "%1% αποθετήριο"
+msgstr[1] "%1% αποθετήρια"
 
 #. check whether libzypp indicates a refresh is needed, and if so,
 #. print a message
@@ -6154,8 +6236,8 @@ msgstr "Σφάλμα απενεργοποίησης του αποθετηρίο�
 msgid "Problem retrieving files from '%s'."
 msgstr "Πρόβλημα κατά τη λήψη αρχείων από το %s."
 
-#: src/repos.cc:341 src/repos.cc:1859 src/solve-commit.cc:990
-#: src/solve-commit.cc:1022 src/solve-commit.cc:1046
+#: src/repos.cc:341 src/repos.cc:1869 src/solve-commit.cc:991
+#: src/solve-commit.cc:1023 src/solve-commit.cc:1047
 msgid "Please see the above error message for a hint."
 msgstr "Παρακαλώ δείτε το παραπάνω μήνυμα σφάλματος για κάποια υπόδειξη."
 
@@ -6229,36 +6311,36 @@ msgstr ""
 msgid "Error building the cache:"
 msgstr "Σφάλμα κατά την κατασκευή της λανθάνουσας μνήμης:"
 
-#: src/repos.cc:673
+#: src/repos.cc:685
 #, c-format, boost-format
 msgid "Repository '%s' not found by its alias, number, or URI."
 msgstr ""
 "Το αποθετήριο '%s' δεν βρέθηκε από το ψευδώνυμό του, τον αριθμό ή το URI."
 
-#: src/repos.cc:675
+#: src/repos.cc:687
 #, c-format, boost-format
 msgid "Use '%s' to get the list of defined repositories."
 msgstr ""
 "Χρησιμοποιήστε το '%s' για να λάβετε τη λίστα με τα ορισμένα αποθετήρια."
 
-#: src/repos.cc:695
+#: src/repos.cc:707
 #, c-format, boost-format
 msgid "Ignoring disabled repository '%s'"
 msgstr "Παράβλεψη απενεργοποιημένου αποθετηρίου '%s'"
 
-#: src/repos.cc:779
+#: src/repos.cc:791
 #, c-format, boost-format
 msgid "Global option '%s' can be used to temporarily enable repositories."
 msgstr ""
-"Χρησιμοποιήστε τις εντολές '%s' ή '%s' για να προσθέσετε ή να ενεργοποιήσετε "
-"αποθετήρια."
+"Η καθολική επιλογή '%s' μπορεί να χρησιμοποιηθεί για την προσωρινή "
+"ενεργοποίηση αποθετηρίων."
 
-#: src/repos.cc:795 src/repos.cc:801
+#: src/repos.cc:807 src/repos.cc:813
 #, c-format, boost-format
 msgid "Ignoring repository '%s' because of '%s' option."
 msgstr "Παράβλεψη αποθετηρίου '%s' λόγω της '%s' επιλογής."
 
-#: src/repos.cc:822 src/repos.cc:915
+#: src/repos.cc:834 src/repos.cc:927
 #, c-format, boost-format
 msgid "Temporarily enabling repository '%s'."
 msgstr "Προσωρινή ενεργοποίσηση αποθετηρίου '%s'."
@@ -6266,7 +6348,7 @@ msgstr "Προσωρινή ενεργοποίσηση αποθετηρίου '%s
 #. bsc#1235636: Asks to suppress reporting the Exception (usually: No permission to
 #. write repository cache), because it scares. This was was indeed the legacy behavior:
 #. SUPPRESS: zypper.out().error( ex, "Problem" );
-#: src/repos.cc:879
+#: src/repos.cc:891
 #, c-format, boost-format
 msgid ""
 "Repository '%s' is out-of-date. You can run 'zypper refresh' as root to "
@@ -6275,7 +6357,7 @@ msgstr ""
 "Το αποθετήριο '%s' δεν είναι ενημερωμένο. Μπορείτε να εκτελέσετε 'zypper "
 "refresh' ως root για να το ενημερώσετε."
 
-#: src/repos.cc:896
+#: src/repos.cc:908
 #, c-format, boost-format
 msgid ""
 "The metadata cache needs to be built for the '%s' repository. You can run "
@@ -6284,85 +6366,85 @@ msgstr ""
 "Η λανθάνουσα μνήμη μεταδεδομένων πρέπει να κατασκευαστεί για το αποθετήριο "
 "'%s'. Για να το κάνετε αυτό, μπορείτε να εκτελέσετε 'zypper refresh' ως root."
 
-#: src/repos.cc:922
+#: src/repos.cc:934
 #, c-format, boost-format
 msgid "Repository '%s' stays disabled."
 msgstr "Το αποθετήριο '%s' παραμένει απενεργοποιημένο."
 
-#: src/repos.cc:969
+#: src/repos.cc:981
 msgid "Initializing Target"
 msgstr "Αρχικοποίηση Στόχου"
 
 # %s is either BOOTP or DHCP
-#: src/repos.cc:977
+#: src/repos.cc:989
 msgid "Target initialization failed:"
 msgstr "Αποτυχία αρχικοποίησης στόχου:"
 
-#: src/repos.cc:1059
+#: src/repos.cc:1071
 #, c-format, boost-format
 msgid "Cleaning metadata cache for '%s'."
 msgstr "Εκκαθάριση μεταδεδομένων λανθάνουσας μνήμης για '%s'."
 
-#: src/repos.cc:1067
+#: src/repos.cc:1079
 #, c-format, boost-format
 msgid "Cleaning raw metadata cache for '%s'."
 msgstr "Εκκαθάριση ακατέργαστων μεταδεδομένων λανθάνουσας μνήμης για '%s'."
 
-#: src/repos.cc:1073
+#: src/repos.cc:1085
 #, c-format, boost-format
 msgid "Keeping raw metadata cache for %s '%s'."
 msgstr "Διατήρηση ακατέργαστων μεταδεδομένων λανθάνουσας μνήμης για %s '%s'."
 
 #. translators: meaning the cached rpm files
-#: src/repos.cc:1080
+#: src/repos.cc:1092
 #, c-format, boost-format
 msgid "Cleaning packages for '%s'."
 msgstr "Εκκαθάριση πακέτων για '%s'."
 
-#: src/repos.cc:1088
+#: src/repos.cc:1100
 #, c-format, boost-format
 msgid "Cannot clean repository '%s' because of an error."
 msgstr "Αδυναμία εκκαθάρισης αποθετηρίου '%s' λόγω ενός σφάλματος."
 
 #  progress stages
-#: src/repos.cc:1099
+#: src/repos.cc:1111
 msgid "Cleaning installed packages cache."
 msgstr "Εκκαθάριση λανθάνουσας μνήμης εγκατεστημένων πακέτων."
 
-#: src/repos.cc:1108
+#: src/repos.cc:1120
 msgid "Cannot clean installed packages cache because of an error."
 msgstr ""
 "Αδυναμία εκκαθάρισης λανθάνουσας μνήμης εγκατεστημένων πακέτων λόγω ενός "
 "σφάλματος."
 
-#: src/repos.cc:1126
+#: src/repos.cc:1138
 msgid "Could not clean the repositories because of errors."
 msgstr "Δεν ήταν δυνατή η εκκαθάριση των αποθετηρίων λόγω σφαλμάτων."
 
-#: src/repos.cc:1132
+#: src/repos.cc:1144
 msgid "Some of the repositories have not been cleaned up because of an error."
 msgstr "Κάποια από τα αποθετήρια δεν εκκαθαρίστηκαν λόγω ενός σφάλματος."
 
-#: src/repos.cc:1137
+#: src/repos.cc:1149
 msgid "Specified repositories have been cleaned up."
 msgstr "Τα ορισμένα αποθετήρια έχουν υποστεί εκκαθάριση."
 
-#: src/repos.cc:1139
+#: src/repos.cc:1151
 msgid "All repositories have been cleaned up."
 msgstr "Όλα τα αποθετήρια έχουν υποστεί εκκαθάριση."
 
-#: src/repos.cc:1161
+#: src/repos.cc:1173
 msgid "This is a changeable read-only media (CD/DVD), disabling autorefresh."
 msgstr ""
 "Αυτό είναι ένα μεταβλητό μέσο (CD/DVD) μόνο-για-ανάγνωση, απενεργοποίηση της "
 "αυτόματης ανανέωσης."
 
-#: src/repos.cc:1182
+#: src/repos.cc:1194
 #, c-format, boost-format
 msgid "Invalid repository alias: '%s'"
 msgstr "Μη έγκυρο ψευδώνυμο αποθετηρίου: '%s'"
 
-#: src/repos.cc:1199
+#: src/repos.cc:1211
 msgid ""
 "Could not determine the type of the repository. Please check if the defined "
 "URIs (see below) point to a valid repository:"
@@ -6370,26 +6452,26 @@ msgstr ""
 "Αδυναμία ανίχνευσης του τύπου του αποθετηρίου. Παρακαλώ ελέγξτε αν τα "
 "ορισμένα URI (δείτε παρακάτω) οδηγούν σε ένα έγκυρο αποθετήριο:"
 
-#: src/repos.cc:1205
+#: src/repos.cc:1217
 msgid "Can't find a valid repository at given location:"
 msgstr ""
 "Δεν ήταν δυνατή η εύρεση ενός έγκυρου αποθετηρίου στη δοσμένη τοποθεσία:"
 
-#: src/repos.cc:1213
+#: src/repos.cc:1225
 msgid "Problem transferring repository data from specified URI:"
 msgstr "Πρόβλημα μεταφοράς δεδομένων αποθετηρίου από το καθορισμένο URI:"
 
-#: src/repos.cc:1214
+#: src/repos.cc:1226
 msgid "Please check whether the specified URI is accessible."
 msgstr "Παρακαλώ ελέγξτε αν το καθορισμένο URI είναι προσβάσιμο."
 
-#: src/repos.cc:1221
+#: src/repos.cc:1233
 msgid "Unknown problem when adding repository:"
 msgstr "Άγνωστο πρόβλημα κατά την προσθήκη αποθετηρίου:"
 
 #. translators: BOOST STYLE POSITIONAL DIRECTIVES ( %N% )
 #. translators: %1% - a repository name
-#: src/repos.cc:1231
+#: src/repos.cc:1243
 #, boost-format
 msgid ""
 "GPG checking is disabled in configuration of repository '%1%'. Integrity and "
@@ -6398,142 +6480,142 @@ msgstr ""
 "Ο έλεγχος GPG είναι απενεργοποιημένος στη ρύθμιση παραμέτρων του αποθετηρίου "
 "'%1%'. Η ακεραιότητα και η προέλευση των πακέτων δεν μπορεί να επιβεβαιωθεί."
 
-#: src/repos.cc:1236
+#: src/repos.cc:1248
 #, c-format, boost-format
 msgid "Repository '%s' successfully added"
 msgstr "Το αποθετήριο '%s' προστέθηκε επιτυχώς"
 
-#: src/repos.cc:1262
+#: src/repos.cc:1274
 #, c-format, boost-format
 msgid "Reading data from '%s' media is delayed until next refresh."
 msgstr ""
 "Η ανάγνωση δεδομένων από το μέσο '%s' καθυστερείται μέχρι την επόμενη "
 "ανανέωση."
 
-#: src/repos.cc:1267
+#: src/repos.cc:1279
 #, c-format, boost-format
 msgid "Reading data from '%s' media"
 msgstr "Ανάγνωση δεδομένων από το μέσο '%s'"
 
-#: src/repos.cc:1273
+#: src/repos.cc:1285
 #, c-format, boost-format
 msgid "Problem reading data from '%s' media"
 msgstr "Πρόβλημα ανάγνωσης δεδομένων από το μέσο '%s'"
 
-#: src/repos.cc:1274
+#: src/repos.cc:1286
 msgid "Please check if your installation media is valid and readable."
 msgstr ""
 "Παρακαλώ ελέγξτε αν το μέσο της εγκατάστασής σας είναι έγκυρο και αναγνώσιμο."
 
-#: src/repos.cc:1345
+#: src/repos.cc:1357
 msgid "Problem accessing the file at the specified URI"
 msgstr "Πρόβλημα κατά την πρόσβαση του αρχείου στο καθορισμένο URI"
 
-#: src/repos.cc:1346
+#: src/repos.cc:1358
 msgid "Please check if the URI is valid and accessible."
 msgstr "Παρακαλώ ελέγξτε αν το URI είναι έγκυρο και προσβάσιμο."
 
-#: src/repos.cc:1353
+#: src/repos.cc:1365
 msgid "Problem parsing the file at the specified URI"
 msgstr "Πρόβλημα κατά την ανάλυση του αρχείου στο ορισμένο URI"
 
 #. TranslatorExplanation Don't translate the '.repo' string.
-#: src/repos.cc:1355
+#: src/repos.cc:1367
 msgid "Is it a .repo file?"
 msgstr "Είναι ένα αρχείο .repo;"
 
-#: src/repos.cc:1362
+#: src/repos.cc:1374
 msgid "Problem encountered while trying to read the file at the specified URI"
 msgstr ""
 "Εμφανίστηκε πρόβλημα κατά την προσπάθεια ανάγνωσης του αρχείου στο "
 "καθορισμένο URI"
 
-#: src/repos.cc:1375
+#: src/repos.cc:1387
 msgid "Repository with no alias defined found in the file, skipping."
 msgstr "Βρέθηκε αποθετήριο στο αρχείο χωρίς ορισμένο ψευδώνυμο, παράβλεψη."
 
-#: src/repos.cc:1381
+#: src/repos.cc:1393
 #, c-format, boost-format
 msgid "Repository '%s' has no URI defined, skipping."
 msgstr "Το αποθετήριο '%s' δεν έχει ορισμένο URI, παράβλεψη."
 
-#: src/repos.cc:1429
+#: src/repos.cc:1441
 #, c-format, boost-format
 msgid "Repository '%s' has been removed."
 msgstr "Το αποθετήριο '%s' έχει αφαιρεθεί."
 
-#: src/repos.cc:1577
+#: src/repos.cc:1589
 #, c-format, boost-format
 msgid "Repository '%s' priority has been left unchanged (%d)"
 msgstr "Η προτεραιότητα του αποθετηρίου '%s' έχει μείνει αμετάβλητη (%d)"
 
-#: src/repos.cc:1610
+#: src/repos.cc:1622
 #, c-format, boost-format
 msgid "Repository '%s' has been successfully enabled."
 msgstr "Το αποθετήριο '%s' ενεργοποιήθηκε επιτυχώς."
 
-#: src/repos.cc:1612
+#: src/repos.cc:1624
 #, c-format, boost-format
 msgid "Repository '%s' has been successfully disabled."
 msgstr "Το αποθετήριο '%s' απενεργοποιήθηκε επιτυχώς."
 
-#: src/repos.cc:1619
+#: src/repos.cc:1631
 #, c-format, boost-format
 msgid "Autorefresh has been enabled for repository '%s'."
 msgstr "Η αυτόματη ανανέωση έχει ενεργοποιηθεί για το αποθετήριο '%s'."
 
-#: src/repos.cc:1621
+#: src/repos.cc:1633
 #, c-format, boost-format
 msgid "Autorefresh has been disabled for repository '%s'."
 msgstr "Η αυτόματη ανανέωση έχει απενεργοποιηθεί για το αποθετήριο '%s'."
 
-#: src/repos.cc:1628
+#: src/repos.cc:1640
 #, c-format, boost-format
 msgid "RPM files caching has been enabled for repository '%s'."
 msgstr ""
 "Η τοπική αποθήκευση αρχείων RPM έχει ενεργοποιηθεί για το αποθετήριο '%s'."
 
-#: src/repos.cc:1630
+#: src/repos.cc:1642
 #, c-format, boost-format
 msgid "RPM files caching has been disabled for repository '%s'."
 msgstr ""
 "Η τοπική αποθήκευση αρχείων RPM έχει απενεργοποιηθεί για το αποθετήριο '%s'."
 
-#: src/repos.cc:1637
+#: src/repos.cc:1649
 #, c-format, boost-format
 msgid "GPG check has been enabled for repository '%s'."
 msgstr "Ο έλεγχος GPG έχει ενεργοποιηθεί για το αποθετήριο'%s'."
 
-#: src/repos.cc:1639
+#: src/repos.cc:1651
 #, c-format, boost-format
 msgid "GPG check has been disabled for repository '%s'."
 msgstr "Ο έλεγχος GPG έχει απενεργοποιηθεί για το αποθετήριο '%s'."
 
-#: src/repos.cc:1645
+#: src/repos.cc:1657
 #, c-format, boost-format
 msgid "Repository '%s' priority has been set to %d."
 msgstr "Η προτεραιότητα του αποθετηρίου '%s' έχει οριστεί στο %d."
 
-#: src/repos.cc:1651
+#: src/repos.cc:1663
 #, c-format, boost-format
 msgid "Name of repository '%s' has been set to '%s'."
 msgstr "Η ονομασία του αποθετηρίου '%s' έχει οριστεί στο '%s'."
 
-#: src/repos.cc:1662
+#: src/repos.cc:1674
 #, c-format, boost-format
 msgid "Nothing to change for repository '%s'."
 msgstr "Τίποτα προς αλλαγή στο αποθετήριο '%s'."
 
-#: src/repos.cc:1669
+#: src/repos.cc:1681
 #, c-format, boost-format
 msgid "Leaving repository %s unchanged."
 msgstr "Το αποθετήριο %s μένει αμετάβλητο."
 
-#: src/repos.cc:1756
+#: src/repos.cc:1766
 msgid "Loading repository data..."
 msgstr "Φόρτωση δεδομένων αποθετηρίου..."
 
-#: src/repos.cc:1758
+#: src/repos.cc:1768
 msgid ""
 "No repositories defined. Operating only with the installed resolvables. "
 "Nothing can be installed."
@@ -6541,77 +6623,82 @@ msgstr ""
 "Δεν έχουν οριστεί αποθετήρια. Λειτουργία μόνο με τα εγκατεστημένα δεδομένα "
 "επιλύσεων. Τίποτα δεν μπορεί να εγκατασταθεί."
 
-#: src/repos.cc:1781
+#: src/repos.cc:1791
 #, c-format, boost-format
 msgid "Retrieving repository '%s' data..."
 msgstr "Λήψη δεδομένων αποθετηρίου '%s'..."
 
-#: src/repos.cc:1789
+#: src/repos.cc:1799
 #, c-format, boost-format
 msgid "Repository '%s' not cached. Caching..."
 msgstr "Το αποθετήριο '%s' δεν είναι στην λανθάνουσα μνήμη. Αποθήκευση..."
 
-#: src/repos.cc:1795 src/repos.cc:1829
+#: src/repos.cc:1805 src/repos.cc:1839
 #, c-format, boost-format
 msgid "Problem loading data from '%s'"
 msgstr "Πρόβλημα φόρτωσης δεδομένων από '%s'"
 
-#: src/repos.cc:1799
+#: src/repos.cc:1809
 #, c-format, boost-format
 msgid "Repository '%s' could not be refreshed. Using old cache."
 msgstr ""
 "Το αποθετήριο '%s' δεν μπόρεσε να ενημερωθεί. Θα χρησιμοποιήσει την παλιά "
 "λανθάνουσα μνήμη."
 
-#: src/repos.cc:1803 src/repos.cc:1832
+#: src/repos.cc:1813 src/repos.cc:1842
 #, c-format, boost-format
 msgid "Resolvables from '%s' not loaded because of error."
 msgstr "Επιλύσεις από '%s' δεν φορτώνονται λόγω σφάλματος."
 
-#: src/repos.cc:1819
+#: src/repos.cc:1829
 #, boost-format
 msgid "Repository '%1%' metadata expired since %2%."
-msgstr ""
+msgstr "Τα μεταδεδομένα του αποθετηρίου '%1%' έχουν λήξει από τις %2%."
 
 #. translators: the first %s is 'zypper refresh' and the second 'zypper clean -m'
-#: src/repos.cc:1831
+#: src/repos.cc:1841
 #, c-format, boost-format
 msgid "Try '%s', or even '%s' before doing so."
 msgstr "Δοκιμάστε '%s', ή καλύτερα '%s' πριν συνεχίσετε."
 
-#: src/repos.cc:1836
+#: src/repos.cc:1846
 msgid ""
 "Repository metadata expired: Check if 'autorefresh' is turned on (zypper "
 "lr), otherwise manually refresh the repository (zypper ref). If this does "
 "not solve the issue, it could be that you are using a broken mirror or the "
 "server has actually discontinued to support the repository."
 msgstr ""
+"Τα μεταδεδομένα του αποθετηρίου έληξαν: Ελέγξτε εάν είναι ενεργοποιημένη η "
+"'αυτόματη ανανέωση' (zypper lr), διαφορετικά ανανεώστε χειροκίνητα το "
+"αποθετήριο (zypper ref). Εάν αυτό δεν επιλύσει το πρόβλημα, ίσως "
+"χρησιμοποιείτε μη λειτουργικό είδωλο (mirror) ή ο εξυπηρετητής έχει διακόψει "
+"την υποστήριξη του αποθετηρίου."
 
 #  progress stages
-#: src/repos.cc:1849
+#: src/repos.cc:1859
 msgid "Reading installed packages..."
 msgstr "Ανάγνωση εγκατεστημένων πακέτων..."
 
-#: src/repos.cc:1858
+#: src/repos.cc:1868
 msgid "Problem occurred while reading the installed packages:"
 msgstr "Παρουσιάστηκε πρόβλημα κατά την ανάγνωση των εγκατεστημένων πακέτων:"
 
-#: src/repos.cc:1875
+#: src/repos.cc:1885
 #, c-format, boost-format
 msgid "'%s' looks like an RPM file. Will try to use it."
-msgstr ""
+msgstr "Το '%s' μοιάζει με αρχείο RPM. Θα γίνει προσπάθεια χρήσης του."
 
-#: src/repos.cc:1884
+#: src/repos.cc:1894
 #, c-format, boost-format
 msgid "Problem with the RPM file specified as '%s', skipping."
 msgstr "Πρόβλημα με τον καθορισμό αρχείου RPM ως '%s', προσπέραση."
 
-#: src/repos.cc:1906
+#: src/repos.cc:1916
 #, c-format, boost-format
 msgid "Problem reading the RPM header of %s. Is it an RPM file?"
 msgstr "Πρόβλημα ανάγνωσης της επικεφαλίδας του RPM του %s. Είναι αρχείο RPM;"
 
-#: src/repos.cc:1926
+#: src/repos.cc:1936
 msgid "Plain RPM files cache"
 msgstr "Λανθάνουσα μνήμη απλών αρχείων RPM"
 
@@ -6661,7 +6748,7 @@ msgstr " Λύση %d: "
 
 #: src/solve-commit.cc:92
 msgid "Detailed information: "
-msgstr ""
+msgstr "Λεπτομερείς πληροφορίες: "
 
 #: src/solve-commit.cc:138
 msgid "Choose the above solution using '1' or skip, retry or cancel"
@@ -6691,7 +6778,7 @@ msgstr[1] "Επιλέξτε από τις παραπάνω λύσεις με β�
 #. The answers should be lower case letters.
 #: src/solve-commit.cc:169
 msgid "s/r/c/d"
-msgstr ""
+msgstr "s/r/c/d"
 
 #. translators: answers for dependency problem solution input prompt:
 #. "Choose from above solutions by number or cancel"
@@ -6702,40 +6789,40 @@ msgstr ""
 #. please report a bug against zypper at bugzilla.suse.com, we'll try to solve it.
 #: src/solve-commit.cc:185
 msgid "c/d"
-msgstr ""
+msgstr "c/d"
 
 #: src/solve-commit.cc:191
 #, boost-format
 msgid "Choose solution %1%"
-msgstr ""
+msgstr "Επιλογή λύσης %1%"
 
 #: src/solve-commit.cc:193
 msgid "Skip problem and continue."
-msgstr ""
+msgstr "Παράβλεψη προβλήματος και συνέχεια."
 
 #: src/solve-commit.cc:196
 msgid "Retry solving immediately."
-msgstr ""
+msgstr "Άμεση επανάληψη επίλυσης."
 
 #: src/solve-commit.cc:198
 msgid "Choose no solution and cancel."
-msgstr ""
+msgstr "Μη επιλογή λύσης και ακύρωση."
 
 #: src/solve-commit.cc:199
 msgid "Toggle show detailed conflict information."
-msgstr ""
+msgstr "Εναλλαγή εμφάνισης λεπτομερών πληροφοριών διένεξης."
 
-#: src/solve-commit.cc:230
+#: src/solve-commit.cc:231
 #, c-format, boost-format
 msgid "Applying solution %s"
 msgstr "Εφαρμογή της λύσης %s"
 
-#: src/solve-commit.cc:247
+#: src/solve-commit.cc:248
 msgid "Resolver failed but reported no problems."
-msgstr ""
+msgstr "Ο επιλυτής απέτυχε αλλά δεν ανέφερε προβλήματα."
 
 #. display the number of problems
-#: src/solve-commit.cc:259
+#: src/solve-commit.cc:260
 #, c-format, boost-format
 msgid "%d Problem:"
 msgid_plural "%d Problems:"
@@ -6743,91 +6830,100 @@ msgstr[0] "%d Πρόβλημα:"
 msgstr[1] "%d Προβλήματα:"
 
 #. translator: The tag says that the preceding dependency problem is auto-resolved by applying the following solution
-#: src/solve-commit.cc:292
+#: src/solve-commit.cc:293
 msgid "Autoresolve:"
-msgstr ""
+msgstr "Αυτόματη επίλυση:"
 
-#: src/solve-commit.cc:321
+#: src/solve-commit.cc:322
 msgid "Resolving dependencies..."
 msgstr "Επίλυση εξαρτήσεων..."
 
-#: src/solve-commit.cc:382
+#: src/solve-commit.cc:383
 msgid "Force resolution:"
 msgstr "Επιβολή ανάλυσης:"
 
-#: src/solve-commit.cc:481
+#: src/solve-commit.cc:482
 msgid "Verifying dependencies..."
 msgstr "Επαλήθευση εξαρτήσεων..."
 
 #. Here: compute the full upgrade
-#: src/solve-commit.cc:531
+#: src/solve-commit.cc:532
 msgid "Computing upgrade..."
 msgstr "Υπολογισμός αναβάθμισης..."
 
-#: src/solve-commit.cc:545
+#: src/solve-commit.cc:546
 msgid "Generating solver test case..."
 msgstr "Δημιουργία δοκιμαστικής επίλυσης..."
 
-#: src/solve-commit.cc:547
+#: src/solve-commit.cc:548
 #, c-format, boost-format
 msgid "Solver test case generated successfully at %s."
 msgstr "Η δοκιμαστική επίλυση δημιουργήθηκε με επιτυχία στο %s."
 
-#: src/solve-commit.cc:550
+#: src/solve-commit.cc:551
 msgid "Error creating the solver test case."
 msgstr "Σφάλμα κατά τη δημιουργία δοκιμαστικής επίλυσης."
 
-#: src/solve-commit.cc:602
+#: src/solve-commit.cc:603
 msgid ""
 "Explicitly selecting DownloadAsNeeded also selects the classic_rpmtrans "
 "backend."
 msgstr ""
+"Η ρητή επιλογή του DownloadAsNeeded επιλέγει επίσης το σύστημα υποστήριξης "
+"classic_rpmtrans."
 
-#: src/solve-commit.cc:620
+#: src/solve-commit.cc:621
 #, c-format, boost-format
 msgid ""
 "Check for running processes using deleted libraries is disabled in "
 "zypper.conf. Run '%s' to check manually."
 msgstr ""
+"Ο έλεγχος για εκτελούμενες διεργασίες που χρησιμοποιούν διαγραμμένες "
+"βιβλιοθήκες είναι απενεργοποιημένος στο zypper.conf. Εκτελέστε το '%s' για "
+"χειροκίνητο έλεγχο."
 
-#: src/solve-commit.cc:636
+#: src/solve-commit.cc:637
 msgid "Skip check:"
-msgstr "Έλεγχος GPG"
+msgstr "Παράλειψη ελέγχου:"
 
-#: src/solve-commit.cc:643
+#: src/solve-commit.cc:644
 #, boost-format
 msgid ""
 "There are running programs which still use files and libraries deleted or "
 "updated by recent upgrades. They should be restarted to benefit from the "
 "latest updates. Run '%1%' to list these programs."
 msgstr ""
+"Υπάρχουν εκτελούμενα προγράμματα που εξακολουθούν να χρησιμοποιούν αρχεία "
+"και βιβλιοθήκες που διαγράφηκαν ή ενημερώθηκαν από πρόσφατες αναβαθμίσεις. "
+"Θα πρέπει να επανεκκινηθούν για να επωφεληθούν από τις πιο πρόσφατες "
+"ενημερώσεις. Εκτελέστε το '%1%' για να δείτε αυτά τα προγράμματα."
 
-#: src/solve-commit.cc:657
+#: src/solve-commit.cc:658
 msgid "Update notifications were received from the following packages:"
 msgstr "Οι ειδοποιήσεις ενημερώσεων ελήφθησαν από τα ακόλουθα πακέτα:"
 
-#: src/solve-commit.cc:666
+#: src/solve-commit.cc:667
 #, c-format, boost-format
 msgid "Message from package %s:"
 msgstr "Μήνυμα από το πακέτο %s:"
 
-#: src/solve-commit.cc:674
+#: src/solve-commit.cc:675
 msgid "y/n"
 msgstr "y/n"
 
-#: src/solve-commit.cc:675
+#: src/solve-commit.cc:676
 msgid "View the notifications now?"
 msgstr "Εμφάνιση ειδοποιήσεων τώρα;"
 
-#: src/solve-commit.cc:721
+#: src/solve-commit.cc:722
 msgid "Computing distribution upgrade..."
 msgstr "Υπολογισμός αναβάθμισης διανομής..."
 
-#: src/solve-commit.cc:726
+#: src/solve-commit.cc:727
 msgid "Resolving package dependencies..."
 msgstr "Επίλυση εξαρτήσεων πακέτων..."
 
-#: src/solve-commit.cc:788
+#: src/solve-commit.cc:789
 msgid ""
 "Some of the dependencies of installed packages are broken. In order to fix "
 "these dependencies, the following actions need to be taken:"
@@ -6836,7 +6932,7 @@ msgstr ""
 "Για να διορθωθούν αυτές τις εξαρτήσεις, οι ακόλουθες ενέργειες πρέπει να "
 "γίνουν:"
 
-#: src/solve-commit.cc:795
+#: src/solve-commit.cc:796
 msgid "Root privileges are required to fix broken package dependencies."
 msgstr ""
 "Απαιτούνται δικαιώματα root για τη διόρθωση κατεστραμμένων εξαρτήσεων "
@@ -6852,12 +6948,12 @@ msgstr ""
 #. The answers should be lower case letters, but in general, any UTF-8
 #. string will do.
 #. ! \todo add c for changelog and x for explain (show the dep tree)
-#: src/solve-commit.cc:817
+#: src/solve-commit.cc:818
 msgid "y/n/p/v/a/r/m/d/g"
 msgstr "y/n/p/v/a/r/m/d/g"
 
 #. translators: help text for 'y' option in the 'Continue?' prompt
-#: src/solve-commit.cc:822
+#: src/solve-commit.cc:823
 msgid ""
 "Yes, accept the summary and proceed with installation/removal of packages."
 msgstr ""
@@ -6865,12 +6961,12 @@ msgstr ""
 "πακέτων."
 
 #. translators: help text for 'n' option in the 'Continue?' prompt
-#: src/solve-commit.cc:824
+#: src/solve-commit.cc:825
 msgid "No, cancel the operation."
 msgstr "Όχι, ακύρωση της λειτουργίας."
 
 #. translators: help text for 'p' option in the 'Continue?' prompt
-#: src/solve-commit.cc:826
+#: src/solve-commit.cc:827
 msgid ""
 "Restart solver in no-force-resolution mode in order to show dependency "
 "problems."
@@ -6879,64 +6975,64 @@ msgstr ""
 "προβλήματα εξαρτήσεων."
 
 #. translators: help text for 'v' option in the 'Continue?' prompt
-#: src/solve-commit.cc:828
+#: src/solve-commit.cc:829
 msgid "Toggle display of package versions."
 msgstr "Εναλλαγή εμφάνισης των εκδόσεων των πακέτων."
 
 #. translators: help text for 'a' option in the 'Continue?' prompt
-#: src/solve-commit.cc:830
+#: src/solve-commit.cc:831
 msgid "Toggle display of package architectures."
 msgstr "Εναλλαγή εμφάνισης των αρχιτεκτονικών των πακέτων."
 
 #. translators: help text for 'r' option in the 'Continue?' prompt
-#: src/solve-commit.cc:832
+#: src/solve-commit.cc:833
 msgid ""
 "Toggle display of repositories from which the packages will be installed."
 msgstr ""
 "Εναλλαγή εμφάνισης των αποθετηρίων από τα οποία θα εγκατασταθούν τα πακέτα."
 
 #. translators: help text for 'm' option in the 'Continue?' prompt
-#: src/solve-commit.cc:834
+#: src/solve-commit.cc:835
 msgid "Toggle display of package vendor names."
 msgstr "Εναλλαγή εμφάνισης των ονομάτων των προμηθευτών."
 
 #. translators: help text for 'd' option in the 'Continue?' prompt
-#: src/solve-commit.cc:836
+#: src/solve-commit.cc:837
 msgid "Toggle between showing all details and as few details as possible."
 msgstr ""
 "Εναλλαγή μεταξύ εμφάνισης όλων των λεπτομερειών και των λιγότερο δυνατόν "
 "λεπτομερειών."
 
 #. translators: help text for 'g' option in the 'Continue?' prompt
-#: src/solve-commit.cc:838
+#: src/solve-commit.cc:839
 msgid "View the summary in pager."
 msgstr "Εμφάνιση της περίληψης στο σελιδοδείκτη."
 
-#: src/solve-commit.cc:845
+#: src/solve-commit.cc:846
 msgid "Backend"
-msgstr ""
+msgstr "Σύστημα υποστήριξης (Backend)"
 
-#: src/solve-commit.cc:959
+#: src/solve-commit.cc:960
 msgid "committing"
 msgstr "υποβολή"
 
-#: src/solve-commit.cc:961
+#: src/solve-commit.cc:962
 msgid "(dry run)"
 msgstr "(στεγνή εκτέλεση)"
 
-#: src/solve-commit.cc:989 src/solve-commit.cc:1023
+#: src/solve-commit.cc:990 src/solve-commit.cc:1024
 msgid "Problem retrieving the package file from the repository:"
 msgstr "Πρόβλημα κατά τη λήψη του πακέτου από το αποθετήριο:"
 
 #. translators: the first %s is 'zypper refresh' and the second is repo alias
-#: src/solve-commit.cc:1020
+#: src/solve-commit.cc:1021
 #, c-format, boost-format
 msgid "Repository '%s' is out of date. Running '%s' might help."
 msgstr ""
 "Το αποθετήριο '%s' δεν είναι ενημερωμένο. Η εκτέλεση του '%s' μπορεί να "
 "βοηθήσει."
 
-#: src/solve-commit.cc:1031
+#: src/solve-commit.cc:1032
 msgid ""
 "The package integrity check failed. This may be a problem with the "
 "repository or media. Try one of the following:\n"
@@ -6954,13 +7050,13 @@ msgstr ""
 "- χρησιμοποιήστε άλλο μέσο εγκατάστασης (εαν π.χ. είναι κατεστραμμένο)\n"
 "- χρησιμοποιήστε άλλο αποθετήριο"
 
-#: src/solve-commit.cc:1045
+#: src/solve-commit.cc:1046
 msgid "Problem occurred during or after installation or removal of packages:"
 msgstr ""
 "Παρουσιάστηκε πρόβλημα κατά ή μετά την εγκατάσταση ή την αφαίρεση των "
 "πακέτων:"
 
-#: src/solve-commit.cc:1084
+#: src/solve-commit.cc:1085
 msgid ""
 "One of the installed patches requires a reboot of your machine. Reboot as "
 "soon as possible."
@@ -6968,7 +7064,7 @@ msgstr ""
 "Μία από τις εγκατεστημένες διορθώσεις απαιτεί επανεκκίνηση του υπολογιστή "
 "σας. Επανεκκινήστε το συντομότερο δυνατόν."
 
-#: src/solve-commit.cc:1097
+#: src/solve-commit.cc:1098
 msgid ""
 "One of the installed patches affects the package manager itself. Run this "
 "command once more to install any other needed patches."
@@ -6977,51 +7073,51 @@ msgstr ""
 "Εκτελέστε αυτή την εντολή ακόμη μια φορά για να εγκαταστήσετε όποιες άλλες "
 "διορθώσεις απαιτούνται."
 
-#: src/solve-commit.cc:1119
+#: src/solve-commit.cc:1120
 msgid "Dependencies of all installed packages are satisfied."
 msgstr "Οι εξαρτήσεις όλων των εγκατεστημένων πακέτων είναι εντάξει."
 
 #. translator: stats table header (plural number is %2%)
-#: src/update.cc:336
+#: src/update.cc:359
 #, boost-format
 msgid "Considering %1% out of %2% applicable patches:"
 msgid_plural "Considering %1% out of %2% applicable patches:"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Εξέταση %1% από τις %2% εφαρμόσιμες διορθώσεις:"
+msgstr[1] "Εξέταση %1% από τις %2% εφαρμόσιμες διορθώσεις:"
 
 #. translator: stats table header
-#: src/update.cc:340
+#: src/update.cc:363
 #, boost-format
 msgid "Found %1% applicable patch:"
 msgid_plural "Found %1% applicable patches:"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Βρέθηκε %1% εφαρμόσιμη διόρθωση:"
+msgstr[1] "Βρέθηκαν %1% εφαρμόσιμες διορθώσεις:"
 
 #. translator: stats summary
-#: src/update.cc:350
+#: src/update.cc:373
 #, c-format, boost-format
 msgid "%d patch locked"
 msgid_plural "%d patches locked"
-msgstr[0] "%d διόρθωση χρειάζεται"
-msgstr[1] "%d διορθώσεις χρειάζονται"
+msgstr[0] "%d διόρθωση κλειδωμένη"
+msgstr[1] "%d διορθώσεις κλειδωμένες"
 
 #. translator: stats summary
-#: src/update.cc:358
+#: src/update.cc:381
 #, c-format, boost-format
 msgid "%d patch optional"
 msgid_plural "%d patches optional"
-msgstr[0] "%d διόρθωση χρειάζεται"
-msgstr[1] "%d διορθώσεις χρειάζονται"
+msgstr[0] "%d διόρθωση προαιρετική"
+msgstr[1] "%d διορθώσεις προαιρετικές"
 
 #. translator: Hint displayed right adjusted; %1% is a CLI option
 #. "42 patches optional                  (use --with-optional to include optional patches)"
-#: src/update.cc:362
+#: src/update.cc:385
 #, boost-format
 msgid "use '%1%' to include optional patches"
-msgstr ""
+msgstr "χρησιμοποιήστε το '%1%' για να συμπεριλάβετε προαιρετικές διορθώσεις"
 
 #. translator: stats summary
-#: src/update.cc:371
+#: src/update.cc:394
 #, c-format, boost-format
 msgid "%d patch needed"
 msgid_plural "%d patches needed"
@@ -7029,7 +7125,7 @@ msgstr[0] "%d διόρθωση χρειάζεται"
 msgstr[1] "%d διορθώσεις χρειάζονται"
 
 #. translator: stats summary
-#: src/update.cc:374
+#: src/update.cc:397
 #, c-format, boost-format
 msgid "%d security patch"
 msgid_plural "%d security patches"
@@ -7037,94 +7133,98 @@ msgstr[0] "%d διόρθωση ασφαλείας"
 msgstr[1] "%d διορθώσεις ασφαλείας"
 
 #. translator: Table column header.
-#: src/update.cc:408
+#: src/update.cc:431
 msgid "Updatestack"
-msgstr ""
+msgstr "Στοίβα ενημέρωσης (Updatestack)"
 
 #. translator: Table column header.
-#: src/update.cc:410 src/update.cc:702
+#: src/update.cc:433 src/update.cc:732
 msgid "Patches"
 msgstr "Διορθώσεις"
 
 #. translator: Table column header.
-#: src/update.cc:412
+#: src/update.cc:435
 msgid "Locked"
-msgstr ""
+msgstr "Κλειδωμένο"
 
 #. translator: Table column header
 #. Used if stats collect data for more than one category name.
 #. Category    | Updatestack | Patches | Locked | Included categories
 #. ------------+-------------+---------+--------+---------------------
 #. optional   | ...                      ..... | enhancement, feature
-#: src/update.cc:418
+#: src/update.cc:441
 msgid "Included categories"
-msgstr ""
+msgstr "Συμπεριλαμβανόμενες κατηγορίες"
 
 #. translator: Table headline; 'Needed' refers to patches with status 'needed'
-#: src/update.cc:592
+#: src/update.cc:622
 msgid "Needed software management updates will be installed first:"
 msgstr ""
 "Οι ακόλουθες ενημερώσεις διαχείρισης λογισμικού θα εγκατασταθούν πρώτες:"
 
-#: src/update.cc:600 src/update.cc:842
+#: src/update.cc:630 src/update.cc:877
 msgid "No updates found."
 msgstr "Δε βρέθηκαν ενημερώσεις."
 
 #. translator: Table headline
-#: src/update.cc:607
+#: src/update.cc:637
 msgid "The following updates are also available:"
 msgstr "Οι ακόλουθες ενημερώσεις είναι επίσης διαθέσιμες:"
 
-#: src/update.cc:700
+#: src/update.cc:730
 msgid "Package updates"
 msgstr "Ενημερώσεις πακέτων"
 
-#: src/update.cc:704
+#: src/update.cc:734
 msgid "Pattern updates"
 msgstr "Ενημερώσεις pattern"
 
-#: src/update.cc:706
+#: src/update.cc:736
 msgid "Product updates"
 msgstr "Ενημερώσεις προϊόντος"
 
-#: src/update.cc:794
+#: src/update.cc:824
 msgid "Current Version"
 msgstr "Τρέχουσα Έκδοση"
 
-#: src/update.cc:795
+#: src/update.cc:825
 msgid "Available Version"
 msgstr "Διαθέσιμη Έκδοση"
 
-#: src/update.cc:972
+#: src/update.cc:1019
 msgid "No matching issues found."
 msgstr "Δεν βρέθηκαν ζητήματα που να ταιριάζουν."
 
-#: src/update.cc:978
+#: src/update.cc:1025
 msgid "The following matches in issue numbers have been found:"
 msgstr "Βρέθηκαν τα ακόλουθα ζητήματα σε αριθμούς:"
 
-#: src/update.cc:988
+#: src/update.cc:1035
 msgid "Matches in patch descriptions of the following patches have been found:"
 msgstr ""
 "Βρέθηκαν ταίρια στις περιγραφές των διορθώσεων στις ακόλουθες διορθώσεις:"
 
-#: src/update.cc:1050
+#: src/update.cc:1045
+msgid "No matches found for the following issue numbers:"
+msgstr "Δεν βρέθηκαν αντιστοιχίες για τους ακόλουθους αριθμούς ζητημάτων:"
+
+#: src/update.cc:1106
 #, c-format, boost-format
 msgid "Fix for bugzilla issue number %s was not found or is not needed."
 msgstr ""
 "Διόρθωση στον bugzilla για το ζήτημα με νούμερο %s δεν βρέθηκε ή δε "
 "χρειάζεται."
 
-#: src/update.cc:1052
+#: src/update.cc:1108
 #, c-format, boost-format
 msgid "Fix for CVE issue number %s was not found or is not needed."
 msgstr "Διόρθωση για το ζήτημα CVE με νούμερο %s δεν βρέθηκε ή δε χρειάζεται."
 
 #. translators: keep '%s issue' together, it's something like 'CVE issue' or 'Bugzilla issue'
-#: src/update.cc:1055
+#: src/update.cc:1111
 #, c-format, boost-format
 msgid "Fix for %s issue number %s was not found or is not needed."
-msgstr ""
+msgstr "Η διόρθωση για το ζήτημα %s με αριθμό %s δεν βρέθηκε ή δεν χρειάζεται."
 
 #: src/utils/Augeas.cc:102
 msgid "Cannot initialize configuration file parser."
@@ -7133,69 +7233,123 @@ msgstr "Αδυναμία αρχικοποίησης ρύθμισης αρχεί�
 #: src/utils/Augeas.cc:508
 #, boost-format
 msgid "Malformed option name '%1%'."
-msgstr ""
+msgstr "Κακοδιατυπωμένο όνομα επιλογής '%1%'."
 
 #: src/utils/Augeas.cc:520
 msgid "Could not save the config file."
-msgstr ""
+msgstr "Αδυναμία αποθήκευσης του αρχείου ρυθμίσεων."
 
 #: src/utils/Augeas.cc:562
 #, boost-format
 msgid "Config file '%1%' exists but is not a file."
-msgstr ""
+msgstr "Το αρχείο ρυθμίσεων '%1%' υπάρχει αλλά δεν είναι αρχείο."
 
 #: src/utils/Augeas.cc:578
 msgid "Could not load the config files."
-msgstr ""
+msgstr "Αδυναμία φόρτωσης των αρχείων ρυθμίσεων."
 
 #: src/utils/Augeas.cc:604
 #, boost-format
 msgid "Config file '%1%' does not exist."
-msgstr ""
+msgstr "Το αρχείο ρυθμίσεων '%1%' δεν υπάρχει."
 
 #. translator: %1% is the path to a config file, %2% is the name of an options inside the file
 #: src/utils/Augeas.cc:635
 #, boost-format
 msgid "%1%: Option '%2%' is defined multiple times. Using the last one."
-msgstr ""
+msgstr "%1%: Η επιλογή '%2%' ορίζεται πολλαπλές φορές. Χρήση της τελευταίας."
 
 #: src/utils/Augeas.cc:656
 msgid "No config file is in use."
+msgstr "Δεν χρησιμοποιείται κανένα αρχείο ρυθμίσεων."
+
+#: src/utils/RunCommand.h:130
+#, boost-format
+msgid "cannot exec %1% (%2%)"
+msgstr "αδυναμία εκτέλεσης (exec) του %1% (%2%)"
+
+#. translators: %1% - command name or path
+#. translators: %2% - system error message
+#: src/utils/RunCommand.h:139
+#, boost-format
+msgid "fork for %1% failed (%2%)"
+msgstr "αποτυχία διακλάδωσης (fork) για το %1% (%2%)"
+
+#. translators: %1% - command name or path
+#. translators: %2% - system error message
+#: src/utils/RunCommand.h:158
+#, boost-format
+msgid "waitpid for %1% failed (%2%)"
+msgstr "αποτυχία του waitpid για το %1% (%2%)"
+
+#. translators: %1% - command name or path
+#. translators: %2% - returned PID (number)
+#. translators: %3% - expected PID (number)
+#: src/utils/RunCommand.h:168
+#, boost-format
+msgid "waitpid for %1% returns unexpected pid %2% while waiting for %3%"
 msgstr ""
+"το waitpid για το %1% επέστρεψε απροσδόκητο pid %2% ενώ περίμενε το %3%"
+
+#. translators: %1% - command name or path
+#. translators: %2% - signal number
+#. translators: %3% - signal name
+#: src/utils/RunCommand.h:179
+#, boost-format
+msgid "%1% was killed by signal %2% (%3%)"
+msgstr "το %1% τερματίστηκε από το σήμα %2% (%3%)"
+
+#: src/utils/RunCommand.h:183
+msgid "core dumped"
+msgstr "αποτύπωση μνήμης πυρήνα (core dumped)"
+
+#. translators: %1% - command name or path
+#. translators: %2% - exit code (number)
+#: src/utils/RunCommand.h:193
+#, boost-format
+msgid "%1% exited with status %2%"
+msgstr "το %1% τερμάτισε με κατάσταση %2%"
+
+#. translators: %1% - command name or path
+#. translators: %2% - status (number)
+#: src/utils/RunCommand.h:208
+#, boost-format
+msgid "waitpid for %1% returns unexpected exit status %2%"
+msgstr "το waitpid για το %1% επέστρεψε απροσδόκητη κατάσταση εξόδου %2%"
 
 #: src/utils/flags/exceptions.cc:22
 #, boost-format
 msgid "The flag %1% is not known."
-msgstr ""
+msgstr "Η σημαία %1% δεν είναι γνωστή."
 
 #: src/utils/flags/exceptions.cc:28
 #, boost-format
 msgid "The flag %1% is not compatible with argument %2% (%3%)."
-msgstr ""
+msgstr "Η σημαία %1% δεν είναι συμβατή με την παράμετρο %2% (%3%)."
 
 #: src/utils/flags/exceptions.cc:34
 #, boost-format
 msgid "The flag %1% requires a argument."
-msgstr "Το όνομα πηγαίου πακέτου είναι απαιτούμενη παράμετρος."
+msgstr "Η σημαία %1% απαιτεί μια παράμετρο."
 
 #: src/utils/flags/exceptions.cc:40
 #, boost-format
 msgid "The flag %1% can only be used once."
-msgstr ""
+msgstr "Η σημαία %1% μπορεί να χρησιμοποιηθεί μόνο μία φορά."
 
 #: src/utils/flags/exceptions.cc:46
 #, c-format, boost-format
 msgid "%s used together with %s, which contradict each other."
-msgstr ""
+msgstr "Το %s χρησιμοποιήθηκε μαζί με το %s, τα οποία αλληλοσυγκρούονται."
 
 #: src/utils/flags/flagtypes.cc:24
 msgid "Unknown package type"
-msgstr ""
+msgstr "Άγνωστος τύπος πακέτου"
 
 #: src/utils/flags/flagtypes.cc:100
 #, boost-format
 msgid "The flag '%1%' can only be used a maximum of %2% times."
-msgstr ""
+msgstr "Η σημαία '%1%' μπορεί να χρησιμοποιηθεί το πολύ %2% φορές."
 
 #: src/utils/flags/flagtypes.cc:195
 #, c-format, boost-format
@@ -7208,12 +7362,12 @@ msgstr ""
 
 #: src/utils/flags/flagtypes.cc:235
 msgid "Out of range"
-msgstr ""
+msgstr "Εκτός ορίων"
 
 #: src/utils/flags/flagtypes.cc:237
 #, boost-format
 msgid "Unknown error while assigning the value %1% to flag %2%."
-msgstr ""
+msgstr "Άγνωστο σφάλμα κατά την ανάθεση της τιμής %1% στη σημαία %2%."
 
 #. Since this message will be emitted before we know if the current output is XML or Normal we need to send this message to stderr
 #. to not break scripts that use xml output (bsc#1172925)
@@ -7224,77 +7378,77 @@ msgstr "Προειδοποιηση: "
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:23
 msgid "ALIAS"
-msgstr ""
+msgstr "ΨΕΥΔΩΝΥΜΟ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:25
 msgid "ALIAS|#|URI"
-msgstr ""
+msgstr "ΨΕΥΔΩΝΥΜΟ|#|URI"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:27
 msgid "CATEGORY"
-msgstr ""
+msgstr "ΚΑΤΗΓΟΡΙΑ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:29
 msgid "DIR"
-msgstr ""
+msgstr "ΚΑΤΑΛΟΓΟΣ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:31
 msgid "FILE"
-msgstr ""
+msgstr "ΑΡΧΕΙΟ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:33
 msgid "FILE.repo"
-msgstr ""
+msgstr "ΑΡΧΕΙΟ.repo"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:35
 msgid "FORMAT"
-msgstr ""
+msgstr "ΜΟΡΦΗ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:37
 msgid "INTEGER"
-msgstr ""
+msgstr "ΑΚΕΡΑΙΟΣ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:39
 msgid "PATH"
-msgstr ""
+msgstr "ΔΙΑΔΡΟΜΗ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:41
 msgid "SEVERITY"
-msgstr ""
+msgstr "ΣΟΒΑΡΟΤΗΤΑ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:43
 msgid "STRING"
-msgstr ""
+msgstr "ΣΥΜΒΟΛΟΣΕΙΡΑ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:45
 msgid "TAG"
-msgstr ""
+msgstr "ΕΤΙΚΕΤΑ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:47
 msgid "TYPE"
-msgstr ""
+msgstr "ΤΥΠΟΣ"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:51
 msgid "YYYY-MM-DD"
-msgstr ""
+msgstr "YYYY-MM-DD"
 
 #. translator: Option argument like '--export <FILE.repo>'. Do do not translate lowercase wordparts
 #: src/utils/flags/zyppflags.h:53
 msgid "MODE"
-msgstr ""
+msgstr "ΛΕΙΤΟΥΡΓΙΑ"
 
 #. For '-garbage' argument, with 'a', 'b', and 'e' as known options,
 #. getopt_long reports 'a', 'b', and 'e' as known options.
@@ -7361,8 +7515,8 @@ msgstr ""
 #, boost-format
 msgid "Legacy commandline option %1% detected. This option is ignored."
 msgstr ""
-"Η επιλογή %1% γραμμή εντολών παλαιού τύπου ανιχνεύθηκε. Παρακαλώ "
-"χρησιμοποιήστε την καθολική επιλογή %2% αντ'αυτού."
+"Ανιχνεύθηκε η παλαιού τύπου επιλογή γραμμής εντολών %1%. Αυτή η επιλογή "
+"αγνοείται."
 
 #: src/utils/messages.cc:123
 #, boost-format
@@ -7370,6 +7524,8 @@ msgid ""
 "Abbreviated commandline options will not be supported in future versions. "
 "Please use %2% instead of %1% ."
 msgstr ""
+"Οι συντομευμένες επιλογές γραμμής εντολών δεν θα υποστηρίζονται σε "
+"μελλοντικές εκδόσεις. Παρακαλώ χρησιμοποιήστε το %2% αντί για το %1% ."
 
 #. translators: %s is "help" or "zypper help" depending on whether
 #. zypper shell is running or not
@@ -7389,6 +7545,9 @@ msgid ""
 "In case '%1%' is not a typo it's probably not a built-in command, but "
 "provided as a subcommand or plug-in (see '%2%')."
 msgstr ""
+"Σε περίπτωση που το '%1%' δεν είναι τυπογραφικό λάθος, πιθανώς δεν είναι "
+"ενσωματωμένη εντολή, αλλά παρέχεται ως υποεντολή (subcommand) ή πρόσθετο "
+"(plug-in) (δείτε το '%2%')."
 
 #. translators: %1% and %2% are plug-in packages which might provide it.
 #. translators: The word 'subcommand' also refers to a zypper command and should not be translated.
@@ -7398,6 +7557,9 @@ msgid ""
 "In this case a specific package providing the subcommand needs to be "
 "installed first. Those packages are often named '%1%' or '%2%'."
 msgstr ""
+"Σε αυτήν την περίπτωση, ένα συγκεκριμένο πακέτο που παρέχει την υποεντολή "
+"(subcommand) πρέπει να εγκατασταθεί πρώτα. Αυτά τα πακέτα συχνά ονομάζονται "
+"'%1%' ή '%2%'."
 
 #: src/utils/misc.cc:93
 msgid "package"
@@ -7446,12 +7608,12 @@ msgstr[1] "επιλύσιμα"
 #. translator: patch status
 #: src/utils/misc.cc:114
 msgid "unwanted"
-msgstr ""
+msgstr "ανεπιθύμητη"
 
 #. translator: patch status
 #: src/utils/misc.cc:115
 msgid "optional"
-msgstr ""
+msgstr "προαιρετική"
 
 #. translator: patch status
 #: src/utils/misc.cc:116
@@ -7461,7 +7623,7 @@ msgstr "χρειάζεται"
 #. translator: patch status
 #: src/utils/misc.cc:117
 msgid "applied"
-msgstr ""
+msgstr "εφαρμοσμένη"
 
 #. translator: patch status
 #: src/utils/misc.cc:118
@@ -7477,11 +7639,11 @@ msgstr "μη ορισμένο"
 #. translator: patch status
 #: src/utils/misc.cc:120
 msgid "retracted"
-msgstr ""
+msgstr "ανακληθείσα"
 
 #: src/utils/misc.cc:329 src/utils/misc.cc:371
 msgid "Since"
-msgstr ""
+msgstr "Από"
 
 #. << _("Repository")
 #: src/utils/misc.cc:364
@@ -7545,18 +7707,18 @@ msgstr "Πρόβλημα κατά την ανάκτηση του καθορισ�
 msgid "Please check whether the file is accessible."
 msgstr "Παρακαλώ ελέγξτε αν το αρχείο είναι προσπελάσιμο."
 
-#: src/utils/pager.cc:32
+#: src/utils/pager.cc:34
 #, c-format, boost-format
 msgid "Press '%c' to exit the pager."
 msgstr "Πατήστε '%c' για να εξέλθετε από τον σελιδοδείκτη."
 
-#: src/utils/pager.cc:42
+#: src/utils/pager.cc:44
 msgid "Use arrows or pgUp/pgDown keys to scroll the text by lines or pages."
 msgstr ""
 "Χρησιμοποιήστε τα βέλη ή τα πλήκτρα pgUp/pgDown για να κυλήσετε το κείμενο "
 "κατά γραμμές ή κατά σελίδες."
 
-#: src/utils/pager.cc:44
+#: src/utils/pager.cc:46
 msgid "Use the Enter or Space key to scroll the text by lines or pages."
 msgstr ""
 "Χρησιμοποιήστε το πλήκτρο Enter ή το Κενό για να κυλήσετε το κείμενο κατά "
@@ -7598,15 +7760,15 @@ msgstr "όχι"
 
 #: src/utils/prompt.cc:161
 msgid "always"
-msgstr ""
+msgstr "πάντα"
 
 #: src/utils/prompt.cc:161
 msgid "never"
-msgstr ""
+msgstr "ποτέ"
 
 #: src/utils/prompt.cc:188
 msgid "Cannot read input: bad stream or EOF."
-msgstr ""
+msgstr "Αδυναμία ανάγνωσης εισόδου: ελαττωματική ροή ή τέλος αρχείου (EOF)."
 
 #: src/utils/prompt.cc:189
 #, c-format, boost-format
@@ -7626,7 +7788,7 @@ msgstr "Μη έγκυρη απάντηση '%s'."
 #: src/utils/prompt.cc:281
 #, c-format, boost-format
 msgid "Ambiguous answer '%s'."
-msgstr ""
+msgstr "Διφορούμενη απάντηση '%s'."
 
 #. translators: the %s are: 'y', 'yes' (translated), 'n', and 'no' (translated).
 #: src/utils/prompt.cc:289
@@ -7640,6 +7802,8 @@ msgid ""
 "If nothing else works enter '#1' to select the 1st option, '#2' for the 2nd "
 "one, ..."
 msgstr ""
+"Αν τίποτα άλλο δεν λειτουργεί, εισάγετε '#1' για επιλογή της 1ης επιλογής, "
+"'#2' για τη 2η, ..."
 
 #. TranslatorExplanation These are reasons for various failures.
 #: src/utils/prompt.h:95
@@ -7658,6 +7822,13 @@ msgstr "Μη έγκυρο αντικείμενο"
 #: src/utils/prompt.h:102
 msgid "Error"
 msgstr "Σφάλμα"
+
+#~ msgid ""
+#~ "This is a transactional-server, please use transactional-update to update "
+#~ "or modify the system."
+#~ msgstr ""
+#~ "Αυτός είναι ένας transactional-server. Παρακαλώ χρησιμοποιήστε το "
+#~ "transactional-update για να ενημερώσετε ή να τροποποιήσετε το σύστημα."
 
 #, c-format, boost-format
 #~ msgid "'%s' looks like an RPM file. Will try to download it."

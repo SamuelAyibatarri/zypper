@@ -1,4 +1,85 @@
 -------------------------------------------------------------------
+Tue Dec  8 16:13:08 CET 2026 - bzeller@suse.de
+
+- Handle repo alias conflicts when refreshing a service
+  (bsc#1241466, bsc#1258218)
+  If a local repository uses an alias that a service wants to add,
+  zypper stopped with "Unexpected exception". Now it names the
+  conflicting repo file, so the user can fix the setup.
+- version 1.14.103
+
+-------------------------------------------------------------------
+Mon Oct 26 12:39:57 CET 2026 - bzeller@suse.de
+
+- list-patches: Show issue numbers that were not found
+  (bsc#1275036, fixes #655)
+- Use RunCommand to execute the pager.
+- security: replace shell-based pager execution with execvp.
+- patch: Allow to select optional patches by category
+  (bsc#1283249)
+  Explicitly selecting optional patches by --category must imply
+  --with-optional. Otherwise the without-optional default would
+  sort out the requested patches.
+- version 1.14.102
+
+-------------------------------------------------------------------
+Fri Sep  4 15:04:27 CEST 2026 - ma@suse.de
+
+- Show solver problem details per default in not-interactive mode
+  (bsc#1277790)
+  This way they see all details when capturing zypper's output
+  because the (d)etail button can't be pressed in not-interactive
+  mode.
+- version 1.14.101
+
+-------------------------------------------------------------------
+Thu Aug 27 11:56:47 CEST 2026 - ma@suse.de
+
+- Add --servicesd-dir global option to relocate
+  /etc/zypp/services.d (bsc#1257249)
+- version 1.14.100
+
+-------------------------------------------------------------------
+Fri Aug 14 10:50:50 CEST 2026 - ma@suse.de
+
+- info: check for missing positional args before systemSetup
+  (bsc#1274091)
+- Remove deprecated installRecommends option from zypper.conf.
+  The system wide default for all libzypp based applications is
+  defined in zypp.conf(5). It is not recommended to define this in
+  zypper exclusively.
+- BuildRequires:  libzypp-devel >= 17.38.0.
+  Code uses some of the new libzypp log and string tools.
+- version 1.14.99
+
+-------------------------------------------------------------------
+Fri Jun 12 12:15:30 CEST 2026 - ma@suse.de
+
+- Transactional systems: Delegate rw-commands to
+  transactional-wrapper if available (jsc#PED-13680, jsc#PED-15607)
+  On a transactional system where the root filesystem is mounted
+  read-only, zypper commands that modify the system cannot be
+  executed directly.
+  If the system provides a transactional-wrapper utility, zypper
+  will automatically attempt to invoke it. The wrapper
+  transparently executes the zypper command within a new, writable
+  snapshot and manages the lifecycle of that snapshot based on the
+  command's exit status.
+  On transactional systems lacking a transactional-wrapper, users
+  must manually invoke specialized tools -such as
+  transactional-update- to install, update, or remove software.
+- version 1.14.98
+
+-------------------------------------------------------------------
+Wed May 13 17:50:49 CEST 2026 - ma@suse.de
+
+- Add --filter-version-change to zypper lu.
+  Adds filtering by version change significance to reduce noise in
+  update listings. Supports levels: rebuild (hides rebuild-only
+  changes) and package (hides all release-only changes).
+- version 1.14.97
+
+-------------------------------------------------------------------
 Mon Apr 20 15:51:19 CEST 2026 - ma@suse.de
 
 - Autorefresh ris-services the way as plugin-services (bsc#1246504)

@@ -128,20 +128,22 @@ namespace
 
 void SolverRequester::Options::setForceByCap( bool value )
 {
-  if ( value && force_by_name )
-    DBG << "resetting previously set force_by_name" << endl;
-
-  force_by_cap = value;
-  force_by_name = !force_by_cap;
+  if ( (force_by_cap = value) ) {
+    if ( force_by_name ) {
+      DBG << "resetting previously set force_by_name" << endl;
+      force_by_name = false;
+    }
+  }
 }
 
 void SolverRequester::Options::setForceByName( bool value )
 {
-  if ( value && force_by_cap )
-    DBG << "resetting previously set force_by_cap" << endl;
-
-  force_by_name = value;
-  force_by_cap = !force_by_name;
+  if ( (force_by_name = value) ) {
+    if ( force_by_cap ) {
+      DBG << "resetting previously set force_by_name" << endl;
+      force_by_cap = false;
+    }
+  }
 }
 
 
@@ -383,7 +385,7 @@ void SolverRequester::remove( const PackageSpec & pkg )
     else if ( _opts.force_by_name || pkg.modified )
     {
       addFeedback( Feedback::NOT_FOUND_NAME, pkg );
-      WAR << pkg << "' not found" << endl;
+      WAR << "'" << pkg << "' not found" << endl;
       return;
     }
 
@@ -409,7 +411,7 @@ void SolverRequester::remove( const PackageSpec & pkg )
   if ( providers.empty() )
   {
     addFeedback( Feedback::NO_INSTALLED_PROVIDER, pkg );
-    MIL << "no provider of " << pkg.parsed_cap << "is installed" << endl;
+    MIL << "no provider of " << pkg.parsed_cap << " is installed" << endl;
   }
   else
   {
